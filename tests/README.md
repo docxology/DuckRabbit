@@ -5,7 +5,7 @@ taxonomy consistency, deterministic generators, real media encoders, manifests,
 CLI behavior, and optional ffmpeg failures. Run it with:
 
 ```bash
-uv run pytest tests/ --cov=src/duckrabbit --cov-report=term-missing --cov-fail-under=90
+uv run --locked --extra dev python -m pytest tests/ --cov=src/duckrabbit --cov-report=term-missing --cov-fail-under=90
 ```
 
 The modules are intentionally organized by contract surface:
