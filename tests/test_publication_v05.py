@@ -10,6 +10,7 @@ import pytest
 
 from duckrabbit.cover import DEFAULT_COVER_SOURCE, install_cover, validate_cover_manifest
 from duckrabbit.formalism import FormalDefinition, formalism_registry, validate_formalism_registry
+from duckrabbit.manuscript_variables import generate_variables
 from duckrabbit.publication import generate_publication_outputs, publication_caption_specs, publication_table_payloads, validate_figure_registry
 from duckrabbit.publication_specs import CaptionSpec, caption_variable_name
 from duckrabbit.taxonomy import CognitiveProcess, ClaimLevel, ImplementationStatus, Mechanism, Modality, taxonomy_entries
@@ -94,9 +95,42 @@ def test_publication_tables_expand_with_audit_lineage():
     evidence_rows = payloads["evidence_source_audit_table"]["records"]
     assert any(row["key"].startswith("entry:") and "limitation" in row["supported_claim"].lower() for row in evidence_rows)
     assert any(row["doi"] == "10.1016/S1364-6613(97)01060-7" for row in evidence_rows)
-    claim_rows = payloads["claim_ledger_table"]["records"]
+    claim_ledger = payloads["claim_ledger_table"]
+    claim_rows = claim_ledger["records"]
+    for claim, display_row in zip(claim_rows, claim_ledger["body"].splitlines(), strict=True):
+        assert display_row.endswith(f"Manuscript: `{claim['manuscript_location']}` |")
     assert any(row["claim_id"] == "evidence:audiovisual.mcgurk" for row in claim_rows)
     assert any("engineering=" in row["lineage"] and "limitation=" in row["lineage"] for row in claim_rows if row["claim_id"].startswith("evidence:"))
+
+
+def test_manuscript_audit_blocks_preserve_complete_table_cells():
+    payloads = publication_table_payloads()
+    variables = generate_variables()
+    for stem, prefix in (
+        ("caption_audit_table", "CAPTION_AUDIT"),
+        ("evidence_source_audit_table", "EVIDENCE_AUDIT"),
+        ("formalism_traceability_table", "FORMALISM"),
+        ("claim_ledger_table", "CLAIM_LEDGER"),
+    ):
+        table = payloads[stem]
+        assert variables[f"{prefix}_RECORD_COUNT"] == len(table["records"])
+        blocks = variables[f"{prefix}_RECORD_BLOCKS"]
+        if stem == "caption_audit_table":
+            wrapped = ", `formalism:eq:temporal_spectral_metrics`"
+            assert blocks.count(wrapped) == 1
+            blocks = blocks.replace(wrapped, r", formalism:eq:temporal\_spectral\_metrics")
+        paragraphs = iter(blocks.split("\n\n"))
+        rows = []
+        for _ in table["records"]:
+            cells = []
+            for header in table["headers"]:
+                prefix_text = f"**{header}.** "
+                paragraph = next(paragraphs)
+                assert paragraph.startswith(prefix_text)
+                cells.append(paragraph.removeprefix(prefix_text))
+            rows.append("| " + " | ".join(cells) + " |")
+        assert not list(paragraphs)
+        assert "\n".join(rows) == table["body"]
 
 
 def test_cover_manifest_variants_are_nonempty_and_hashed(tmp_path: Path):
