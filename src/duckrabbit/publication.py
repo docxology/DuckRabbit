@@ -1393,7 +1393,7 @@ def publication_table_payloads() -> dict[str, dict[str, object]]:
             "claim_level_display": f"{record['claim']} Level: {record['claim_level']}",
             "lineage_limit": (
                 f"Lineage: {_display_identifier(record['lineage'])} Limitation: {record['limitation']} "
-                f"Manuscript: {_display_identifier(record['manuscript_location'])}"
+                f"Manuscript: `{record['manuscript_location']}`"
             ),
         }
         for record in claim_records
