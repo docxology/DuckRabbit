@@ -108,35 +108,43 @@ consent, preregistration, and observed responses.
 
 ## Generated tables expose captions, evidence, formalism, and claim lineage
 
-| Figure / claim level | Source and evidence | Controls and objective facts | Limitations, boundary, and accessibility |
-|---|---|---|---|
-{{CAPTION_AUDIT_TABLE_ROWS}}
+| Audit details | Records |
+|---|---:|
+| Caption and accessibility records | {{CAPTION_AUDIT_RECORD_COUNT}} |
 
 : Code-owned caption, source-data, and accessibility audit. {#tbl:caption_audit}
 
-| Key | Record and citations | DOI and URL | Verification | Supported claim / engineering / limitation |
-|---|---|---|---|---|
-{{EVIDENCE_AUDIT_TABLE_ROWS}}
+{{CAPTION_AUDIT_RECORD_BLOCKS}}
+
+| Audit details | Records |
+|---|---:|
+| Evidence and citation records | {{EVIDENCE_AUDIT_RECORD_COUNT}} |
 
 : Source-tiered evidence, DOI/URL verification, exact supported claims, engineering departures, limitations, and explicit planned/input-required gaps. {#tbl:evidence_audit}
 
-| Label | Definition and symbols | Implementation and tests | Figures and claim level |
-|---|---|---|---|
-{{FORMALISM_TABLE_ROWS}}
+{{EVIDENCE_AUDIT_RECORD_BLOCKS}}
+
+| Audit details | Records |
+|---|---:|
+| Formalism traceability records | {{FORMALISM_RECORD_COUNT}} |
 
 : Formal equation-to-code traceability. {#tbl:formalism}
 
-| Claim ID | Claim and level | Basis | Lineage and limitation |
-|---|---|---|---|
-{{CLAIM_LEDGER_TABLE_ROWS}}
+{{FORMALISM_RECORD_BLOCKS}}
+
+| Audit details | Records |
+|---|---:|
+| Claim lineage records | {{CLAIM_LEDGER_RECORD_COUNT}} |
 
 : Claim ledger separating code-derived facts, scholarship, engineering departures, limitations, scope, and observer hypotheses. {#tbl:claim_ledger}
+
+{{CLAIM_LEDGER_RECORD_BLOCKS}}
 
 The source-tiered evidence table [@tbl:evidence_audit], caption audit
 [@tbl:caption_audit], formalism registry [@tbl:formalism], and claim ledger
 [@tbl:claim_ledger] are generated sidecars. They provide a publication appendix
 without duplicating mutable counts or silently converting literature statements
-into package results.
+into package results. Each index table is followed by its complete audit records.
 
 Strict auditing compares scientific panels and data with fresh derivations from the trusted
 current code. Renderer, font and dependency identities bound exact raster replay;
