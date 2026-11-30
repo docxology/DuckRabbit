@@ -18,6 +18,18 @@ from .publication_specs import caption_variable_name
 from .taxonomy import ImplementationStatus, taxonomy_entries
 
 
+
+def _audit_record_blocks(headers: list[str], body: str) -> str:
+    """Give each table field full width without changing its display text."""
+    records = []
+    # The publication table writer flattens newlines and literal cell pipes.
+    for row in body.splitlines():
+        cells = row.removeprefix("| ").removesuffix(" |").split(" | ")
+        fields = zip(headers, cells, strict=True)
+        records.append("\n\n".join(f"**{header}.** {cell}" for header, cell in fields))
+    return "\n\n".join(records)
+
+
 def generate_variables() -> dict[str, object]:
     """Build manuscript values from the live registry, not prose constants."""
     entries = taxonomy_entries()
@@ -63,6 +75,22 @@ def generate_variables() -> dict[str, object]:
         "FORMALISM_TABLE_ROWS": table_payloads["formalism_traceability_table"]["body"],
         "CLAIM_LEDGER_TABLE_ROWS": table_payloads["claim_ledger_table"]["body"],
     }
+    for stem, prefix in (
+        ("caption_audit_table", "CAPTION_AUDIT"),
+        ("evidence_source_audit_table", "EVIDENCE_AUDIT"),
+        ("formalism_traceability_table", "FORMALISM"),
+        ("claim_ledger_table", "CLAIM_LEDGER"),
+    ):
+        table = table_payloads[stem]
+        variables[f"{prefix}_RECORD_COUNT"] = len(table["records"])
+        blocks = _audit_record_blocks(table["headers"], table["body"])
+        if stem == "caption_audit_table":
+            # Give this long evidence identifier the renderer's inline-code wrapping.
+            blocks = blocks.replace(
+                r", formalism:eq:temporal\_spectral\_metrics",
+                ", `formalism:eq:temporal_spectral_metrics`",
+            )
+        variables[f"{prefix}_RECORD_BLOCKS"] = blocks
     for spec in publication_caption_specs():
         variables[caption_variable_name(spec.stem, "caption")] = spec.rendered_caption
         variables[caption_variable_name(spec.stem, "alt")] = spec.alt_text
