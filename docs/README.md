@@ -33,12 +33,13 @@ are observations of earlier bound inputs, not evergreen acceptance.
 - [Manuscript source map](manuscript/README.md): chapter/variable ownership;
   use the publication recipe above for non-destructive current commands.
 
-The designated current-source staging path is
-`output/visual-review-2026-11-08/`. Its own
-source, native-gate and visual-review receipts define what was accepted. The retained
-[`output/review-2026-11-08/`](../output/review-2026-11-08/) is the prior
-15-scientific-figure baseline, not proof of the refreshed source. Keep both
-separate from old root deliveries and the immutable v0.5.0 archive.
+The designated local staging path is `output/visual-review-2026-11-08/`.
+Generate the bundle locally by following the [publication procedure](publication.md).
+The [signed-default verification](https://github.com/docxology/DuckRabbit/issues/11)
+and [merged layout correction](https://github.com/docxology/DuckRabbit/pull/12)
+record the PDF, HTML and slides checks for commit `abf8d84e`. The retained
+[`output/review-2026-11-08/`](../output/review-2026-11-08/) is the earlier
+15-scientific-figure baseline. Its receipts apply to that earlier source.
 
 ## Test software and preserve security/scientific boundaries
 
