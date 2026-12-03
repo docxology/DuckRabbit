@@ -63,7 +63,9 @@ for a verified local build.
 Version 0.5.0 is published under concept DOI `10.5281/zenodo.21419693` and version
 DOI `10.5281/zenodo.21419694`. The current version is 0.6.0, unreleased, with
 empty DOI and `doi_status: forthcoming`; it does not revise that archive.
-`output/review-2026-11-08/` is a frozen prior 15-figure snapshot, not evidence
-for the new 16-figure source. A separate `output/visual-review-2026-11-08/`
-is the designated integration-review destination; its own fresh receipts define
-acceptance rather than this guide or the older snapshot.
+The retained [November snapshot](../../output/review-2026-11-08/) records the
+earlier 15-figure build. Use `output/visual-review-2026-11-08/` as a local
+integration-review destination when generating the 16-figure bundle. The
+[signed-default verification](https://github.com/docxology/DuckRabbit/issues/11)
+and [merged layout correction](https://github.com/docxology/DuckRabbit/pull/12)
+record the rendered outputs and checks for commit `abf8d84e`.
