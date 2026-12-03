@@ -2,7 +2,7 @@
 
 This is the entry point for **current, source-owned guidance**. Version 0.6.0
 is **unreleased**, DOI forthcoming. [Roadmap](roadmap.md) and
-[Release history](releases/CHANGELOG.md) own backlog/release status; dated reports below
+[Release records](releases/README.md) own backlog/release status; dated reports below
 are observations of earlier bound inputs, not evergreen acceptance.
 
 ## Install and use stimuli
@@ -65,6 +65,9 @@ unresolved scholarly identities remain blockers; use dated evidence only for
 the exact observation it records.
 
 ## Dated historical receipts
+
+The [archive index](archive/README.md) points to the dated manuscript status
+and the earlier retained November review bundle.
 
 These documents and their retained output trees are read-only history. Their
 source hashes, environments, commands, and limitations determine what they
