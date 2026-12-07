@@ -1,5 +1,7 @@
 # DuckRabbit
 
+**Publication:** DuckRabbit — Daniel Ari Friedman. Archived on Zenodo: [10.5281/zenodo.21419694](https://doi.org/10.5281/zenodo.21419694) · [Cite this work](CITATION.cff)
+
 DuckRabbit generates visual, auditory, temporal, and audiovisual stimuli from
 typed Python requests. Requests with the same seed and parameters produce
 identical canonical media. Export PNG, WAV, GIF, MP4, or NPZ and verify the
