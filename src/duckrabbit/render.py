@@ -256,7 +256,10 @@ def generate_artifact(
     format_name: str | MediaFormat | None = None,
     output_spec: OutputSpec | None = None,
 ) -> tuple[CanonicalArtifact, dict[str, object]]:
-    """Generate canonical media, optionally encode it, inspect it, and write v2 provenance."""
+    """Generate canonical media, optionally encode it, inspect it, and write v2 provenance.
+
+    Generating without a manifest requires an encoded destination without a sidecar.
+    """
     parameters = parameters if parameters is not None else default_parameters(illusion_id)
     artifact = default_registry.generate(illusion_id, parameters, seed=seed)
     spec = output_spec or OutputSpec()
@@ -273,6 +276,11 @@ def generate_artifact(
         output_dir.mkdir(parents=True, exist_ok=True)
         output_path = output_dir / f"{illusion_id.replace('.', '_')}.{selected_format.value}"
         sidecar_path = output_path.with_suffix(output_path.suffix + ".json")
+        if not spec.include_manifest and (sidecar_path.exists() or sidecar_path.is_symlink()):
+            raise FileExistsError(
+                f"manifest already exists: {sidecar_path}. "
+                "Use a different output directory or generate with a manifest."
+            )
         for destination in (output_path, sidecar_path):
             if destination.exists() and not spec.overwrite:
                 raise FileExistsError(f"output already exists and overwrite is disabled: {destination}")
@@ -331,7 +339,7 @@ def generate_artifact(
             }
         )
         if spec.include_manifest:
-            manifest_path = output_path.with_suffix(output_path.suffix + ".json")
+            manifest_path = sidecar_path
     payload = _legacy_compatible_payload(manifest, output=output_path, manifest_path=manifest_path)
     if manifest_path is not None:
         saved_payload = {

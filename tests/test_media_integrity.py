@@ -215,11 +215,18 @@ def test_real_audiovisual_sync_uses_onsets_not_unequal_stream_ends(
     assert any("sync_offset_ms" in error for error in failed["errors"])
 
 
-def test_manifest_only_collision_prevents_any_media_output(tmp_path: Path):
+@pytest.mark.parametrize(
+    ("spec", "message"),
+    [
+        (OutputSpec(overwrite=False), "overwrite is disabled"),
+        (OutputSpec(include_manifest=False), "manifest already exists"),
+    ],
+)
+def test_manifest_only_collision_prevents_any_media_output(tmp_path: Path, spec: OutputSpec, message: str):
     sidecar = tmp_path / "visual_duck_rabbit.png.json"
     sidecar.write_bytes(b"retained provenance")
-    with pytest.raises(FileExistsError):
-        generate_artifact("visual.duck_rabbit", output_dir=tmp_path, output_spec=OutputSpec(overwrite=False))
+    with pytest.raises(FileExistsError, match=message):
+        generate_artifact("visual.duck_rabbit", output_dir=tmp_path, output_spec=spec)
     assert sidecar.read_bytes() == b"retained provenance"
     assert not (tmp_path / "visual_duck_rabbit.png").exists()
 

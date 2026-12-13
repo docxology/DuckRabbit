@@ -43,9 +43,12 @@ uv run python -m duckrabbit verify output/media/audiovisual_sound_induced_flash.
 
 Select a compatible `--format` from `png`, `wav`, `gif`, `mp4`, and `npz`.
 NPZ preserves canonical float32 arrays and clocks; PNG and PCM delivery involve
-quantization. `--seed` controls the deterministic request and `--no-overwrite`
-protects existing media paths. Default generation can replace its named files;
-keep historical bundles out of exploratory output directories.
+quantization. `--seed` controls the deterministic request. `--no-overwrite`
+protects the existing media and manifest. `--no-manifest` writes only the
+media and requires a destination without an existing sidecar. Use a different
+output directory or generate with a manifest when a sidecar exists. Default
+generation can replace its named files. Keep historical bundles out of
+exploratory output directories.
 
 ## Validate JSON parameter overrides before generation
 

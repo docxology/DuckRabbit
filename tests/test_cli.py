@@ -29,6 +29,30 @@ def test_generate_command_writes_artifact_and_manifest(tmp_path, capsys):
     assert (tmp_path / "visual_duck_rabbit.png.json").exists()
 
 
+def test_generate_without_manifest_preserves_an_existing_verified_pair(tmp_path, capsys):
+    command = ["generate", "audio.auditory_continuity", "--output-dir", str(tmp_path)]
+    assert main([*command, "--seed", "5"]) == 0
+    capsys.readouterr()
+    audio = tmp_path / "audio_auditory_continuity.wav"
+    sidecar = audio.with_suffix(".wav.json")
+    original_audio = audio.read_bytes()
+    original_sidecar = sidecar.read_bytes()
+
+    assert main([*command, "--seed", "6", "--no-manifest"]) == 1
+    report = json.loads(capsys.readouterr().out)
+    assert report["error_type"] == "FileExistsError"
+    assert "manifest already exists" in report["errors"][0]
+    assert audio.read_bytes() == original_audio
+    assert sidecar.read_bytes() == original_sidecar
+    assert main(["verify", str(sidecar)]) == 0
+    capsys.readouterr()
+
+    assert main([*command, "--seed", "6"]) == 0
+    assert audio.read_bytes() != original_audio
+    assert sidecar.read_bytes() != original_sidecar
+    assert main(["verify", str(sidecar)]) == 0
+
+
 def test_cli_inspect_and_verify_commands(tmp_path, capsys):
     assert main(["generate", "visual.duck_rabbit", "--output-dir", str(tmp_path)]) == 0
     capsys.readouterr()
