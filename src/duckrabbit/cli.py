@@ -66,7 +66,9 @@ def build_parser() -> argparse.ArgumentParser:
             command_parser.add_argument("--output-dir", type=Path, default=Path("output/media"))
             command_parser.add_argument("--format", dest="format_name", choices=[fmt.value for fmt in MediaFormat])
             command_parser.add_argument("--seed", type=int, default=0)
-            command_parser.add_argument("--no-manifest", action="store_true")
+            command_parser.add_argument(
+                "--no-manifest", action="store_true", help="omit the manifest when the destination has no sidecar"
+            )
             command_parser.add_argument("--no-overwrite", action="store_true")
     publish_parser = subparsers.add_parser("publish", help="generate figures, tables, and publication registries")
     publish_parser.add_argument("--output-dir", type=Path, default=Path("output"))
