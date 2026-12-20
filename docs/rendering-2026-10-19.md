@@ -2,7 +2,7 @@
 
 The [source closeout](closeout-2026-10-19.md) was committed and pushed as
 `5c25ffc31999c256b9d28d83942c41bb0fad33a5`; remote equality and a clean
-worktree were verified under GitVault repository-specific admission. This
+worktree were verified under the repository’s access controls. This
 follow-up builds that source for **digital manuscript review**, not a new
 release or archival/print-accessibility certification.
 
