@@ -28,6 +28,8 @@ are observations of earlier bound inputs, not evergreen acceptance.
 - [Visualization contracts and review](visualization.md): live versus historical
   figure counts, scientific graphical abstract versus editorial cover, signal
   envelope/source-data interpretation, typography, and actual visual inspection.
+- [Graphical abstract assets](assets/README.md): the repository preview, its source
+  summary, and the separate generated manuscript figure.
 - [Publication workflow](publication.md): canonical native bundle recipe,
   Markdown hydration, strict replay, and isolated optional typesetting.
 - [Manuscript source map](manuscript/README.md): chapter/variable ownership;
