@@ -16,6 +16,7 @@ are observations of earlier bound inputs, not evergreen acceptance.
 
 ## Understand the API and architecture
 
+- [Stimulus interfaces](api/README.md): typed catalog, in-memory images, encoded outputs, and manifests.
 - [Architecture and module ownership](architecture.md): typed request → registry
   → canonical artifact → adapter → inspection/manifest → publication boundaries.
 - [Contributor instructions](agent_instructions.md): where a change belongs,
