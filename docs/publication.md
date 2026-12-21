@@ -132,6 +132,12 @@ Use Git, uv, Pandoc, matching pandoc-crossref, and TeX with XeLaTeX. Use a
 fresh Template checkout and a clean worktree for the current DuckRabbit commit.
 [Template prerequisites](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/RUN_GUIDE.md)
 
+For the combined PDF, the pinned renderer loads `unicode-math` and its
+`fontspec` dependency before adding the project preamble. The TeX
+installation needs `latinmodern-math.otf`. The preamble uses JuliaMono for
+monospace text when installed, then DejaVu Sans Mono when available, and
+leaves the existing monospace selection in place when neither is installed.
+
 ```sh
 template_dir=/absolute/path/to/template
 project_dir="$template_dir/projects/working/DuckRabbit"
