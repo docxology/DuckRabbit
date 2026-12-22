@@ -32,9 +32,13 @@ own protocol, estimand, and planned uncertainty procedure.
 
 {{FIGURE_CAPTION_SCHOLARSHIP_MAP}}
 
-The source map [@fig:scholarship_map] and [@tbl:evidence_audit] make five
-distinctions explicit: a primary demonstration, a review, a theoretical
-account, DuckRabbit's engineering basis, and an evidence limitation. Brugger's
+The source map [@fig:scholarship_map] and the evidence audit
+[@tbl:evidence_audit] distinguish six roles. The figure counts citations for
+primary demonstrations, reviews or syntheses, and theoretical accounts. Its
+source data also record DuckRabbit's engineering basis, evidence limitations,
+and planned or input-required implementation gaps. The audit table combines
+these last three fields in a lineage row for each catalog entry and records
+the missing contract where specified. Brugger's
 duck/rabbit study documents variation across figure variants and observers;
 this supports a careful ambiguity-family record, not a universal bistability
 claim [@brugger1999duckrabbit]. Yildiz et al. review competing explanations of
@@ -160,6 +164,7 @@ observer result or replaces display calibration or behavioral data.
 
 Formalism checks resolve contained package/test paths, manuscript labels and
 figure links; file existence is traceability, not proof of mathematical equivalence.
-The network evidence audit covers {{SCHOLARLY_SOURCES}} evidence sources, not every
-manuscript reference. URL reachability, bibliographic identity, full-text support
-and observer validity remain distinct evidence obligations.
+The checked-in evidence matrix contains {{SCHOLARLY_SOURCES}} source records.
+A separate network audit reports resolver reachability and DOI metadata outcomes
+for that registry. Bibliographic identity, full-text support, and observer
+validity remain distinct evidence obligations.
