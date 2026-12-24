@@ -1,5 +1,5 @@
 {
-  "figure_count": 15,
+  "figure_count": 16,
   "figures": [
     {
       "accessibility": {
@@ -32,21 +32,21 @@
       },
       "path": "output/figures/architecture.png",
       "seed": 0,
-      "sha256": "47fd0df3bfb8c647453c329e5b666ce0a47365d512414500a0832848d1262fe8",
+      "sha256": "2a07cfe61e44cd338c6a9b37c3743dc8fe8d6b505d13a53fcb9dcb19fe9d7d3c",
       "source_data": "output/data/architecture.json",
       "source_data_sha256": "56dfe00d4ab4a94c4ec186860adb6f6443b8aaa3826c5e40eddbaca92d590814",
       "title": "Architecture and provenance pipeline",
       "visual_qa": {
-        "height_px": 760,
+        "height_px": 740,
         "mode": "RGB",
         "scales": [
           "full",
           "thumbnail"
         ],
-        "thumbnail_height_px": 135,
-        "thumbnail_sha256": "5798a8a9c6f369b907a6a84346e953e4be613298b6d5a1d1a7f192019da10176",
+        "thumbnail_height_px": 125,
+        "thumbnail_sha256": "d7f4a96720f0e462124dfd177cda226cb7220a40bd4265fa32472de69cd9bd06",
         "thumbnail_width_px": 320,
-        "width_px": 1800
+        "width_px": 1900
       }
     },
     {
@@ -80,19 +80,19 @@
       },
       "path": "output/figures/catalog_matrix.png",
       "seed": 0,
-      "sha256": "1c2f042ebee7234da6651f87ef5457ddff7748a512eb40acfaa585172b45ddde",
+      "sha256": "1686f1dfe5327908a01808e20031c675ce1c6e9b3aa614f2835dbd02ad161f87",
       "source_data": "output/data/catalog_matrix.json",
-      "source_data_sha256": "eb9b709b1f5074c18806ae516f7f64f15b7b21127ebaa728cb91c1a661390d6d",
+      "source_data_sha256": "22014b5c16cccae5b95bdd478f191c35f9ed6957692039e79c774f06ba553fed",
       "title": "Catalog taxonomy and scholarship",
       "visual_qa": {
-        "height_px": 1700,
+        "height_px": 1242,
         "mode": "RGB",
         "scales": [
           "full",
           "thumbnail"
         ],
-        "thumbnail_height_px": 286,
-        "thumbnail_sha256": "b4b45802ce4d0be0fa27ca781edfbf7971cff4aba25e6af2090b442c084ddcab",
+        "thumbnail_height_px": 209,
+        "thumbnail_sha256": "be9036088363d6131461576d5f3f7bebb392c2aaacd473ac13a0f0d17918a3ae",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -105,8 +105,8 @@
       },
       "alt_text": "A 9-panel gallery shows every currently implemented visual catalog entry, with stable IDs and physical raster summaries: Duck-rabbit ambiguous figure, Simultaneous contrast stimulus, Apparent-motion frame sequence, M\u00fcller-Lyer geometric illusion, Poggendorff geometric illusion, Ponzo perspective illusion, Kanizsa illusory-contour triangle, Ebbinghaus context-size illusion, Z\u00f6llner orientation illusion.",
       "boundary_statement": "The figure establishes coverage of the package's implemented visual constructions and their deterministic raster facts. It does not establish that any viewer will perceive the named signature, nor that the set is exhaustive of the visual-illusion literature.",
-      "caption": "What this figure shows: A 9-panel gallery shows every currently implemented visual catalog entry, with stable IDs and physical raster summaries: Duck-rabbit ambiguous figure, Simultaneous contrast stimulus, Apparent-motion frame sequence, M\u00fcller-Lyer geometric illusion, Poggendorff geometric illusion, Ponzo perspective illusion, Kanizsa illusory-contour triangle, Ebbinghaus context-size illusion, Z\u00f6llner orientation illusion. This complete gallery presents one deterministic representative from each of the 9 currently implemented visual catalog entries: Duck-rabbit ambiguous figure, Simultaneous contrast stimulus, Apparent-motion frame sequence, M\u00fcller-Lyer geometric illusion, Poggendorff geometric illusion, Ponzo perspective illusion, Kanizsa illusory-contour triangle, Ebbinghaus context-size illusion, Z\u00f6llner orientation illusion. The panel therefore covers the package's available visual families\u2014ambiguous figure, contrast, apparent motion, geometric context, illusory contour, contextual size, and orientation-related constructions\u2014using typed defaults at seed 0. For the temporally expressed apparent-motion entry, the displayed tile is its first frame and the source data preserve the full sequence. The source data sidecar output/data/visual_panel.json records the stable ID, generator parameters, canonical SHA-256 digest, Rec. 709 or grayscale luminance statistics, raster-level counts, and parameter boundary for every tile. Controls: one default typed parameter object per implemented visual entry; seed s=0; dimensions, luminance bounds, grayscale, and quantization controls remain in each generator schema; temporal entries display their first frame but retain sequence metrics. Objective facts: per tile: mean and standard-deviation relative luminance, unique raster levels, and canonical SHA-256 digest; temporal entries additionally retain frame count, frame rate, and frame deltas; definitions and units are in the source data JSON. Claim level: canonical_stimulus. Source data: output/data/visual_panel.json (SHA-256 digest recorded in the figure registry). Evidence lineage: gregory1997visual, brugger1999duckrabbit, howe2005muller, morgan1999poggendorff, fisher1967ponzo, yildiz2022ponzo, kanizsa1976contours, mruczek2015ebbinghaus, earle1995zollner, wertheimer1912motion, sekuler1996wertheimer. Limitations: The gallery is complete for implemented visual entries in this package, not a complete survey of visual illusions; literature families, historical displays, and DuckRabbit rasters are not pixel-identical by default. Viewing scale, display calibration, viewing distance, and observer conditions can change the relevance of a construction; the gallery does not measure an observer's perceptual report. Boundary: The figure establishes coverage of the package's implemented visual constructions and their deterministic raster facts. It does not establish that any viewer will perceive the named signature, nor that the set is exhaustive of the visual-illusion literature.",
-      "caption_core": "This complete gallery presents one deterministic representative from each of the 9 currently implemented visual catalog entries: Duck-rabbit ambiguous figure, Simultaneous contrast stimulus, Apparent-motion frame sequence, M\u00fcller-Lyer geometric illusion, Poggendorff geometric illusion, Ponzo perspective illusion, Kanizsa illusory-contour triangle, Ebbinghaus context-size illusion, Z\u00f6llner orientation illusion. The panel therefore covers the package's available visual families\u2014ambiguous figure, contrast, apparent motion, geometric context, illusory contour, contextual size, and orientation-related constructions\u2014using typed defaults at seed 0. For the temporally expressed apparent-motion entry, the displayed tile is its first frame and the source data preserve the full sequence. The source data sidecar output/data/visual_panel.json records the stable ID, generator parameters, canonical SHA-256 digest, Rec. 709 or grayscale luminance statistics, raster-level counts, and parameter boundary for every tile.",
+      "caption": "What this figure shows: A 9-panel gallery shows every currently implemented visual catalog entry, with stable IDs and physical raster summaries: Duck-rabbit ambiguous figure, Simultaneous contrast stimulus, Apparent-motion frame sequence, M\u00fcller-Lyer geometric illusion, Poggendorff geometric illusion, Ponzo perspective illusion, Kanizsa illusory-contour triangle, Ebbinghaus context-size illusion, Z\u00f6llner orientation illusion. This complete gallery presents one deterministic representative from each of the 9 currently implemented visual catalog entries: Duck-rabbit ambiguous figure, Simultaneous contrast stimulus, Apparent-motion frame sequence, M\u00fcller-Lyer geometric illusion, Poggendorff geometric illusion, Ponzo perspective illusion, Kanizsa illusory-contour triangle, Ebbinghaus context-size illusion, Z\u00f6llner orientation illusion. The panel therefore covers the package's available visual families\u2014ambiguous figure, contrast, apparent motion, geometric context, illusory contour, contextual size, and orientation-related constructions\u2014using typed defaults at seed 0. For the temporally expressed apparent-motion entry, the displayed tile is its first frame and the source data preserve the full sequence. The source data sidecar output/data/visual_panel.json records the stable ID, generator parameters, canonical SHA-256 digest, grayscale code-value or Rec. 709-weighted RGB proxy statistics (no transfer conversion or display calibration), raster-level counts, and parameter boundary for every tile. Controls: one default typed parameter object per implemented visual entry; seed s=0; dimensions, luminance bounds, grayscale, and quantization controls remain in each generator schema; temporal entries display their first frame but retain sequence metrics. Objective facts: per tile: mean and standard deviation of the declared uncalibrated channel-value proxy, unique raster levels, and canonical SHA-256 digest; temporal entries additionally retain frame count, frame rate, and frame deltas; definitions and units are in the source data JSON. Claim level: canonical_stimulus. Source data: output/data/visual_panel.json (SHA-256 digest recorded in the figure registry). Evidence lineage: gregory1997visual, brugger1999duckrabbit, howe2005muller, morgan1999poggendorff, fisher1967ponzo, yildiz2022ponzo, kanizsa1976contours, mruczek2015ebbinghaus, earle1995zollner, wertheimer1912motion, sekuler1996wertheimer. Limitations: The gallery is complete for implemented visual entries in this package, not a complete survey of visual illusions; literature families, historical displays, and DuckRabbit rasters are not pixel-identical by default. Viewing scale, display calibration, viewing distance, and observer conditions can change the relevance of a construction; the gallery does not measure an observer's perceptual report. Boundary: The figure establishes coverage of the package's implemented visual constructions and their deterministic raster facts. It does not establish that any viewer will perceive the named signature, nor that the set is exhaustive of the visual-illusion literature.",
+      "caption_core": "This complete gallery presents one deterministic representative from each of the 9 currently implemented visual catalog entries: Duck-rabbit ambiguous figure, Simultaneous contrast stimulus, Apparent-motion frame sequence, M\u00fcller-Lyer geometric illusion, Poggendorff geometric illusion, Ponzo perspective illusion, Kanizsa illusory-contour triangle, Ebbinghaus context-size illusion, Z\u00f6llner orientation illusion. The panel therefore covers the package's available visual families\u2014ambiguous figure, contrast, apparent motion, geometric context, illusory contour, contextual size, and orientation-related constructions\u2014using typed defaults at seed 0. For the temporally expressed apparent-motion entry, the displayed tile is its first frame and the source data preserve the full sequence. The source data sidecar output/data/visual_panel.json records the stable ID, generator parameters, canonical SHA-256 digest, grayscale code-value or Rec. 709-weighted RGB proxy statistics (no transfer conversion or display calibration), raster-level counts, and parameter boundary for every tile.",
       "claim_level": "canonical_stimulus",
       "controls": "one default typed parameter object per implemented visual entry; seed s=0; dimensions, luminance bounds, grayscale, and quantization controls remain in each generator schema; temporal entries display their first frame but retain sequence metrics",
       "evidence_references": [
@@ -130,26 +130,26 @@
         "The gallery is complete for implemented visual entries in this package, not a complete survey of visual illusions; literature families, historical displays, and DuckRabbit rasters are not pixel-identical by default.",
         "Viewing scale, display calibration, viewing distance, and observer conditions can change the relevance of a construction; the gallery does not measure an observer's perceptual report."
       ],
-      "objective_facts": "per tile: mean and standard-deviation relative luminance, unique raster levels, and canonical SHA-256 digest; temporal entries additionally retain frame count, frame rate, and frame deltas; definitions and units are in the source data JSON",
+      "objective_facts": "per tile: mean and standard deviation of the declared uncalibrated channel-value proxy, unique raster levels, and canonical SHA-256 digest; temporal entries additionally retain frame count, frame rate, and frame deltas; definitions and units are in the source data JSON",
       "parameters": {
         "figure_stem": "visual_panel",
         "seed": 0
       },
       "path": "output/figures/visual_panel.png",
       "seed": 0,
-      "sha256": "753d1bff20e1c12b8a17176c0c767182eb25f8ca88860ca063510e2f54071c71",
+      "sha256": "437a1ac992cb71973d13fca9ea43669a62ca81db987ee9d59e77feced0eac328",
       "source_data": "output/data/visual_panel.json",
-      "source_data_sha256": "07fd18efc9401de0c3a8f942cabae9cc4650643861d542d307d7903e71c4ceee",
+      "source_data_sha256": "09aec1a31e988f99ed5d198972543c597fe335f7845432b4b124e38963790304",
       "title": "Complete panel of implemented visual constructions",
       "visual_qa": {
-        "height_px": 1770,
+        "height_px": 1840,
         "mode": "RGB",
         "scales": [
           "full",
           "thumbnail"
         ],
-        "thumbnail_height_px": 298,
-        "thumbnail_sha256": "1b31418d7e841eedace08d601da037781a29f1ca44d9f234e93d3ca6df6411ea",
+        "thumbnail_height_px": 310,
+        "thumbnail_sha256": "3c3f7b4c118565e9f0bc3c569e753e56c610eed217a6f62acde25059e3c7c8b6",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -184,7 +184,7 @@
       },
       "path": "output/figures/visual_sweep.png",
       "seed": 0,
-      "sha256": "76a4943b9bea1bc5809b0a4ed83911b4d6a9fcf32f6e65f6f803d09a12fb1c34",
+      "sha256": "d022784efbd268d0eb8e558e009edbef69c4bc835d4d5b7f70194f38a3edc62c",
       "source_data": "output/data/visual_sweep.json",
       "source_data_sha256": "67d9ecff4ccaba01d7f9f0a0cd3dcce967e274447fcf84e7b491d9ac9224741b",
       "title": "Visual parameter sweep with physical readouts",
@@ -196,7 +196,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 187,
-        "thumbnail_sha256": "c101859b2858a515f33ac4bc5e1a19dea4424458314c0a40fa9f8b65fa970cf7",
+        "thumbnail_sha256": "61587fd33bf264b0aa88897d2891701e0433d5952a607930fae8c73c12b8497d",
         "thumbnail_width_px": 320,
         "width_px": 1800
       }
@@ -207,10 +207,10 @@
         "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
         "text_labels": true
       },
-      "alt_text": "Six ordered frames are labeled with timestamps and paired with a line plot of adjacent-frame normalized pixel differences.",
+      "alt_text": "Six ordered canonical frames have timestamps in seconds and a plot of adjacent-frame normalized pixel differences labeled by transition index.",
       "boundary_statement": "The figure documents temporal structure rather than the presence, direction, or strength of perceived motion.",
-      "caption": "What this figure shows: Six ordered frames are labeled with timestamps and paired with a line plot of adjacent-frame normalized pixel differences. The frame strip exposes the order and timestamps of the apparent-motion construction, while the lower trace reports adjacent-frame mean absolute pixel differences. Source data output/data/temporal_sequence.json preserve frame count, frame rate, reduced rational timebase, timestamps in seconds, and the nonzero transition series; seed 0 identifies the generated sequence. Controls: visual.apparent_motion default typed parameters; frame rate and frame count from the canonical sequence; seed s=0. Objective facts: timestamps in seconds, frame rate in frames/s, frame count, rational timebase, and adjacent-frame normalized pixel difference. Claim level: physical_metric. Source data: output/data/temporal_sequence.json (SHA-256 digest recorded in the figure registry). Evidence lineage: wertheimer1912motion, sekuler1996wertheimer. Limitations: Frame succession and frame deltas are physical file properties; playback timing, display persistence, and motion reports require a controlled observer task. Boundary: The figure documents temporal structure rather than the presence, direction, or strength of perceived motion.",
-      "caption_core": "The frame strip exposes the order and timestamps of the apparent-motion construction, while the lower trace reports adjacent-frame mean absolute pixel differences. Source data output/data/temporal_sequence.json preserve frame count, frame rate, reduced rational timebase, timestamps in seconds, and the nonzero transition series; seed 0 identifies the generated sequence.",
+      "caption": "What this figure shows: Six ordered canonical frames have timestamps in seconds and a plot of adjacent-frame normalized pixel differences labeled by transition index. The frame strip exposes zero-based frame order and canonical timestamps of the apparent-motion construction. The lower trace reports mean absolute pixel difference for each transition k \u2192 k+1 on an explicitly labeled data-scaled axis. Source data output/data/temporal_sequence.json preserve canonical digest, frame count and rate, reduced rational frame rate in frames/s, timestamps in seconds, transition definition, complete delta series and plotted range; seed 0 identifies the generated sequence. Controls: visual.apparent_motion default typed parameters; frame rate and frame count from the canonical sequence; seed s=0. Objective facts: timestamps in seconds, frame rate in frames/s, frame count, rational frame rate in frames/s, and adjacent-frame normalized pixel difference. Claim level: physical_metric. Source data: output/data/temporal_sequence.json (SHA-256 digest recorded in the figure registry). Evidence lineage: wertheimer1912motion, sekuler1996wertheimer. Limitations: Frame succession and deltas are canonical construction properties, not decoded timing measurements; playback timing, display persistence, and motion reports require a controlled observer task. Boundary: The figure documents temporal structure rather than the presence, direction, or strength of perceived motion.",
+      "caption_core": "The frame strip exposes zero-based frame order and canonical timestamps of the apparent-motion construction. The lower trace reports mean absolute pixel difference for each transition k \u2192 k+1 on an explicitly labeled data-scaled axis. Source data output/data/temporal_sequence.json preserve canonical digest, frame count and rate, reduced rational frame rate in frames/s, timestamps in seconds, transition definition, complete delta series and plotted range; seed 0 identifies the generated sequence.",
       "claim_level": "physical_metric",
       "controls": "visual.apparent_motion default typed parameters; frame rate and frame count from the canonical sequence; seed s=0",
       "evidence_references": [
@@ -222,18 +222,18 @@
       "generator": "duckrabbit.publication.generate_publication_outputs",
       "label": "fig:temporal_sequence",
       "limitations": [
-        "Frame succession and frame deltas are physical file properties; playback timing, display persistence, and motion reports require a controlled observer task."
+        "Frame succession and deltas are canonical construction properties, not decoded timing measurements; playback timing, display persistence, and motion reports require a controlled observer task."
       ],
-      "objective_facts": "timestamps in seconds, frame rate in frames/s, frame count, rational timebase, and adjacent-frame normalized pixel difference",
+      "objective_facts": "timestamps in seconds, frame rate in frames/s, frame count, rational frame rate in frames/s, and adjacent-frame normalized pixel difference",
       "parameters": {
         "figure_stem": "temporal_sequence",
         "seed": 0
       },
       "path": "output/figures/temporal_sequence.png",
       "seed": 0,
-      "sha256": "d98b2b8f364ebe9f1cbb8c5f4cfe3daa5658fe6a4846b4fb4ce08569382ae09f",
+      "sha256": "8412b555e9b3acf64292460d46c32d674a69d4f2298c5207a954186c6295e534",
       "source_data": "output/data/temporal_sequence.json",
-      "source_data_sha256": "de8158e5d09d8e5868b5c566223a51dafca6cc0b4e5b3d11284d64b5bc854a06",
+      "source_data_sha256": "eb391638fafadadbb90abc393eadc92abb751796c0b2cca2cdfbb7d570d873bc",
       "title": "Temporal sequence, clock, and frame deltas",
       "visual_qa": {
         "height_px": 820,
@@ -243,7 +243,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 138,
-        "thumbnail_sha256": "a813ae987646d706683e6fd5294dc9f62618f0fa93667ba46804eba3815eb2c2",
+        "thumbnail_sha256": "59afa10521c76acc444959a36c25d8682f2a6f5c9c855f04cc7421e3191e47b7",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -254,12 +254,12 @@
         "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
         "text_labels": true
       },
-      "alt_text": "Five labeled rows show canonical audio waveforms, relative one-sided spectral bars, RMS and peak in normalized amplitude, and spectral summaries in hertz.",
+      "alt_text": "Five labeled rows show channel-preserving audio extrema bins, relative one-sided spectral bars, normalized RMS and peak, and spectral summaries in hertz.",
       "boundary_statement": "The figure compares generated signal properties and literature-linked families; it does not establish pitch, continuity, or stream organization for a listener.",
-      "caption": "What this figure shows: Five labeled rows show canonical audio waveforms, relative one-sided spectral bars, RMS and peak in normalized amplitude, and spectral summaries in hertz. Five implemented auditory constructions\u2014Shepard tone, missing fundamental, tritone paradox, octave illusion, and auditory continuity\u2014are shown as canonical waveforms with compact one-sided FFT summaries. Source data output/data/audio_signals.json records sample rate, channel layout, RMS, peak, spectral centroid, bandwidth, crest factor, canonical digest, and the declared display-bin convention; no pitch or stream report is inferred. Controls: default typed audio parameters; per-generator channel layout and sample rate; seed s=0; one-sided FFT display with 48 sampled bins. Objective facts: RMS and peak in normalized amplitude; spectral centroid and bandwidth in Hz; sample rate in samples/s; channel layout and canonical SHA-256 digest. Claim level: physical_metric. Source data: output/data/audio_signals.json (SHA-256 digest recorded in the figure registry). Evidence lineage: shepard1984scale, zatorre2005missing, deutsch1986tritone, repp1997tritone, deutsch1974octave, warren1970continuity, riecke2011continuity. Limitations: Playback level, transducer response, dichotic separation, masker design, and listener judgments are external to the canonical buffer. Boundary: The figure compares generated signal properties and literature-linked families; it does not establish pitch, continuity, or stream organization for a listener.",
-      "caption_core": "Five implemented auditory constructions\u2014Shepard tone, missing fundamental, tritone paradox, octave illusion, and auditory continuity\u2014are shown as canonical waveforms with compact one-sided FFT summaries. Source data output/data/audio_signals.json records sample rate, channel layout, RMS, peak, spectral centroid, bandwidth, crest factor, canonical digest, and the declared display-bin convention; no pitch or stream report is inferred.",
+      "caption": "What this figure shows: Five labeled rows show channel-preserving audio extrema bins, relative one-sided spectral bars, normalized RMS and peak, and spectral summaries in hertz. Five implemented auditory constructions\u2014Shepard tone, missing fundamental, tritone paradox, octave illusion, and auditory continuity\u2014are displayed as per-channel all-sample min/max envelopes with one-sided FFT summaries. Every sample contributes to one contiguous half-open bin, including the final partial bin; the vertical range is drawn at the bin midpoint and does not recover within-bin waveform or extremum timing. Source data output/data/audio_signals.json records bin sample boundaries, minima and maxima, sample rate, channel indices, RMS, peak, spectral centroid, bandwidth, crest factor, canonical digest, and spectral normalization; no pitch or stream report is inferred. Controls: default typed audio parameters and sample rates at seed 0; disjoint all-sample per-channel extrema bins; one-sided FFT display with 48 frequency-labelled peak-magnitude bands. Objective facts: RMS and peak in normalized amplitude; centroid and bandwidth in Hz; crest as a ratio; sample rate in samples/s; exact bin sample boundaries and canonical SHA-256 digest. Claim level: physical_metric. Source data: output/data/audio_signals.json (SHA-256 digest recorded in the figure registry). Evidence lineage: shepard1984scale, zatorre2005missing, deutsch1986tritone, repp1997tritone, deutsch1974octave, warren1970continuity, riecke2011continuity. Limitations: Extrema aggregation preserves amplitude bounds, not within-bin sample order or event time. Playback level, transducer response, dichotic separation, masker design, and listener judgments remain external. Boundary: The figure compares generated signal properties and literature-linked families; it does not establish pitch, continuity, or stream organization for a listener.",
+      "caption_core": "Five implemented auditory constructions\u2014Shepard tone, missing fundamental, tritone paradox, octave illusion, and auditory continuity\u2014are displayed as per-channel all-sample min/max envelopes with one-sided FFT summaries. Every sample contributes to one contiguous half-open bin, including the final partial bin; the vertical range is drawn at the bin midpoint and does not recover within-bin waveform or extremum timing. Source data output/data/audio_signals.json records bin sample boundaries, minima and maxima, sample rate, channel indices, RMS, peak, spectral centroid, bandwidth, crest factor, canonical digest, and spectral normalization; no pitch or stream report is inferred.",
       "claim_level": "physical_metric",
-      "controls": "default typed audio parameters; per-generator channel layout and sample rate; seed s=0; one-sided FFT display with 48 sampled bins",
+      "controls": "default typed audio parameters and sample rates at seed 0; disjoint all-sample per-channel extrema bins; one-sided FFT display with 48 frequency-labelled peak-magnitude bands",
       "evidence_references": [
         "shepard1984scale",
         "zatorre2005missing",
@@ -274,19 +274,19 @@
       "generator": "duckrabbit.publication.generate_publication_outputs",
       "label": "fig:audio_signals",
       "limitations": [
-        "Playback level, transducer response, dichotic separation, masker design, and listener judgments are external to the canonical buffer."
+        "Extrema aggregation preserves amplitude bounds, not within-bin sample order or event time. Playback level, transducer response, dichotic separation, masker design, and listener judgments remain external."
       ],
-      "objective_facts": "RMS and peak in normalized amplitude; spectral centroid and bandwidth in Hz; sample rate in samples/s; channel layout and canonical SHA-256 digest",
+      "objective_facts": "RMS and peak in normalized amplitude; centroid and bandwidth in Hz; crest as a ratio; sample rate in samples/s; exact bin sample boundaries and canonical SHA-256 digest",
       "parameters": {
         "figure_stem": "audio_signals",
         "seed": 0
       },
       "path": "output/figures/audio_signals.png",
       "seed": 0,
-      "sha256": "1d91eddc6a590882563526844a8fa6f275c1234667460c232a5a9528b0d24103",
+      "sha256": "375df35ca1712263209b289887ad83ff52d005ad2a6eae52dbdd47c8a3b3ea21",
       "source_data": "output/data/audio_signals.json",
-      "source_data_sha256": "eb58adad3ac3221bd50747bb91c1e193cb9b27777ed7f763a55f907055063c0a",
-      "title": "Auditory canonical signals and spectral summaries",
+      "source_data_sha256": "d4d1bae9b427833df2b45f56f69e16857b88831e01b152cb8323cfb6a46b3fa9",
+      "title": "Auditory canonical extrema and spectral summaries",
       "visual_qa": {
         "height_px": 1650,
         "mode": "RGB",
@@ -295,7 +295,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 278,
-        "thumbnail_sha256": "07cd88465111a3b0ece5b2cfc070b7feffae5397f6fedd7f4017d82fa2d62654",
+        "thumbnail_sha256": "2285de116a00994fe31d0b9e8a937929d68cf8136dadbe94cabd2871364fa690",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -306,10 +306,10 @@
         "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
         "text_labels": true
       },
-      "alt_text": "Two labeled traces share a time axis in seconds: video mean luminance and audio absolute amplitude, with signed synchronization and spatial offsets printed below.",
+      "alt_text": "Two labeled traces share a time axis in seconds: video mean channel-value proxy and audio absolute amplitude, with signed synchronization and spatial offsets printed below.",
       "boundary_statement": "A shared-clock construction is not evidence that observers bind the events at the declared or any other perceptual time.",
-      "caption": "What this figure shows: Two labeled traces share a time axis in seconds: video mean luminance and audio absolute amplitude, with signed synchronization and spatial offsets printed below. Video mean luminance and rectified audio amplitude are placed on a common time axis in seconds with video frame holds and actual audio sample timestamps for the sound-induced-flash construction. Source data output/data/audiovisual_timeline.json records the video frame clock, audio sampling clock, event traces, signed audio-minus-video synchronization offset in milliseconds, and normalized spatial discrepancy; alignment is declared by the generator, not estimated from perception. Controls: audiovisual.sound_induced_flash default shared timeline; declared sync offset \u0394AV and spatial offset; seed s=0. Objective facts: video frame-hold luminance and mean-channel absolute audio amplitude on shared time in seconds; \u0394AV in ms; spatial discrepancy in normalized units; frame and sample clocks in the sidecar. Claim level: physical_metric. Source data: output/data/audiovisual_timeline.json (SHA-256 digest recorded in the figure registry). Evidence lineage: shams2000sifi, hirst2020sound, vroomen2004temporal, hartcherobrien2011temporal. Limitations: Display refresh, audio hardware, event latency, and observer temporal binding are not measured by this figure. Boundary: A shared-clock construction is not evidence that observers bind the events at the declared or any other perceptual time.",
-      "caption_core": "Video mean luminance and rectified audio amplitude are placed on a common time axis in seconds with video frame holds and actual audio sample timestamps for the sound-induced-flash construction. Source data output/data/audiovisual_timeline.json records the video frame clock, audio sampling clock, event traces, signed audio-minus-video synchronization offset in milliseconds, and normalized spatial discrepancy; alignment is declared by the generator, not estimated from perception.",
+      "caption": "What this figure shows: Two labeled traces share a time axis in seconds: video mean channel-value proxy and audio absolute amplitude, with signed synchronization and spatial offsets printed below. Video mean channel-value proxy and rectified audio amplitude are placed on a common time axis in seconds with video frame holds and actual audio sample timestamps for the sound-induced-flash construction. Source data output/data/audiovisual_timeline.json records the video frame clock, audio sampling clock, event traces, signed audio-minus-video synchronization offset in milliseconds, and normalized spatial discrepancy; alignment is declared by the generator, not estimated from perception. Controls: audiovisual.sound_induced_flash default shared timeline; declared sync offset \u0394AV and spatial offset; seed s=0. Objective facts: video frame-hold grayscale/weighted-RGB proxy and mean-channel absolute audio amplitude on shared time in seconds; \u0394AV in ms; spatial discrepancy in normalized units; frame and sample clocks in the sidecar. Claim level: physical_metric. Source data: output/data/audiovisual_timeline.json (SHA-256 digest recorded in the figure registry). Evidence lineage: shams2000sifi, hirst2020sound, vroomen2004temporal, hartcherobrien2011temporal. Limitations: Display refresh, audio hardware, event latency, and observer temporal binding are not measured by this figure. Boundary: A shared-clock construction is not evidence that observers bind the events at the declared or any other perceptual time.",
+      "caption_core": "Video mean channel-value proxy and rectified audio amplitude are placed on a common time axis in seconds with video frame holds and actual audio sample timestamps for the sound-induced-flash construction. Source data output/data/audiovisual_timeline.json records the video frame clock, audio sampling clock, event traces, signed audio-minus-video synchronization offset in milliseconds, and normalized spatial discrepancy; alignment is declared by the generator, not estimated from perception.",
       "claim_level": "physical_metric",
       "controls": "audiovisual.sound_induced_flash default shared timeline; declared sync offset \u0394AV and spatial offset; seed s=0",
       "evidence_references": [
@@ -325,16 +325,16 @@
       "limitations": [
         "Display refresh, audio hardware, event latency, and observer temporal binding are not measured by this figure."
       ],
-      "objective_facts": "video frame-hold luminance and mean-channel absolute audio amplitude on shared time in seconds; \u0394AV in ms; spatial discrepancy in normalized units; frame and sample clocks in the sidecar",
+      "objective_facts": "video frame-hold grayscale/weighted-RGB proxy and mean-channel absolute audio amplitude on shared time in seconds; \u0394AV in ms; spatial discrepancy in normalized units; frame and sample clocks in the sidecar",
       "parameters": {
         "figure_stem": "audiovisual_timeline",
         "seed": 0
       },
       "path": "output/figures/audiovisual_timeline.png",
       "seed": 0,
-      "sha256": "dd914f5546b050d2dabcf3d8c8f4810ca31cf79f639d51f2f8fbe592f6321e1b",
+      "sha256": "78d19f16019a26e438acd2d5feca5fe5c27b4b66045b04f8b79a952b68ac739d",
       "source_data": "output/data/audiovisual_timeline.json",
-      "source_data_sha256": "31b970acf01ecd12263c91dba66d19488237a081e85cc023f4700c1fc33f74aa",
+      "source_data_sha256": "8960c626ea1df603965230615f70b8fa9a23a59d6ec62a23ebb1811bcfa12b72",
       "title": "Audiovisual shared-clock timeline and declared offsets",
       "visual_qa": {
         "height_px": 1020,
@@ -344,7 +344,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 172,
-        "thumbnail_sha256": "f6693773ecb94707247b0317db7dce91213d1733931e1b5541108fce0e90b781",
+        "thumbnail_sha256": "d9ac8bbac5c31de1d0222a09fda65cdeacfb850ea51d70b02af32100773fa1a9",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -355,12 +355,12 @@
         "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
         "text_labels": true
       },
-      "alt_text": "A five-row comparison lists format, backend, preserved canonical facts, and the corresponding decoded verification checks.",
-      "boundary_statement": "A successful encode or decode does not validate an observer effect or guarantee cross-device perceptual equivalence.",
-      "caption": "What this figure shows: A five-row comparison lists format, backend, preserved canonical facts, and the corresponding decoded verification checks. The comparison separates the canonical artifact from delivery containers: PNG, WAV, GIF, NPZ, and optional MP4/muxed MP4. Source data output/data/encoding_verification.json records backend identity, preserved canonical facts, decoded inspection targets, and capability status as observed in the generation environment; the table therefore describes an adapter contract rather than a claim about codec quality. Controls: typed encoding profile selected per artifact; overwrite and backend capability checks; seed inherited from the stimulus request. Objective facts: format availability and verification scope are environment observations; NPZ is exact while other formats are decoded and tolerance-checked. Claim level: encoded_media. Source data: output/data/encoding_verification.json (SHA-256 digest recorded in the figure registry). Evidence lineage: engineering:typed_media_adapters. Limitations: Backend availability, codec versions, container metadata, and lossy tolerances are environment-dependent; playback software can expose additional behavior. Boundary: A successful encode or decode does not validate an observer effect or guarantee cross-device perceptual equivalence.",
-      "caption_core": "The comparison separates the canonical artifact from delivery containers: PNG, WAV, GIF, NPZ, and optional MP4/muxed MP4. Source data output/data/encoding_verification.json records backend identity, preserved canonical facts, decoded inspection targets, and capability status as observed in the generation environment; the table therefore describes an adapter contract rather than a claim about codec quality.",
+      "alt_text": "A five-row adapter-contract comparison lists format, backend, delivery facts and corresponding decoded verification checks.",
+      "boundary_statement": "An adapter contract or successful encode/decode does not validate an observer effect or establish cross-device perceptual equivalence.",
+      "caption": "What this figure shows: A five-row adapter-contract comparison lists format, backend, delivery facts and corresponding decoded verification checks. The comparison separates canonical artifacts from delivery containers: PNG, WAV, GIF, NPZ, and optional MP4/muxed MP4. Source data output/data/encoding_verification.json records the declared backend, delivery facts and decoded inspection targets. This is an adapter contract, not an observation of backend availability, an executed delivery receipt, or a codec-quality comparison. Controls: declared typed adapter contracts; no encoding or capability probe executed for this diagram. Objective facts: categorical adapter and verification scope; no unit-bearing measurement is plotted; NPZ retains exact canonical arrays while other formats require decoded/tolerance-aware checks. Claim level: encoded_media. Source data: output/data/encoding_verification.json (SHA-256 digest recorded in the figure registry). Evidence lineage: engineering:typed_media_adapters. Limitations: Actual backend availability, codec versions, metadata, and lossy tolerances require a separate delivery run; playback software can expose additional behavior. Boundary: An adapter contract or successful encode/decode does not validate an observer effect or establish cross-device perceptual equivalence.",
+      "caption_core": "The comparison separates canonical artifacts from delivery containers: PNG, WAV, GIF, NPZ, and optional MP4/muxed MP4. Source data output/data/encoding_verification.json records the declared backend, delivery facts and decoded inspection targets. This is an adapter contract, not an observation of backend availability, an executed delivery receipt, or a codec-quality comparison.",
       "claim_level": "encoded_media",
-      "controls": "typed encoding profile selected per artifact; overwrite and backend capability checks; seed inherited from the stimulus request",
+      "controls": "declared typed adapter contracts; no encoding or capability probe executed for this diagram",
       "evidence_references": [
         "engineering:typed_media_adapters"
       ],
@@ -369,16 +369,16 @@
       "generator": "duckrabbit.publication.generate_publication_outputs",
       "label": "fig:encoding_verification",
       "limitations": [
-        "Backend availability, codec versions, container metadata, and lossy tolerances are environment-dependent; playback software can expose additional behavior."
+        "Actual backend availability, codec versions, metadata, and lossy tolerances require a separate delivery run; playback software can expose additional behavior."
       ],
-      "objective_facts": "format availability and verification scope are environment observations; NPZ is exact while other formats are decoded and tolerance-checked",
+      "objective_facts": "categorical adapter and verification scope; no unit-bearing measurement is plotted; NPZ retains exact canonical arrays while other formats require decoded/tolerance-aware checks",
       "parameters": {
         "figure_stem": "encoding_verification",
         "seed": 0
       },
       "path": "output/figures/encoding_verification.png",
       "seed": 0,
-      "sha256": "57db19b10115a3f069323d48c28e92aad72a5f00631b46c0b8ecf37a571eff0e",
+      "sha256": "96d8acb1cbb242dd59dcb5fd6ccff1729a51de59e84509f6d0b649f45b91c664",
       "source_data": "output/data/encoding_verification.json",
       "source_data_sha256": "8acf49c46c7a7f6b95495e9aec3c41a2aa9f7802802a2a5b0f9e594698031242",
       "title": "Encoding profiles and verification scope",
@@ -390,7 +390,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 152,
-        "thumbnail_sha256": "186d60202724cb461f5b25e3d0cfd9d13371fde33d84b9456bbd8fbc82d05d32",
+        "thumbnail_sha256": "73c4663defc1a30f85c4ab9d5167ff308d70c517876a7e4b45dbf9b06d3d245a",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -401,10 +401,10 @@
         "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
         "text_labels": true
       },
-      "alt_text": "A narrow-range line plot shows deterministic model probability across duck_weight values beside the model identity, temperature, no-training-data statement, and human-data boundary.",
+      "alt_text": "A line plot and model-sensitivity range show deterministic model probability across duck_weight values beside the model identity, temperature, no-training-data statement, and human-data boundary.",
       "boundary_statement": "This diagnostic tests deterministic orchestration and metamorphic input-output behavior only; empirical psychophysics remains future work.",
-      "caption": "What this figure shows: A narrow-range line plot shows deterministic model probability across duck_weight values beside the model identity, temperature, no-training-data statement, and human-data boundary. The hand-specified feature observer compares duck_weight variants with a fixed canonical reference. Its probability trace is computed analytically from serialized features, weights, and temperature; source data output/data/synthetic_psychophysics.json records model ID/version, reference and comparison digests, seed, calibration, `training_data=none`, and `human_data=false`. The y-axis is deliberately a narrow model-output range rather than a human psychometric scale. Controls: duck_weight comparison against fixed reference; serialized feature weights and temperature; seed s=0. Objective facts: model probability and score delta on the displayed model-output scale; canonical stimulus digests; human_data=false; training_data=none. Claim level: synthetic_model_output. Source data: output/data/synthetic_psychophysics.json (SHA-256 digest recorded in the figure registry). Evidence lineage: observer:preregistered_estimands. Limitations: The model is hand-specified, has no training data, has not been calibrated against observers, and does not estimate a human threshold or effect size. Its probabilities are model outputs, not participant responses or a psychometric function. Boundary: This diagnostic tests deterministic orchestration and metamorphic input-output behavior only; empirical psychophysics remains future work.",
-      "caption_core": "The hand-specified feature observer compares duck_weight variants with a fixed canonical reference. Its probability trace is computed analytically from serialized features, weights, and temperature; source data output/data/synthetic_psychophysics.json records model ID/version, reference and comparison digests, seed, calibration, `training_data=none`, and `human_data=false`. The y-axis is deliberately a narrow model-output range rather than a human psychometric scale.",
+      "caption": "What this figure shows: A line plot and model-sensitivity range show deterministic model probability across duck_weight values beside the model identity, temperature, no-training-data statement, and human-data boundary. The hand-specified feature observer compares duck_weight variants with a fixed canonical reference. Its probability trace is computed analytically from serialized features, weights, and temperature; source data output/data/synthetic_psychophysics.json records model ID/version, reference and comparison digests, seed, calibration, `training_data=none`, and `human_data=false`. The shaded range covers the declared zero-weight control, one-at-a-time weight ablations, and temperature multipliers 0.5, 1, and 2; it is model sensitivity, not a confidence interval. Controls: duck_weight comparison against fixed reference; serialized feature weights and temperature; seed s=0. Objective facts: model probability, null baseline, ablations, temperature sensitivity and exact-self control; full feature values, specifications and canonical stimulus digests; human_data=false; training_data=none. Claim level: synthetic_model_output. Source data: output/data/synthetic_psychophysics.json (SHA-256 digest recorded in the figure registry). Evidence lineage: observer:preregistered_estimands. Limitations: The model is hand-specified, has no training data, has not been calibrated against observers, and does not estimate a human threshold or effect size. Its probabilities and the finite configuration range are model outputs, not participant responses, confidence intervals, or a psychometric function. Boundary: This diagnostic tests deterministic orchestration and metamorphic input-output behavior only; empirical psychophysics remains future work.",
+      "caption_core": "The hand-specified feature observer compares duck_weight variants with a fixed canonical reference. Its probability trace is computed analytically from serialized features, weights, and temperature; source data output/data/synthetic_psychophysics.json records model ID/version, reference and comparison digests, seed, calibration, `training_data=none`, and `human_data=false`. The shaded range covers the declared zero-weight control, one-at-a-time weight ablations, and temperature multipliers 0.5, 1, and 2; it is model sensitivity, not a confidence interval.",
       "claim_level": "synthetic_model_output",
       "controls": "duck_weight comparison against fixed reference; serialized feature weights and temperature; seed s=0",
       "evidence_references": [
@@ -416,18 +416,18 @@
       "label": "fig:synthetic_psychophysics",
       "limitations": [
         "The model is hand-specified, has no training data, has not been calibrated against observers, and does not estimate a human threshold or effect size.",
-        "Its probabilities are model outputs, not participant responses or a psychometric function."
+        "Its probabilities and the finite configuration range are model outputs, not participant responses, confidence intervals, or a psychometric function."
       ],
-      "objective_facts": "model probability and score delta on the displayed model-output scale; canonical stimulus digests; human_data=false; training_data=none",
+      "objective_facts": "model probability, null baseline, ablations, temperature sensitivity and exact-self control; full feature values, specifications and canonical stimulus digests; human_data=false; training_data=none",
       "parameters": {
         "figure_stem": "synthetic_psychophysics",
         "seed": 0
       },
       "path": "output/figures/synthetic_psychophysics.png",
       "seed": 0,
-      "sha256": "8a0542a750e4a4867032dd723f18b022fffe9e52c9398cda02149aa9ac306602",
+      "sha256": "9c34e20bfa614149a6691fb1a834a208f9001f58ee3da3e623ae788e535f3f9f",
       "source_data": "output/data/synthetic_psychophysics.json",
-      "source_data_sha256": "cad6fc73e34c89c0cf0a44f3343f2dd21693cdb33c27c982bfc7485248c9b25d",
+      "source_data_sha256": "87bd055f5195009504a50e90778e239264e43cb4e37cf637820d9b0c5ea97de1",
       "title": "Synthetic observer diagnostic\u2014model output, not human psychophysics",
       "visual_qa": {
         "height_px": 1050,
@@ -437,7 +437,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 177,
-        "thumbnail_sha256": "085606a82ba77d124d724e2c1143ce3303c215a51820bfeda566d2aa28a2661f",
+        "thumbnail_sha256": "8a17d26a2a5f75bc4f1c632cdc05d18beb8562be67af0195d159bb58c8845f07",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -448,10 +448,10 @@
         "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
         "text_labels": true
       },
-      "alt_text": "Four numbered boxes separate canonical stimulus, physical metric, encoded media, and observer hypothesis, with a boundary rule stating that observer effects require a separate study.",
+      "alt_text": "Canonical stimulus branches to physical metric and encoded media; a separate observer-hypothesis box lies beyond a boundary that no inference arrow crosses.",
       "boundary_statement": "A deterministic artifact can support a future hypothesis but cannot supply the observer data required to test it.",
-      "caption": "What this figure shows: Four numbered boxes separate canonical stimulus, physical metric, encoded media, and observer hypothesis, with a boundary rule stating that observer effects require a separate study. The four-stage boundary distinguishes what DuckRabbit can establish directly\u2014canonical stimulus identity, physical/media metrics, and decoded encoded-media facts\u2014from a future observer hypothesis. Source data output/data/claim_boundary.json records the stage definitions and boundary rule; the arrows describe increasing evidential requirements, not an inference that one stage establishes the next. Controls: claim levels in the taxonomy and manifest; seed not applicable to the explanatory diagram. Objective facts: no unit-bearing objective quantity is applicable; stage definitions and evidence boundaries are preserved in the sidecar. Claim level: source_supported. Source data: output/data/claim_boundary.json (SHA-256 digest recorded in the figure registry). Evidence lineage: formalism:eq:observer_estimand, formalism:eq:canonical_digest. Limitations: The diagram is a documentation contract and does not replace a preregistered observer study or empirical data. Boundary: A deterministic artifact can support a future hypothesis but cannot supply the observer data required to test it.",
-      "caption_core": "The four-stage boundary distinguishes what DuckRabbit can establish directly\u2014canonical stimulus identity, physical/media metrics, and decoded encoded-media facts\u2014from a future observer hypothesis. Source data output/data/claim_boundary.json records the stage definitions and boundary rule; the arrows describe increasing evidential requirements, not an inference that one stage establishes the next.",
+      "caption": "What this figure shows: Canonical stimulus branches to physical metric and encoded media; a separate observer-hypothesis box lies beyond a boundary that no inference arrow crosses. The diagram branches from canonical stimulus identity to physical measurements and encoded-media inspection, while isolating the future observer hypothesis behind an explicit evidence boundary. No arrow connects those engineering branches to an observer result. Source data output/data/claim_boundary.json records stage definitions, the two canonical dependencies, and the absence of observer data; delivery is not a higher level of perceptual evidence than a canonical measurement. Controls: claim levels in the taxonomy and manifest; seed not applicable to the explanatory diagram. Objective facts: no unit-bearing objective quantity is applicable; dependencies and evidence boundaries are preserved in source data. Claim level: source_supported. Source data: output/data/claim_boundary.json (SHA-256 digest recorded in the figure registry). Evidence lineage: formalism:eq:observer_estimand, formalism:eq:canonical_digest. Limitations: The diagram documents a claim contract and does not replace a preregistered observer study or empirical data. Boundary: A deterministic artifact can support a future hypothesis but cannot supply the observer data required to test it.",
+      "caption_core": "The diagram branches from canonical stimulus identity to physical measurements and encoded-media inspection, while isolating the future observer hypothesis behind an explicit evidence boundary. No arrow connects those engineering branches to an observer result. Source data output/data/claim_boundary.json records stage definitions, the two canonical dependencies, and the absence of observer data; delivery is not a higher level of perceptual evidence than a canonical measurement.",
       "claim_level": "source_supported",
       "controls": "claim levels in the taxonomy and manifest; seed not applicable to the explanatory diagram",
       "evidence_references": [
@@ -463,28 +463,28 @@
       "generator": "duckrabbit.publication.generate_publication_outputs",
       "label": "fig:claim_boundary",
       "limitations": [
-        "The diagram is a documentation contract and does not replace a preregistered observer study or empirical data."
+        "The diagram documents a claim contract and does not replace a preregistered observer study or empirical data."
       ],
-      "objective_facts": "no unit-bearing objective quantity is applicable; stage definitions and evidence boundaries are preserved in the sidecar",
+      "objective_facts": "no unit-bearing objective quantity is applicable; dependencies and evidence boundaries are preserved in source data",
       "parameters": {
         "figure_stem": "claim_boundary",
         "seed": 0
       },
       "path": "output/figures/claim_boundary.png",
       "seed": 0,
-      "sha256": "3050b64ba1739d218bab5e725379a692de1e7a1911b6cb1035a0e7a1f9d21bc7",
+      "sha256": "d71a59bc24e36c08c354ccd342c3aaa45c2c38e8f00b44d57421642ff0c74fe9",
       "source_data": "output/data/claim_boundary.json",
-      "source_data_sha256": "2e90af87b66b943bc02516d3e5d38cbd17fc4f476887ac1a8c6c92416aa50d3f",
-      "title": "Claim-level boundary from artifact to observer hypothesis",
+      "source_data_sha256": "4a124cb868cd072268dee830ca5e8475f1b4cd2c1619d37117a090140eb603c3",
+      "title": "Claim-level boundary between construction and observer evidence",
       "visual_qa": {
-        "height_px": 1050,
+        "height_px": 970,
         "mode": "RGB",
         "scales": [
           "full",
           "thumbnail"
         ],
-        "thumbnail_height_px": 177,
-        "thumbnail_sha256": "4bf9b5fa4f1574b7870fd889c1419e35a818c1f00542232f406bef5398cd6c41",
+        "thumbnail_height_px": 163,
+        "thumbnail_sha256": "713a31de0bce200a86cac01f7059b181a26bec62225149033fb6f22f532da772",
         "thumbnail_width_px": 320,
         "width_px": 1900
       }
@@ -495,10 +495,10 @@
         "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
         "text_labels": true
       },
-      "alt_text": "Rows map catalog entries to source tiers, exact supported claims, engineering bases, limitations, and implementation status.",
-      "boundary_statement": "Scholarship coverage bounds the package\u2019s evidence record and does not establish that any generated stimulus produces a universal percept.",
-      "caption": "What this figure shows: Rows map catalog entries to source tiers, exact supported claims, engineering bases, limitations, and implementation status. The map links every catalog entry to its primary, review, and theory records, then preserves the exact source-supported claim, engineering departure, limitation, and implementation status. Source data output/data/scholarship_map.json are generated from the checked-in evidence matrix; a source record supports only the statement written in that record and does not certify pixel- or task-identical replication. Controls: checked-in evidence matrix; source roles and entry statuses; audit date recorded in data/evidence_matrix.json. Objective facts: one evidence row per catalog entry (18 entries); source-tier counts, exact claim text, engineering basis, limitation, and gap status. Claim level: source_supported. Source data: output/data/scholarship_map.json (SHA-256 digest recorded in the figure registry). Evidence lineage: gregory1997visual, brugger1999duckrabbit, yildiz2022ponzo, hirst2020sound, bruns2019ventriloquist. Limitations: The offline snapshot validates citation and lineage structure; live resolver status is a separate audit, and classifications can remain contested. Boundary: Scholarship coverage bounds the package\u2019s evidence record and does not establish that any generated stimulus produces a universal percept.",
-      "caption_core": "The map links every catalog entry to its primary, review, and theory records, then preserves the exact source-supported claim, engineering departure, limitation, and implementation status. Source data output/data/scholarship_map.json are generated from the checked-in evidence matrix; a source record supports only the statement written in that record and does not certify pixel- or task-identical replication.",
+      "alt_text": "Rows map catalog entries to source-role counts, supported claims, first limitations and printed implementation status; full lineage and engineering bases remain in source data.",
+      "boundary_statement": "Scholarship coverage bounds the package\u2019s evidence record and does not establish an observer-level effect.",
+      "caption": "What this figure shows: Rows map catalog entries to source-role counts, supported claims, first limitations and printed implementation status; full lineage and engineering bases remain in source data. The map shows each catalog entry's primary, review and theory source-role counts, exact supported claim, first recorded limitation, and implementation status. Source data output/data/scholarship_map.json retain complete source identifiers, engineering bases and all limitations from the checked-in evidence matrix. Counts are not evidence-strength scores, and a source record does not certify pixel- or task-identical replication. Controls: checked-in evidence matrix; source roles and entry statuses; audit date recorded in data/evidence_matrix.json. Objective facts: one evidence row per catalog entry (18 entries); source-tier counts, exact claim text, engineering basis, limitations, and gap status. Claim level: source_supported. Source data: output/data/scholarship_map.json (SHA-256 digest recorded in the figure registry). Evidence lineage: gregory1997visual, brugger1999duckrabbit, yildiz2022ponzo, hirst2020sound, bruns2019ventriloquist. Limitations: The offline snapshot validates citation and lineage structure; live resolver status is a separate audit, and classifications can remain contested. Boundary: Scholarship coverage bounds the package\u2019s evidence record and does not establish an observer-level effect.",
+      "caption_core": "The map shows each catalog entry's primary, review and theory source-role counts, exact supported claim, first recorded limitation, and implementation status. Source data output/data/scholarship_map.json retain complete source identifiers, engineering bases and all limitations from the checked-in evidence matrix. Counts are not evidence-strength scores, and a source record does not certify pixel- or task-identical replication.",
       "claim_level": "source_supported",
       "controls": "checked-in evidence matrix; source roles and entry statuses; audit date recorded in data/evidence_matrix.json",
       "evidence_references": [
@@ -515,27 +515,27 @@
       "limitations": [
         "The offline snapshot validates citation and lineage structure; live resolver status is a separate audit, and classifications can remain contested."
       ],
-      "objective_facts": "one evidence row per catalog entry (18 entries); source-tier counts, exact claim text, engineering basis, limitation, and gap status",
+      "objective_facts": "one evidence row per catalog entry (18 entries); source-tier counts, exact claim text, engineering basis, limitations, and gap status",
       "parameters": {
         "figure_stem": "scholarship_map",
         "seed": 0
       },
       "path": "output/figures/scholarship_map.png",
       "seed": 0,
-      "sha256": "3e63d31d1fe8e78b1ab16d96d9a3b02535a45e9aae739b0e7e72e593e8182d7f",
+      "sha256": "256a0c0815124c9999325f858090b07951ae90396eaea88233490424b4d30ddc",
       "source_data": "output/data/scholarship_map.json",
-      "source_data_sha256": "2eeb7d1962e8181f07d359a66605356558b334a9b1e5920d090bbe75d94ff679",
+      "source_data_sha256": "b9cd94490cdeda120b5620fb1236568c780d9f6b3ec3c5e7350b19c7a52d3092",
       "title": "Source-tiered scholarship map and evidence gaps",
       "visual_qa": {
-        "height_px": 2320,
+        "height_px": 2065,
         "mode": "RGB",
         "scales": [
           "full",
           "thumbnail"
         ],
         "thumbnail_height_px": 320,
-        "thumbnail_sha256": "6e89d47f0f599f31d2e83bcb1f786e64b9f1359346dc92008f35a1e8f72220fe",
-        "thumbnail_width_px": 283,
+        "thumbnail_sha256": "895747d427842f7e309d9d76b44918b819a89ebd8a9364906b449160b55a94ef",
+        "thumbnail_width_px": 318,
         "width_px": 2050
       }
     },
@@ -570,19 +570,19 @@
       },
       "path": "output/figures/formalism_traceability.png",
       "seed": 0,
-      "sha256": "6c5689e0cc06d0a92245e60a63fe2e516959a1a2550f35ff63ec7fcdc82a5c9c",
+      "sha256": "10e5ed9dcc09d2ee30bb76bfc76d150af1b2247ada417411f86aff1d76f645af",
       "source_data": "output/data/formalism_traceability.json",
-      "source_data_sha256": "2d2a3125f76d9cbc1ef061577768671dd660f4e36958baeb02e240dcbf324c55",
+      "source_data_sha256": "79594cd44a9d81313886807b110f7330c767a2eae8edd51a02418140b60ba4eb",
       "title": "Formal definitions and implementation traceability",
       "visual_qa": {
-        "height_px": 1840,
+        "height_px": 1053,
         "mode": "RGB",
         "scales": [
           "full",
           "thumbnail"
         ],
-        "thumbnail_height_px": 287,
-        "thumbnail_sha256": "de5733acc404f34f9bb6830247f603aa8e30f6721cf84104a001507ad6f7959b",
+        "thumbnail_height_px": 164,
+        "thumbnail_sha256": "a559316ad6523f9191059713d7371f773d903e99fe564190bfb12fa37934bfa4",
         "thumbnail_width_px": 320,
         "width_px": 2050
       }
@@ -595,8 +595,8 @@
       },
       "alt_text": "Four artifact cards list image, audio, video, and audiovisual metrics with units, computation provenance, and claim level.",
       "boundary_statement": "Metric reproducibility is a package property; interpretation as perception requires a separate observer design and data.",
-      "caption": "What this figure shows: Four artifact cards list image, audio, video, and audiovisual metrics with units, computation provenance, and claim level. The dashboard presents representative measurements from image, audio, video, and audiovisual canonical artifacts. Source data output/data/metrics_dashboard.json retains metric name, value, unit, computation version, tolerance, claim level, and canonical digest; luminance is normalized, amplitude is normalized, spectra are in hertz, frame differences are normalized pixel differences, and synchronization is in milliseconds. Controls: default canonical artifacts; metric computation version and tolerance recorded in the source-data sidecar; seed s=0. Objective facts: finite objective values with units: normalized luminance/amplitude, Hz, normalized pixel difference, ms, counts, and durations. Claim level: physical_metric. Source data: output/data/metrics_dashboard.json (SHA-256 digest recorded in the figure registry). Evidence lineage: formalism:eq:objective_statistics, formalism:eq:temporal_spectral_metrics. Limitations: Metrics are media properties and do not encode pitch, size, motion, localization, binding, or other observer interpretations. Boundary: Metric reproducibility is a package property; interpretation as perception requires a separate observer design and data.",
-      "caption_core": "The dashboard presents representative measurements from image, audio, video, and audiovisual canonical artifacts. Source data output/data/metrics_dashboard.json retains metric name, value, unit, computation version, tolerance, claim level, and canonical digest; luminance is normalized, amplitude is normalized, spectra are in hertz, frame differences are normalized pixel differences, and synchronization is in milliseconds.",
+      "caption": "What this figure shows: Four artifact cards list image, audio, video, and audiovisual metrics with units, computation provenance, and claim level. The dashboard presents representative measurements from image, audio, video, and audiovisual canonical artifacts. Source data output/data/metrics_dashboard.json retains metric name, value, unit, computation version, tolerance, claim level, and canonical digest; image values are an uncalibrated grayscale/weighted-RGB proxy with explicit transfer/window definitions and definition hashes, amplitude is normalized, spectra are in hertz, frame differences are normalized pixel differences, and synchronization is in milliseconds. Controls: default canonical artifacts; metric computation version and tolerance recorded in the source-data sidecar; seed s=0. Objective facts: finite objective values with units: normalized luminance/amplitude, Hz, normalized pixel difference, ms, counts, and durations. Claim level: physical_metric. Source data: output/data/metrics_dashboard.json (SHA-256 digest recorded in the figure registry). Evidence lineage: formalism:eq:objective_statistics, formalism:eq:temporal_spectral_metrics. Limitations: Metrics are media properties and do not encode pitch, size, motion, localization, binding, or other observer interpretations. Boundary: Metric reproducibility is a package property; interpretation as perception requires a separate observer design and data.",
+      "caption_core": "The dashboard presents representative measurements from image, audio, video, and audiovisual canonical artifacts. Source data output/data/metrics_dashboard.json retains metric name, value, unit, computation version, tolerance, claim level, and canonical digest; image values are an uncalibrated grayscale/weighted-RGB proxy with explicit transfer/window definitions and definition hashes, amplitude is normalized, spectra are in hertz, frame differences are normalized pixel differences, and synchronization is in milliseconds.",
       "claim_level": "physical_metric",
       "controls": "default canonical artifacts; metric computation version and tolerance recorded in the source-data sidecar; seed s=0",
       "evidence_references": [
@@ -617,9 +617,9 @@
       },
       "path": "output/figures/metrics_dashboard.png",
       "seed": 0,
-      "sha256": "a44d50b97c6d9e6b6a3046c84a471bb670b768452ec57041297c2ca20dc8397e",
+      "sha256": "9ed43bd84d3390be3db69c682d888b3d4b874b096642b3ef22d8bfc83d00d8cd",
       "source_data": "output/data/metrics_dashboard.json",
-      "source_data_sha256": "a06007220b998c05136c2a8fe29890588cdb8b4db54117c4e53a78c8d9f20b04",
+      "source_data_sha256": "b70b4e6153fcd773b9c0a5dc67ac4a5a12ebcba3de44d2a777e80e4e5d0a03ae",
       "title": "Objective metrics dashboard with units and provenance",
       "visual_qa": {
         "height_px": 1250,
@@ -629,7 +629,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 205,
-        "thumbnail_sha256": "cb0c966db9b1066fc2956f542f6561ba0c872f63852a4bfed60b3d4ec71568b9",
+        "thumbnail_sha256": "e89b9d8f3610b3cd1462ee90b13775ed7cc38e1dc66f5746f858f258c8d28fbb",
         "thumbnail_width_px": 320,
         "width_px": 1950
       }
@@ -663,9 +663,9 @@
       },
       "path": "output/figures/parameter_domains.png",
       "seed": 0,
-      "sha256": "b4a79d7a4c96a679b6329a19fbc7ba2d15d124e48e4e229fb7d81b673c2b84aa",
+      "sha256": "a3a53a09815371520e1cdebc1d53609c931a32ba5eab1e705a0e4e0e28f74940",
       "source_data": "output/data/parameter_domains.json",
-      "source_data_sha256": "6f27254af2e3cfa8a35a0d7aaa3a1ab3bda61e5bf490e21d795979efc16c8ab4",
+      "source_data_sha256": "028103bfa0cd307ff9f84aa10de14ae06266ad78222d84112c6f487ab090f975",
       "title": "Typed parameter domains and units",
       "visual_qa": {
         "height_px": 1300,
@@ -675,7 +675,7 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 213,
-        "thumbnail_sha256": "2dac5f592e751cc93f9333dc6aa9612ca5b28d0b4928138066a05d59017c1e0e",
+        "thumbnail_sha256": "f2dfa428ac7b075357b6f860ee6c215f8f807710451035cec2eee6203977e64c",
         "thumbnail_width_px": 320,
         "width_px": 1950
       }
@@ -687,9 +687,9 @@
         "text_labels": true
       },
       "alt_text": "A flow diagram connects trial identity, randomization, stimulus manifest, response, aggregate estimand, and analysis-model templates, with a synthetic-only boundary.",
-      "boundary_statement": "The protocol is ready for ethical and preregistered extension, not evidence that the proposed effect exists.",
-      "caption": "What this figure shows: A flow diagram connects trial identity, randomization, stimulus manifest, response, aggregate estimand, and analysis-model templates, with a synthetic-only boundary. The study-ready scaffold moves from pseudonymous trial identity and deterministic randomization to a stimulus manifest and encoded-file hash, typed response or missingness, and a preregistered estimand. Source data output/data/observer_protocol.json records the study design, randomization seed, model templates, and synthetic-only status; no participant record is included. Controls: study design and deterministic randomization seed recorded in the sidecar; synthetic response generation is separate from human data. Objective facts: trial counts, condition structure, estimand templates, response schemas, and model families; participant outcomes are not applicable. Claim level: observer_hypothesis. Source data: output/data/observer_protocol.json (SHA-256 digest recorded in the figure registry). Evidence lineage: observer:preregistered_estimands. Limitations: The scaffold specifies future data collection and analysis but supplies no participant responses, fitted coefficients, power claim, or validated observer effect. Boundary: The protocol is ready for ethical and preregistered extension, not evidence that the proposed effect exists.",
-      "caption_core": "The study-ready scaffold moves from pseudonymous trial identity and deterministic randomization to a stimulus manifest and encoded-file hash, typed response or missingness, and a preregistered estimand. Source data output/data/observer_protocol.json records the study design, randomization seed, model templates, and synthetic-only status; no participant record is included.",
+      "boundary_statement": "The protocol requires ethical review, task and calibration specifications, and preregistration before human use, not evidence that the proposed effect exists.",
+      "caption": "What this figure shows: A flow diagram connects trial identity, randomization, stimulus manifest, response, aggregate estimand, and analysis-model templates, with a synthetic-only boundary. The data-free protocol template moves from pseudonymous trial identity and deterministic randomization to a stimulus manifest and encoded-file hash, typed response or missingness, and a preregistered estimand. Source data output/data/observer_protocol.json records the study design, randomization seed, model templates, and synthetic-only status; no participant record is included. Controls: study design and deterministic randomization seed recorded in the sidecar; synthetic response generation is separate from human data. Objective facts: trial counts, condition structure, estimand templates, response schemas, and model families; participant outcomes are not applicable. Claim level: observer_hypothesis. Source data: output/data/observer_protocol.json (SHA-256 digest recorded in the figure registry). Evidence lineage: observer:preregistered_estimands. Limitations: The scaffold specifies future data collection and analysis but supplies no participant responses, fitted coefficients, power claim, or validated observer effect. Boundary: The protocol requires ethical review, task and calibration specifications, and preregistration before human use, not evidence that the proposed effect exists.",
+      "caption_core": "The data-free protocol template moves from pseudonymous trial identity and deterministic randomization to a stimulus manifest and encoded-file hash, typed response or missingness, and a preregistered estimand. Source data output/data/observer_protocol.json records the study design, randomization seed, model templates, and synthetic-only status; no participant record is included.",
       "claim_level": "observer_hypothesis",
       "controls": "study design and deterministic randomization seed recorded in the sidecar; synthetic response generation is separate from human data",
       "evidence_references": [
@@ -709,9 +709,9 @@
       },
       "path": "output/figures/observer_protocol.png",
       "seed": 0,
-      "sha256": "376c99f0c0321218c6314ccda7a4c97d64ae44f9717344cde12eba14df706665",
+      "sha256": "ce23020facf3d6ca106628039f67198730db5a1b122397cc1d6481662fafd3b7",
       "source_data": "output/data/observer_protocol.json",
-      "source_data_sha256": "e39ac2a51d58e17e0868f6afe17ad9d9968c790c84c171a5284ff7f88df80109",
+      "source_data_sha256": "bdd99e8d7c89865a82dad4fdca756b3f72ac99daa116df25944fc130ce31f92c",
       "title": "Observer protocol scaffold and estimand boundary",
       "visual_qa": {
         "height_px": 1320,
@@ -721,11 +721,72 @@
           "thumbnail"
         ],
         "thumbnail_height_px": 206,
-        "thumbnail_sha256": "274d8d1287599109e3aa07549166519e7296b2b2abeabac1c77ee0e692b9a405",
+        "thumbnail_sha256": "7b041e94eb12332e5821d67cea2203d98b3a7ad50a94735a36c125382a1357cb",
         "thumbnail_width_px": 320,
         "width_px": 2050
       }
+    },
+    {
+      "accessibility": {
+        "color_independent": true,
+        "notes": "Interpret plotted values from the labels and source-data sidecar; color is not the sole encoding.",
+        "text_labels": true
+      },
+      "alt_text": "Four labeled panels show a generated duck\u2013rabbit raster, all-sample audio min/max bins, four ordered apparent-motion frames with seconds, and audiovisual event traces on shared seconds, beneath a three-stage construction and verification diagram.",
+      "boundary_statement": "Synthetic stimulus construction and deterministic verification contracts do not establish an observer-level effect.",
+      "caption": "What this figure shows: Four labeled panels show a generated duck\u2013rabbit raster, all-sample audio min/max bins, four ordered apparent-motion frames with seconds, and audiovisual event traces on shared seconds, beneath a three-stage construction and verification diagram. Four actual default generators supply the visual raster, missing-fundamental audio extrema, apparent-motion frame strip, and sound-induced-flash shared-clock traces. The compact typed-request \u2192 canonical-artifact \u2192 delivery/verification story separates immutable float32 identity from adapter contracts. Source data output/data/graphical_abstract.json retain each typed parameter object, seed, canonical SHA-256 digest, unit-bearing metrics, displayed temporal indices, audio bin extrema, and audiovisual traces. The delivery stage is a contract diagram, not a codec execution receipt; all constructions are synthetic and human_data=false. Controls: four live default typed requests at seed 0; no substituted or decorative signals. Objective facts: normalized pixel/amplitude values, sample rate in samples/s, frame rate in frames/s, timestamps in seconds, audiovisual offsets in ms and normalized spatial units; complete canonical SHA-256 digests in source data. Claim level: canonical_stimulus. Source data: output/data/graphical_abstract.json (SHA-256 digest recorded in the figure registry). Evidence lineage: formalism:eq:typed_request, formalism:eq:canonical_generation, formalism:eq:canonical_digest, engineering:typed_media_adapters, brugger1999duckrabbit, zatorre2005missing, wertheimer1912motion, shams2000sifi. Limitations: Raster thumbnails quantize normalized pixels to uint8; extrema bins preserve amplitude bounds but not within-bin event time. Canonical digests identify complete original artifacts. No delivery encode is executed for this diagram, and no observer responses or perceptual validation are included. Boundary: Synthetic stimulus construction and deterministic verification contracts do not establish an observer-level effect.",
+      "caption_core": "Four actual default generators supply the visual raster, missing-fundamental audio extrema, apparent-motion frame strip, and sound-induced-flash shared-clock traces. The compact typed-request \u2192 canonical-artifact \u2192 delivery/verification story separates immutable float32 identity from adapter contracts. Source data output/data/graphical_abstract.json retain each typed parameter object, seed, canonical SHA-256 digest, unit-bearing metrics, displayed temporal indices, audio bin extrema, and audiovisual traces. The delivery stage is a contract diagram, not a codec execution receipt; all constructions are synthetic and human_data=false.",
+      "claim_level": "canonical_stimulus",
+      "controls": "four live default typed requests at seed 0; no substituted or decorative signals",
+      "evidence_references": [
+        "formalism:eq:typed_request",
+        "formalism:eq:canonical_generation",
+        "formalism:eq:canonical_digest",
+        "engineering:typed_media_adapters",
+        "brugger1999duckrabbit",
+        "zatorre2005missing",
+        "wertheimer1912motion",
+        "shams2000sifi"
+      ],
+      "filename": "graphical_abstract.png",
+      "generated_by": "duckrabbit.publication.generate_publication_outputs",
+      "generator": "duckrabbit.publication.generate_publication_outputs",
+      "label": "fig:graphical_abstract",
+      "limitations": [
+        "Raster thumbnails quantize normalized pixels to uint8; extrema bins preserve amplitude bounds but not within-bin event time. Canonical digests identify complete original artifacts.",
+        "No delivery encode is executed for this diagram, and no observer responses or perceptual validation are included."
+      ],
+      "objective_facts": "normalized pixel/amplitude values, sample rate in samples/s, frame rate in frames/s, timestamps in seconds, audiovisual offsets in ms and normalized spatial units; complete canonical SHA-256 digests in source data",
+      "parameters": {
+        "figure_stem": "graphical_abstract",
+        "seed": 0
+      },
+      "path": "output/figures/graphical_abstract.png",
+      "seed": 0,
+      "sha256": "b8aca1e4b7f4b0e9a3dd34c794ae18585dea1e9fc064e802060cd4bf868058d1",
+      "source_data": "output/data/graphical_abstract.json",
+      "source_data_sha256": "983ce08f3f2f7716908f4870e254682a6284f6fc29840fcefe4dec7a667122d7",
+      "title": "Deterministic multimodal stimulus construction and verification",
+      "visual_qa": {
+        "height_px": 1460,
+        "mode": "RGB",
+        "scales": [
+          "full",
+          "thumbnail"
+        ],
+        "thumbnail_height_px": 246,
+        "thumbnail_sha256": "c0fada38ac280351f152f71e1e8d69d354f6e23627e9f4905d0b10610835c117",
+        "thumbnail_width_px": 320,
+        "width_px": 1900
+      }
     }
   ],
+  "render_environment": {
+    "font_file": "Arial.ttf",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "numpy": "2.4.2",
+    "pillow": "13.0.0",
+    "renderer_sha256": "e343c63fbec45494df8d5569331d17fbf280c4be7dbd3a78b662a4f80813cff2"
+  },
   "schema_version": "duckrabbit/figures/v1"
 }

@@ -1,11 +1,16 @@
 {
   "data": {
+    "canonical_digest": "acc31937b46e7e39b36d44b6c119971734374beb87b644e5f541d77451174eff",
     "frame_count": 6,
     "frame_rate": 12.0,
     "frame_rate_rational": {
       "denominator": 1,
       "numerator": 12
     },
+    "plotted_delta_range": [
+      0.0,
+      0.302734375
+    ],
     "temporal_deltas": [
       0.2421875,
       0.2421875,
@@ -20,7 +25,8 @@
       0.25,
       0.3333333333333333,
       0.4166666666666667
-    ]
+    ],
+    "transition_definition": "delta[k] = mean(abs(frame[k+1] - frame[k])); canonical pixels, zero-based frames"
   },
   "figure_label": "fig:temporal_sequence",
   "figure_stem": "temporal_sequence",

@@ -1,8 +1,8 @@
 {
-  "figure_count": 15,
+  "figure_count": 16,
   "figures": [
     {
-      "height_px": 760,
+      "height_px": 740,
       "label": "fig:architecture",
       "mode": "RGB",
       "path": "output/figures/architecture.png",
@@ -10,13 +10,13 @@
         "full",
         "thumbnail"
       ],
-      "thumbnail_height_px": 135,
-      "thumbnail_sha256": "5798a8a9c6f369b907a6a84346e953e4be613298b6d5a1d1a7f192019da10176",
+      "thumbnail_height_px": 125,
+      "thumbnail_sha256": "d7f4a96720f0e462124dfd177cda226cb7220a40bd4265fa32472de69cd9bd06",
       "thumbnail_width_px": 320,
-      "width_px": 1800
+      "width_px": 1900
     },
     {
-      "height_px": 1700,
+      "height_px": 1242,
       "label": "fig:catalog_matrix",
       "mode": "RGB",
       "path": "output/figures/catalog_matrix.png",
@@ -24,13 +24,13 @@
         "full",
         "thumbnail"
       ],
-      "thumbnail_height_px": 286,
-      "thumbnail_sha256": "b4b45802ce4d0be0fa27ca781edfbf7971cff4aba25e6af2090b442c084ddcab",
+      "thumbnail_height_px": 209,
+      "thumbnail_sha256": "be9036088363d6131461576d5f3f7bebb392c2aaacd473ac13a0f0d17918a3ae",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
     {
-      "height_px": 1770,
+      "height_px": 1840,
       "label": "fig:visual_panel",
       "mode": "RGB",
       "path": "output/figures/visual_panel.png",
@@ -38,8 +38,8 @@
         "full",
         "thumbnail"
       ],
-      "thumbnail_height_px": 298,
-      "thumbnail_sha256": "1b31418d7e841eedace08d601da037781a29f1ca44d9f234e93d3ca6df6411ea",
+      "thumbnail_height_px": 310,
+      "thumbnail_sha256": "3c3f7b4c118565e9f0bc3c569e753e56c610eed217a6f62acde25059e3c7c8b6",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
@@ -53,7 +53,7 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 187,
-      "thumbnail_sha256": "c101859b2858a515f33ac4bc5e1a19dea4424458314c0a40fa9f8b65fa970cf7",
+      "thumbnail_sha256": "61587fd33bf264b0aa88897d2891701e0433d5952a607930fae8c73c12b8497d",
       "thumbnail_width_px": 320,
       "width_px": 1800
     },
@@ -67,7 +67,7 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 138,
-      "thumbnail_sha256": "a813ae987646d706683e6fd5294dc9f62618f0fa93667ba46804eba3815eb2c2",
+      "thumbnail_sha256": "59afa10521c76acc444959a36c25d8682f2a6f5c9c855f04cc7421e3191e47b7",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
@@ -81,7 +81,7 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 278,
-      "thumbnail_sha256": "07cd88465111a3b0ece5b2cfc070b7feffae5397f6fedd7f4017d82fa2d62654",
+      "thumbnail_sha256": "2285de116a00994fe31d0b9e8a937929d68cf8136dadbe94cabd2871364fa690",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
@@ -95,7 +95,7 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 172,
-      "thumbnail_sha256": "f6693773ecb94707247b0317db7dce91213d1733931e1b5541108fce0e90b781",
+      "thumbnail_sha256": "d9ac8bbac5c31de1d0222a09fda65cdeacfb850ea51d70b02af32100773fa1a9",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
@@ -109,7 +109,7 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 152,
-      "thumbnail_sha256": "186d60202724cb461f5b25e3d0cfd9d13371fde33d84b9456bbd8fbc82d05d32",
+      "thumbnail_sha256": "73c4663defc1a30f85c4ab9d5167ff308d70c517876a7e4b45dbf9b06d3d245a",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
@@ -123,12 +123,12 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 177,
-      "thumbnail_sha256": "085606a82ba77d124d724e2c1143ce3303c215a51820bfeda566d2aa28a2661f",
+      "thumbnail_sha256": "8a17d26a2a5f75bc4f1c632cdc05d18beb8562be67af0195d159bb58c8845f07",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
     {
-      "height_px": 1050,
+      "height_px": 970,
       "label": "fig:claim_boundary",
       "mode": "RGB",
       "path": "output/figures/claim_boundary.png",
@@ -136,13 +136,13 @@
         "full",
         "thumbnail"
       ],
-      "thumbnail_height_px": 177,
-      "thumbnail_sha256": "4bf9b5fa4f1574b7870fd889c1419e35a818c1f00542232f406bef5398cd6c41",
+      "thumbnail_height_px": 163,
+      "thumbnail_sha256": "713a31de0bce200a86cac01f7059b181a26bec62225149033fb6f22f532da772",
       "thumbnail_width_px": 320,
       "width_px": 1900
     },
     {
-      "height_px": 2320,
+      "height_px": 2065,
       "label": "fig:scholarship_map",
       "mode": "RGB",
       "path": "output/figures/scholarship_map.png",
@@ -151,12 +151,12 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 320,
-      "thumbnail_sha256": "6e89d47f0f599f31d2e83bcb1f786e64b9f1359346dc92008f35a1e8f72220fe",
-      "thumbnail_width_px": 283,
+      "thumbnail_sha256": "895747d427842f7e309d9d76b44918b819a89ebd8a9364906b449160b55a94ef",
+      "thumbnail_width_px": 318,
       "width_px": 2050
     },
     {
-      "height_px": 1840,
+      "height_px": 1053,
       "label": "fig:formalism_traceability",
       "mode": "RGB",
       "path": "output/figures/formalism_traceability.png",
@@ -164,8 +164,8 @@
         "full",
         "thumbnail"
       ],
-      "thumbnail_height_px": 287,
-      "thumbnail_sha256": "de5733acc404f34f9bb6830247f603aa8e30f6721cf84104a001507ad6f7959b",
+      "thumbnail_height_px": 164,
+      "thumbnail_sha256": "a559316ad6523f9191059713d7371f773d903e99fe564190bfb12fa37934bfa4",
       "thumbnail_width_px": 320,
       "width_px": 2050
     },
@@ -179,7 +179,7 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 205,
-      "thumbnail_sha256": "cb0c966db9b1066fc2956f542f6561ba0c872f63852a4bfed60b3d4ec71568b9",
+      "thumbnail_sha256": "e89b9d8f3610b3cd1462ee90b13775ed7cc38e1dc66f5746f858f258c8d28fbb",
       "thumbnail_width_px": 320,
       "width_px": 1950
     },
@@ -193,7 +193,7 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 213,
-      "thumbnail_sha256": "2dac5f592e751cc93f9333dc6aa9612ca5b28d0b4928138066a05d59017c1e0e",
+      "thumbnail_sha256": "f2dfa428ac7b075357b6f860ee6c215f8f807710451035cec2eee6203977e64c",
       "thumbnail_width_px": 320,
       "width_px": 1950
     },
@@ -207,9 +207,23 @@
         "thumbnail"
       ],
       "thumbnail_height_px": 206,
-      "thumbnail_sha256": "274d8d1287599109e3aa07549166519e7296b2b2abeabac1c77ee0e692b9a405",
+      "thumbnail_sha256": "7b041e94eb12332e5821d67cea2203d98b3a7ad50a94735a36c125382a1357cb",
       "thumbnail_width_px": 320,
       "width_px": 2050
+    },
+    {
+      "height_px": 1460,
+      "label": "fig:graphical_abstract",
+      "mode": "RGB",
+      "path": "output/figures/graphical_abstract.png",
+      "scales": [
+        "full",
+        "thumbnail"
+      ],
+      "thumbnail_height_px": 246,
+      "thumbnail_sha256": "c0fada38ac280351f152f71e1e8d69d354f6e23627e9f4905d0b10610835c117",
+      "thumbnail_width_px": 320,
+      "width_px": 1900
     }
   ],
   "scales": [

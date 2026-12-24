@@ -1,22 +1,33 @@
 {
   "data": {
+    "dependencies": [
+      [
+        "canonical_stimulus",
+        "physical_metric"
+      ],
+      [
+        "canonical_stimulus",
+        "encoded_media"
+      ]
+    ],
     "observer_data": "none",
+    "observer_inference": "not established by either branch",
     "stages": [
       {
         "claim_level": "canonical_stimulus",
-        "detail": "typed request \u2192 deterministic buffer"
+        "detail": "Typed request \u2192 immutable buffer + clock"
       },
       {
         "claim_level": "physical_metric",
-        "detail": "shape, clock, luminance, spectrum"
+        "detail": "Measurements of canonical pixels, samples, and timing"
       },
       {
         "claim_level": "encoded_media",
-        "detail": "container + decoded inspection"
+        "detail": "Delivery container + decoded inspection; canonical digest retained"
       },
       {
         "claim_level": "observer_hypothesis",
-        "detail": "future protocol and estimand"
+        "detail": "Separate calibrated study, consent, responses, estimand"
       }
     ]
   },
