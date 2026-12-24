@@ -14,6 +14,7 @@ from pathlib import Path
 
 import numpy as np
 
+from .artifacts import AudioBuffer, ImageFrame
 from .canonical import canonical_digest_and_size
 from .errors import (
     BackendUnavailableError,
@@ -32,9 +33,11 @@ from .manifest import (
     upconvert_v1_manifest,
     validate_manifest_payload,
 )
-from .media import _canonical_npz_array, read_npz
-from .parameters import BackendKind, FrameRate, MediaFormat, SampleRate
+from .media import _canonical_npz_array, _pcm_bytes, _uint8, read_npz
+from .parameters import BackendKind, FrameRate, MediaFormat, PcmBitDepth, SampleRate
 from .serialization import jsonable
+from .taxonomy import get_taxonomy
+from .version import __version__
 
 InspectionResult = DecodedInspection
 
@@ -80,26 +83,30 @@ def inspect_media(path: Path, format_name: str | MediaFormat | None = None) -> I
                 if selected is MediaFormat.GIF:
                     facts["frame_durations_ms"] = frame_durations
                     facts["duration_seconds"] = sum(frame_durations) / 1000.0
-        except (OSError, ValueError) as exc:
+        except (OSError, ValueError, Image.DecompressionBombError) as exc:
             raise MediaInspectionError(f"cannot decode image artifact {path}: {exc}") from exc
         return InspectionResult(selected, BackendKind.PILLOW, "image" if selected is MediaFormat.PNG else "video", facts)
     if selected is MediaFormat.WAV:
         try:
             with wave.open(str(path), "rb") as handle:
+                sample_rate = handle.getframerate()
+                if sample_rate <= 0:
+                    raise MediaInspectionError(f"cannot decode WAV artifact {path}: sample rate must be positive")
+                frame_count = handle.getnframes()
                 facts = {
                     "channels": handle.getnchannels(),
-                    "sample_rate": handle.getframerate(),
+                    "sample_rate": sample_rate,
                     "sample_width_bytes": handle.getsampwidth(),
-                    "frames": handle.getnframes(),
-                    "duration_seconds": handle.getnframes() / handle.getframerate(),
+                    "frames": frame_count,
+                    "duration_seconds": frame_count / sample_rate,
                 }
-                remaining = handle.getnframes() * handle.getnchannels() * handle.getsampwidth()
+                remaining = frame_count * handle.getnchannels() * handle.getsampwidth()
                 while remaining:
-                    chunk = handle.readframes(min(65536, handle.getnframes()))
+                    chunk = handle.readframes(min(65536, frame_count))
                     if not chunk:
                         raise EOFError("WAV payload is shorter than the declared frame count")
                     remaining -= len(chunk)
-        except (OSError, EOFError, wave.Error) as exc:
+        except (OSError, EOFError, wave.Error, ZeroDivisionError) as exc:
             raise MediaInspectionError(f"cannot decode WAV artifact {path}: {exc}") from exc
         return InspectionResult(selected, BackendKind.PYTHON_WAVE, "audio", facts)
     if selected is MediaFormat.NPZ:
@@ -251,7 +258,8 @@ def verify_manifest(path: Path) -> dict[str, object]:
     except ManifestValidationError as exc:
         errors.append(f"manifest validation failed: {exc}")
     if validated is not None and not legacy:
-        _verify_canonical_regeneration(validated, payload, errors, checks)
+        _verify_manifest_bindings(validated, inspection, errors, checks)
+        _verify_canonical_regeneration(validated, payload, output_path, actual_format, errors, checks)
     status = VerificationStatus.FAILED if errors else VerificationStatus.UNVERIFIED if unavailable else VerificationStatus.VERIFIED
     return {
         "status": status.value,
@@ -264,9 +272,43 @@ def verify_manifest(path: Path) -> dict[str, object]:
     }
 
 
+def _verify_manifest_bindings(
+    manifest: Manifest,
+    inspection: InspectionResult,
+    errors: list[str],
+    checks: list[str],
+) -> None:
+    """Bind declared package, taxonomy, and decoded-inspection claims to live values."""
+    if manifest.package_version == __version__:
+        checks.append("package_version")
+    else:
+        errors.append("manifest package_version does not match executing package version")
+    expected_generator_version = f"duckrabbit/{__version__}"
+    if manifest.generator_version == expected_generator_version:
+        checks.append("generator_version")
+    else:
+        errors.append("manifest generator_version does not match executing package version")
+    try:
+        expected_taxonomy = get_taxonomy(manifest.illusion_id)
+    except KeyError:
+        errors.append(f"manifest illusion_id has no live taxonomy entry: {manifest.illusion_id}")
+    else:
+        if jsonable(manifest.taxonomy) == jsonable(expected_taxonomy):
+            checks.append("taxonomy")
+        else:
+            errors.append("manifest taxonomy does not match live taxonomy registry")
+    if manifest.decoded_inspection is not None:
+        if jsonable(manifest.decoded_inspection.to_dict()) == jsonable(inspection.to_dict()):
+            checks.append("decoded_inspection")
+        else:
+            errors.append("manifest decoded_inspection does not match freshly decoded media")
+
+
 def _verify_canonical_regeneration(
     manifest: Manifest,
     payload: Mapping[str, object],
+    output_path: Path,
+    actual_format: MediaFormat,
     errors: list[str],
     checks: list[str],
 ) -> None:
@@ -276,7 +318,7 @@ def _verify_canonical_regeneration(
     try:
         parameters = manifest_parameters(payload)
         artifact = default_registry.generate(manifest.illusion_id, parameters, seed=manifest.seed)
-        digest, _ = canonical_digest_and_size(artifact)
+        digest, byte_count = canonical_digest_and_size(artifact)
     except (DuckRabbitError, KeyError, TypeError, ValueError, OverflowError) as exc:
         errors.append(f"canonical artifact could not be regenerated: {exc}")
         return
@@ -284,6 +326,66 @@ def _verify_canonical_regeneration(
         checks.append("regenerated_canonical_digest")
     else:
         errors.append("canonical digest does not match trusted regeneration")
+    if byte_count == manifest.canonical.byte_count:
+        checks.append("regenerated_canonical_byte_count")
+    else:
+        errors.append("canonical byte_count does not match trusted regeneration")
+    if actual_format is MediaFormat.PNG:
+        _compare_png_canonical(output_path, artifact, errors, checks)
+    elif actual_format is MediaFormat.WAV:
+        _compare_wav_canonical(output_path, artifact, errors, checks)
+
+
+def _compare_png_canonical(
+    path: Path,
+    artifact: object,
+    errors: list[str],
+    checks: list[str],
+) -> None:
+    """Compare decoded PNG pixels with the deterministic uint8 canonical encoding."""
+    if not isinstance(artifact, ImageFrame):
+        errors.append("trusted regeneration did not produce an image artifact")
+        return
+    try:
+        from PIL import Image
+    except ModuleNotFoundError as exc:  # pragma: no cover - inspection already required Pillow
+        errors.append(f"PNG canonical comparison requires Pillow: {exc}")
+        return
+    try:
+        with Image.open(path) as image:
+            image.load()
+            observed = np.asarray(image)
+    except (OSError, ValueError, Image.DecompressionBombError) as exc:
+        errors.append(f"decoded PNG pixels could not be compared: {exc}")
+        return
+    expected = _uint8(artifact)
+    if observed.dtype != expected.dtype or observed.shape != expected.shape or not np.array_equal(observed, expected):
+        errors.append("decoded PNG pixels do not match trusted regeneration")
+    else:
+        checks.append("regenerated_png_pixels")
+
+
+def _compare_wav_canonical(
+    path: Path,
+    artifact: object,
+    errors: list[str],
+    checks: list[str],
+) -> None:
+    """Compare decoded PCM frames with the deterministic canonical quantization."""
+    if not isinstance(artifact, AudioBuffer):
+        errors.append("trusted regeneration did not produce an audio artifact")
+        return
+    try:
+        with wave.open(str(path), "rb") as handle:
+            bit_depth = PcmBitDepth(handle.getsampwidth() * 8)
+            observed = handle.readframes(handle.getnframes())
+    except (OSError, EOFError, wave.Error, ValueError) as exc:
+        errors.append(f"decoded WAV samples could not be compared: {exc}")
+        return
+    if observed == _pcm_bytes(artifact, bit_depth):
+        checks.append("regenerated_wav_samples")
+    else:
+        errors.append("decoded WAV samples do not match trusted regeneration")
 
 
 def _compare_npz_canonical(path: Path, payload: Mapping[str, object], errors: list[str], checks: list[str], unavailable: list[str], *, legacy: bool = False) -> None:

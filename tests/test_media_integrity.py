@@ -9,7 +9,9 @@ import shutil
 import struct
 import subprocess
 import sys
+import wave
 import zipfile
+import zlib
 from dataclasses import replace
 from pathlib import Path
 
@@ -511,3 +513,150 @@ def test_generation_raises_after_real_postencode_failure_and_preserves_evidence(
     assert document["verification"]["status"] == "failed"
     assert document["verification"]["errors"]
     assert (tmp_path / document["encoding"]["path"]).is_file()
+
+
+def _write_oversized_png_header(path: Path) -> None:
+    width = height = 20000
+    ihdr = struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0)
+    chunk = b"IHDR" + ihdr
+    path.write_bytes(
+        b"\x89PNG\r\n\x1a\n"
+        + struct.pack(">I", len(ihdr))
+        + chunk
+        + struct.pack(">I", zlib.crc32(chunk) & 0xFFFFFFFF)
+    )
+
+
+def _write_zero_rate_wav(path: Path, tmp_path: Path) -> None:
+    _, payload = generate_artifact("audio.missing_fundamental", output_dir=tmp_path / "healthy-wav")
+    data = bytearray(Path(payload["output"]).read_bytes())
+    data[24:28] = b"\x00\x00\x00\x00"
+    path.write_bytes(data)
+
+
+@pytest.mark.parametrize("corruption", ["zero_rate_wav", "decompression_bomb_png"])
+def test_uncaught_decoder_errors_become_structured_media_failures(tmp_path: Path, corruption: str):
+    output = tmp_path / f"bad-{corruption}"
+    if corruption == "zero_rate_wav":
+        output = output.with_suffix(".wav")
+        _write_zero_rate_wav(output, tmp_path)
+        expected_message = "sample rate must be positive"
+    else:
+        output = output.with_suffix(".png")
+        _write_oversized_png_header(output)
+        expected_message = "cannot decode image artifact"
+    with pytest.raises(MediaInspectionError, match=expected_message):
+        inspect_media(output)
+    environment = {**os.environ, "PYTHONPATH": str(Path(__file__).resolve().parents[1] / "src")}
+    result = subprocess.run(
+        [sys.executable, "-m", "duckrabbit", "inspect", str(output)],
+        capture_output=True, text=True, env=environment, check=False,
+    )
+    assert result.returncode == 1
+    assert "Traceback" not in result.stderr
+    report = json.loads(result.stdout)
+    assert report["status"] == "failed"
+    assert report["command"] == "inspect"
+    assert report["error_type"] == "MediaInspectionError"
+    assert expected_message in report["errors"][0]
+
+
+@pytest.mark.parametrize(
+    "field",
+    [
+        "decoded_backend",
+        "decoded_width",
+        "taxonomy_description",
+        "taxonomy_name",
+        "taxonomy_requirements",
+        "package_version",
+        "generator_version",
+    ],
+)
+def test_verification_binds_decoded_inspection_taxonomy_and_versions(tmp_path: Path, field: str):
+    _, payload = generate_artifact("visual.duck_rabbit", output_dir=tmp_path)
+    sidecar = Path(payload["manifest"])
+    document = json.loads(sidecar.read_text(encoding="utf-8"))
+    expected_error = {
+        "decoded_backend": "manifest decoded_inspection does not match freshly decoded media",
+        "decoded_width": "manifest decoded_inspection does not match freshly decoded media",
+        "taxonomy_description": "manifest taxonomy does not match live taxonomy registry",
+        "taxonomy_name": "manifest taxonomy does not match live taxonomy registry",
+        "taxonomy_requirements": "manifest taxonomy does not match live taxonomy registry",
+        "package_version": "manifest package_version does not match executing package version",
+        "generator_version": "manifest generator_version does not match executing package version",
+    }[field]
+    if field == "decoded_backend":
+        document["decoded_inspection"]["backend"] = "ffmpeg"
+    elif field == "decoded_width":
+        document["decoded_inspection"]["facts"]["width"] = 17
+    elif field == "taxonomy_description":
+        document["taxonomy"]["description"] = "A completely different claim"
+    elif field == "taxonomy_name":
+        document["taxonomy"]["name"] = "Different taxonomy name"
+    elif field == "taxonomy_requirements":
+        document["taxonomy"]["stimulus_requirements"] = ["different requirement"]
+    elif field == "package_version":
+        document["package_version"] = "9.9.9"
+    else:
+        document["generator_version"] = "duckrabbit/9.9.9"
+    sidecar.write_text(json.dumps(document), encoding="utf-8")
+    report = verify_manifest(sidecar)
+    assert report["status"] == "failed", report
+    assert expected_error in report["errors"]
+
+
+def test_verification_rejects_substituted_png_pixels_with_matching_container_hash(tmp_path: Path):
+    from PIL import Image
+
+    _, payload = generate_artifact("visual.duck_rabbit", output_dir=tmp_path)
+    output, sidecar = Path(payload["output"]), Path(payload["manifest"])
+    with Image.open(output) as original:
+        inverted = 255 - np.asarray(original)
+    Image.fromarray(inverted).save(output, format="PNG")
+    _refresh_encoding(sidecar, output)
+    report = verify_manifest(sidecar)
+    assert report["status"] == "failed", report
+    assert "decoded PNG pixels do not match trusted regeneration" in report["errors"]
+
+
+def test_verification_rejects_substituted_wav_samples_with_matching_container_hash(tmp_path: Path):
+    _, payload = generate_artifact("audio.missing_fundamental", output_dir=tmp_path)
+    output, sidecar = Path(payload["output"]), Path(payload["manifest"])
+    with wave.open(str(output), "rb") as handle:
+        channels = handle.getnchannels()
+        sample_width = handle.getsampwidth()
+        sample_rate = handle.getframerate()
+        frame_count = handle.getnframes()
+        samples = bytearray(handle.readframes(frame_count))
+    samples[0] ^= 1
+    with wave.open(str(output), "wb") as handle:
+        handle.setnchannels(channels)
+        handle.setsampwidth(sample_width)
+        handle.setframerate(sample_rate)
+        handle.writeframes(samples)
+    _refresh_encoding(sidecar, output)
+    report = verify_manifest(sidecar)
+    assert report["status"] == "failed", report
+    assert "decoded WAV samples do not match trusted regeneration" in report["errors"]
+
+
+@pytest.mark.parametrize(
+    "illusion_id,format_name",
+    [
+        ("visual.duck_rabbit", MediaFormat.PNG),
+        ("audio.missing_fundamental", MediaFormat.WAV),
+        ("visual.duck_rabbit", MediaFormat.NPZ),
+    ],
+)
+def test_canonical_byte_count_is_bound_for_every_encoded_format(
+    tmp_path: Path, illusion_id: str, format_name: MediaFormat,
+):
+    _, payload = generate_artifact(illusion_id, output_dir=tmp_path, format_name=format_name)
+    sidecar = Path(payload["manifest"])
+    document = json.loads(sidecar.read_text(encoding="utf-8"))
+    document["canonical"]["byte_count"] += 1
+    sidecar.write_text(json.dumps(document), encoding="utf-8")
+    report = verify_manifest(sidecar)
+    assert report["status"] == "failed", report
+    assert "canonical byte_count does not match trusted regeneration" in report["errors"]
