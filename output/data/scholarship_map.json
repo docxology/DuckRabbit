@@ -6,6 +6,7 @@
         "engineering_basis": "Parameterized ambiguous silhouette; not a pixel-identical reproduction of a historical plate.",
         "gap": false,
         "illusion_id": "visual.duck_rabbit",
+        "implementation_status": "implemented",
         "limitations": [
           "The generator verifies geometry and luminance, not bistable reports."
         ],
@@ -22,6 +23,7 @@
         "engineering_basis": "Equal central patches on unequal luminance surrounds.",
         "gap": false,
         "illusion_id": "visual.simultaneous_contrast",
+        "implementation_status": "implemented",
         "limitations": [
           "Display calibration and observer adaptation are not modeled."
         ],
@@ -36,6 +38,7 @@
         "engineering_basis": "Alternating rectangular masks at a fixed rational frame rate.",
         "gap": false,
         "illusion_id": "visual.apparent_motion",
+        "implementation_status": "implemented",
         "limitations": [
           "The artifact establishes temporal succession, not perceived motion."
         ],
@@ -52,6 +55,7 @@
         "engineering_basis": "Additive octave-spaced partials with a deterministic envelope.",
         "gap": false,
         "illusion_id": "audio.shepard_tone",
+        "implementation_status": "implemented",
         "limitations": [
           "Playback transducers and listener pitch judgments are external."
         ],
@@ -66,6 +70,7 @@
         "engineering_basis": "Harmonic components are synthesized while the nominal fundamental is omitted.",
         "gap": false,
         "illusion_id": "audio.missing_fundamental",
+        "implementation_status": "implemented",
         "limitations": [
           "Pitch completion is an observer-level inference."
         ],
@@ -80,6 +85,7 @@
         "engineering_basis": "One flash paired with one or two timed beeps on a shared clock.",
         "gap": false,
         "illusion_id": "audiovisual.sound_induced_flash",
+        "implementation_status": "implemented",
         "limitations": [
           "The stimulus does not establish a reported flash count."
         ],
@@ -96,6 +102,7 @@
         "engineering_basis": "Stereo panning and visual displacement encode a spatial discrepancy.",
         "gap": false,
         "illusion_id": "audiovisual.ventriloquist",
+        "implementation_status": "implemented",
         "limitations": [
           "Perceived localization depends on room, headphones, display, and observer."
         ],
@@ -111,6 +118,7 @@
         "engineering_basis": "Equal bars with controlled arrow-wing geometry.",
         "gap": false,
         "illusion_id": "visual.muller_lyer",
+        "implementation_status": "implemented",
         "limitations": [
           "The chosen normalized geometry is one engineering variant."
         ],
@@ -127,6 +135,7 @@
         "engineering_basis": "A diagonal continuation is separated by a rectangular occluder.",
         "gap": false,
         "illusion_id": "visual.poggendorff",
+        "implementation_status": "implemented",
         "limitations": [
           "Alignment judgments and orientation filters are not measured."
         ],
@@ -143,6 +152,7 @@
         "engineering_basis": "Equal target bars are placed inside converging rails.",
         "gap": false,
         "illusion_id": "visual.ponzo",
+        "implementation_status": "implemented",
         "limitations": [
           "Perspective interpretation is observer- and display-dependent."
         ],
@@ -159,6 +169,7 @@
         "engineering_basis": "Three incomplete circular inducers are rasterized around a triangular gap.",
         "gap": false,
         "illusion_id": "visual.kanizsa_triangle",
+        "implementation_status": "implemented",
         "limitations": [
           "Illusory contour completion is not directly measured."
         ],
@@ -175,6 +186,7 @@
         "engineering_basis": "Equal central targets are surrounded by different context-circle sizes.",
         "gap": false,
         "illusion_id": "visual.ebbinghaus",
+        "implementation_status": "implemented",
         "limitations": [
           "Perceived size depends on viewing scale and context."
         ],
@@ -190,6 +202,7 @@
         "engineering_basis": "Vertical long lines crossed by short oblique inducers with explicit normalized spacing and angle.",
         "gap": false,
         "illusion_id": "visual.zollner",
+        "implementation_status": "implemented",
         "limitations": [
           "The raster verifies line geometry, not orientation judgments or a pixel-identical historical reproduction."
         ],
@@ -207,6 +220,7 @@
         "engineering_basis": "Two octave-complex tones are separated by a half-octave interval.",
         "gap": false,
         "illusion_id": "audio.tritone_paradox",
+        "implementation_status": "implemented",
         "limitations": [
           "Ascending/descending reports vary across listeners and contexts."
         ],
@@ -222,6 +236,7 @@
         "engineering_basis": "Alternating high and low tones are assigned to opposite stereo channels.",
         "gap": false,
         "illusion_id": "audio.octave_illusion",
+        "implementation_status": "implemented",
         "limitations": [
           "The auditory percept depends on dichotic presentation and listener."
         ],
@@ -236,6 +251,7 @@
         "engineering_basis": "An interrupted sinusoidal carrier is replaced during a declared gap by a deterministic tone or white-noise masker with typed amplitude.",
         "gap": false,
         "illusion_id": "audio.auditory_continuity",
+        "implementation_status": "implemented",
         "limitations": [
           "The generator reports the physical interruption and masker, not a listener's continuity judgment or sensory-versus-decisional effect."
         ],
@@ -251,6 +267,7 @@
         "engineering_basis": "A visual flash and audio click share a clock with explicit offset.",
         "gap": false,
         "illusion_id": "audiovisual.temporal_ventriloquism",
+        "implementation_status": "implemented",
         "limitations": [
           "The generated single-event pair is a simplified engineering stimulus."
         ],
@@ -269,6 +286,7 @@
         "engineering_basis": "Requires validated speech audio/video fixtures and licensing records.",
         "gap": true,
         "illusion_id": "audiovisual.mcgurk",
+        "implementation_status": "input_required",
         "limitations": [
           "No fixture, consent record, or perceptual validation contract is bundled."
         ],

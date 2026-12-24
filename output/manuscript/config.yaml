@@ -1,8 +1,9 @@
 paper:
   title: "DuckRabbit: Typed Multimodal Illusion Generator"
   subtitle: "Deterministic visual, auditory, temporal, and audio-visual stimulus construction"
-  version: "0.5.0"
-  date: "2026-07-15"
+  version: "0.6.0"
+  status: "unreleased"
+  date: "2026-11-08"
   cover:
     image: "figures/cover_visualization.png"
 
@@ -13,11 +14,9 @@ authors:
     corresponding: true
 
 publication:
-  doi: "10.5281/zenodo.21419693"
-  doi_status: "published"
+  doi: ""
+  doi_status: "forthcoming"
   repository: "https://github.com/docxology/DuckRabbit"
-  version_doi: "10.5281/zenodo.21419694"
-  version_record: "https://zenodo.org/records/21419694"
 
 keywords:
   - "perceptual illusions"
@@ -61,7 +60,7 @@ experiment:
   default_seed: 0
   evidence_records: 18
   scholarly_sources: 36
-  publication_figures: 15
+  publication_figures: 16
   publication_tables: 10
   observer_data: "none bundled"
   synthetic_psychophysics: "model-output diagnostic only; human_data=false"

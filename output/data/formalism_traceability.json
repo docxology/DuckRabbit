@@ -69,7 +69,7 @@
       },
       {
         "claim_level": "encoded_media",
-        "equation": "F = E\u2091(A), I = D(F), V(F, M) in {pass, fail}",
+        "equation": "F = E\u2091(A), I = D(F), V(F, M) in {verified, failed, unverified}",
         "figures": [
           "fig:encoding_verification"
         ],
@@ -89,7 +89,8 @@
         ],
         "tests": [
           "test_media_and_render.py",
-          "test_v03_contracts.py"
+          "test_v03_contracts.py",
+          "test_final_integrity.py"
         ]
       },
       {
@@ -184,7 +185,7 @@
       },
       {
         "claim_level": "synthetic_model_output",
-        "equation": "p_M(c|A_r,A_c) = \u03c3((w\u00b7\u03c6(A_c) \u2212 w\u00b7\u03c6(A_r))/\u03c4)",
+        "equation": "p_M(c|A_r,A_c) = \u03c3(clip((w\u00b7\u03c6(A_c) \u2212 w\u00b7\u03c6(A_r))/\u03c4, \u221260, 60))",
         "figures": [
           "fig:synthetic_psychophysics"
         ],
@@ -200,7 +201,8 @@
           "A_c",
           "w",
           "\u03c6",
-          "\u03c4"
+          "\u03c4",
+          "clip"
         ],
         "tests": [
           "test_synthetic_psychophysics.py"

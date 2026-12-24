@@ -17,8 +17,6 @@ import numpy as np
 import pytest
 
 from duckrabbit.artifacts import (
-    AudioBuffer,
-    AudiovisualTimeline,
     EncodedArtifact,
     ImageFrame,
     VideoSequence,
@@ -29,13 +27,17 @@ from duckrabbit.errors import (
     MediaInspectionError,
     VerificationError,
 )
-from duckrabbit.generators import default_parameters
+from duckrabbit.generators import (
+    SoundInducedFlashParams,
+    default_parameters,
+    generate_sound_induced_flash,
+)
 from duckrabbit.inspection import (
     _compare_expected_facts,
     inspect_media,
     verify_manifest,
 )
-from duckrabbit.manifest import read_manifest
+from duckrabbit.manifest import read_manifest, verify_file_hash
 from duckrabbit.media import (
     _atomic_destination,
     read_npz,
@@ -44,10 +46,15 @@ from duckrabbit.media import (
     write_npz,
 )
 from duckrabbit.parameters import (
+    AudioConfig,
+    AudiovisualConfig,
     BackendKind,
+    DurationSeconds,
+    FrameCount,
     FrameRate,
     MediaFormat,
     OutputSpec,
+    PixelDimension,
     SampleRate,
     SyncOffsetMs,
     Normalized,
@@ -101,6 +108,44 @@ def test_actual_manifest_parameters_obey_root_generator_constraints(tmp_path: Pa
     with pytest.raises(ManifestValidationError):
         read_manifest(sidecar)
     assert verify_manifest(sidecar)["status"] == "failed"
+
+
+def test_manifest_parameters_must_match_schema_defaults(tmp_path: Path):
+    _, payload = generate_artifact("visual.duck_rabbit", output_dir=tmp_path)
+    sidecar = Path(payload["manifest"])
+    document = json.loads(sidecar.read_text(encoding="utf-8"))
+    document["parameters"]["duck_weight"]["value"] = 0.9
+    sidecar.write_text(json.dumps(document), encoding="utf-8")
+    with pytest.raises(ManifestValidationError, match="parameter_schema defaults"):
+        read_manifest(sidecar)
+    report = verify_manifest(sidecar)
+    assert report["status"] == "failed"
+    assert any("manifest validation failed" in error for error in report["errors"])
+
+
+def test_manifest_seed_change_fails_trusted_regeneration(tmp_path: Path):
+    _, payload = generate_artifact("audio.auditory_continuity", output_dir=tmp_path, seed=0)
+    sidecar = Path(payload["manifest"])
+    document = json.loads(sidecar.read_text(encoding="utf-8"))
+    document["seed"] = 1
+    sidecar.write_text(json.dumps(document), encoding="utf-8")
+    report = verify_manifest(sidecar)
+    assert report["status"] == "failed"
+    assert any("trusted regeneration" in error for error in report["errors"])
+
+
+def test_verification_hashes_stream_without_whole_file_reads(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    _, payload = generate_artifact("visual.duck_rabbit", output_dir=tmp_path)
+    sidecar = Path(payload["manifest"])
+    output = Path(payload["output"])
+    digest = hashlib.sha256(output.read_bytes()).hexdigest()
+
+    def fail_read_bytes(self: Path) -> bytes:
+        raise AssertionError(f"unexpected whole-file read: {self}")
+
+    monkeypatch.setattr(Path, "read_bytes", fail_read_bytes)
+    assert verify_file_hash(output, digest)
+    assert verify_manifest(sidecar)["status"] == "verified"
 
 
 def test_gif_distributes_centiseconds_without_accumulating_drift(tmp_path: Path):
@@ -191,14 +236,19 @@ def test_loaded_v2_manifest_rejects_invalid_contracts(tmp_path: Path, field: str
 def test_real_audiovisual_sync_uses_onsets_not_unequal_stream_ends(
     tmp_path: Path, audio_duration: float, offset: float, sample_rate: int,
 ):
-    samples = (.5 * np.sin(np.arange(round(audio_duration * sample_rate)) * .13)).astype(np.float32)
-    timeline = AudiovisualTimeline(
-        AudioBuffer(samples, SampleRate(sample_rate)), _video(9, 18), sync_offset=SyncOffsetMs(offset),
+    parameters = SoundInducedFlashParams(
+        config=AudiovisualConfig(
+            audio=AudioConfig(sample_rate=SampleRate(sample_rate), duration=DurationSeconds(audio_duration)),
+            video=VideoConfig(
+                width=PixelDimension(16), height=PixelDimension(16),
+                frame_rate=FrameRate(18.0), frame_count=FrameCount(9),
+            ),
+            sync_offset=SyncOffsetMs(offset),
+        )
     )
+    timeline = generate_sound_induced_flash(parameters)
     output = write_audiovisual(timeline, tmp_path / "timeline.mp4")
-    manifest = build_manifest_v2(
-        "audiovisual.sound_induced_flash", default_parameters("audiovisual.sound_induced_flash"), timeline,
-    )
+    manifest = build_manifest_v2("audiovisual.sound_induced_flash", parameters, timeline)
     encoded = EncodedArtifact(
         path=str(output), format=MediaFormat.MP4, media_type="video/mp4", size_bytes=output.stat().st_size,
         sha256=hashlib.sha256(output.read_bytes()).hexdigest(), backend=BackendKind.FFMPEG,

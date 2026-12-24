@@ -74,9 +74,8 @@
         ],
         "description": "Alternating spatial positions designed to probe apparent motion.",
         "evidence_references": [
-          "gregory1997visual",
-          "sekuler1996wertheimer",
-          "wertheimer1912motion"
+          "wertheimer1912motion",
+          "sekuler1996wertheimer"
         ],
         "evidence_status": "literature_backed_engineering_entry",
         "illusion_id": "visual.apparent_motion",
@@ -169,6 +168,7 @@
         ],
         "description": "A flash and one- or two-beep timing contrast on a shared timeline.",
         "evidence_references": [
+          "shams2000sifi",
           "hirst2020sound"
         ],
         "evidence_status": "review_backed_engineering_entry",
@@ -200,7 +200,8 @@
         ],
         "description": "A moving visual marker is paired with a stereo spatial discrepancy.",
         "evidence_references": [
-          "bruns2019ventriloquist"
+          "bruns2019ventriloquist",
+          "noppeney2018causal"
         ],
         "evidence_status": "review_backed_engineering_entry",
         "illusion_id": "audiovisual.ventriloquist",
@@ -295,7 +296,7 @@
         ],
         "description": "Equal target bars embedded in converging perspective lines.",
         "evidence_references": [
-          "gregory1997visual",
+          "fisher1967ponzo",
           "yildiz2022ponzo"
         ],
         "evidence_status": "literature_backed_engineering_entry",
@@ -327,8 +328,8 @@
         ],
         "description": "Pacman-like inducers arranged to support an illusory triangular contour.",
         "evidence_references": [
-          "gregory1997visual",
-          "kanizsa1976contours"
+          "kanizsa1976contours",
+          "wagemans2012gestalt"
         ],
         "evidence_status": "literature_backed_engineering_entry",
         "illusion_id": "visual.kanizsa_triangle",
@@ -360,8 +361,8 @@
         ],
         "description": "Equal central circles surrounded by differently sized contextual circles.",
         "evidence_references": [
-          "gregory1997visual",
-          "mruczek2015ebbinghaus"
+          "mruczek2015ebbinghaus",
+          "weintraub1979ebbinghaus"
         ],
         "evidence_status": "literature_backed_engineering_entry",
         "illusion_id": "visual.ebbinghaus",
@@ -393,8 +394,9 @@
         ],
         "description": "Crossing oblique-line construction with explicit line spacing and inducer angle.",
         "evidence_references": [
-          "gregory1997visual",
-          "earle1995zollner"
+          "zoellner1860pseudoscopy",
+          "earle1995zollner",
+          "gregory1997visual"
         ],
         "evidence_status": "literature_backed_engineering_entry",
         "illusion_id": "visual.zollner",
@@ -520,9 +522,10 @@
         ],
         "description": "A visual event is paired with an audio click at a controlled temporal offset.",
         "evidence_references": [
-          "hirst2020sound",
           "vroomen2004temporal",
-          "hartcherobrien2011temporal"
+          "hartcherobrien2011temporal",
+          "hirst2020sound",
+          "noppeney2018causal"
         ],
         "evidence_status": "review_backed_engineering_entry",
         "illusion_id": "audiovisual.temporal_ventriloquism",

@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import hashlib
 import json
 from collections.abc import Mapping
 from dataclasses import dataclass, replace
@@ -19,9 +18,9 @@ from .artifacts import (
     _validate_artifact_summary,
 )
 from .errors import ManifestValidationError
-from .io import atomic_write_text
+from .io import atomic_write_text, sha256_file
 from .parameters import BackendKind, MediaFormat, Seed
-from .schema import ParameterSchema
+from .schema import ParameterSchema, parameter_payload
 from .serialization import jsonable
 from .taxonomy import (
     ClaimLevel,
@@ -354,10 +353,21 @@ def validate_manifest_payload(payload: Mapping[str, object]) -> Manifest:
             metrics=payload.get("metrics"), encoding=encoded, decoded_inspection=decoded,
             schema_version=payload["schema_version"], legacy_manifest=payload.get("legacy_manifest"),
         )
-        _validate_json_value("parameters", defaults, payload["parameters"])
+        validated_parameters = _validate_json_value("parameters", defaults, payload["parameters"])
+        if jsonable(parameter_payload(parameters)) != jsonable(parameter_payload(validated_parameters)):
+            raise ManifestValidationError("manifest parameters disagree with parameter_schema defaults")
         return manifest
     except (KeyError, TypeError, ValueError, AttributeError, OverflowError, RecursionError) as exc:
         raise ManifestValidationError(f"invalid v2 manifest: {exc}") from exc
+
+
+def manifest_parameters(payload: Mapping[str, object]) -> object:
+    """Return the typed parameter object declared by a v2 manifest payload."""
+    from .generators import default_parameters
+    from .schema import _validate_json_value
+
+    defaults = default_parameters(payload["illusion_id"])
+    return _validate_json_value("parameters", defaults, payload["parameters"])
 
 
 def _read_manifest_document(path: Path) -> dict[str, object]:
@@ -385,5 +395,4 @@ def read_manifest(path: Path) -> dict[str, object]:
 
 def verify_file_hash(path: Path, expected_sha256: str) -> bool:
     """Verify an encoded file hash for the inspection command."""
-    digest = hashlib.sha256(Path(path).read_bytes()).hexdigest()
-    return digest == expected_sha256
+    return sha256_file(Path(path)) == expected_sha256

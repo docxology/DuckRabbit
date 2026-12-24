@@ -12014,6 +12014,8 @@
       },
       "duration_seconds": 0.5,
       "video": {
+        "channel_rule": "Rec.709_coefficients_on_RGB_values; grayscale_identity",
+        "color_space": "uncalibrated_normalized_channel_values",
         "interpolation": "frame hold; vertical transitions at frame boundaries",
         "timestamps_seconds": [
           0.0,
@@ -12029,6 +12031,7 @@
           0.4166666666666667,
           0.5
         ],
+        "transfer_function": "none_applied; not_display_calibrated",
         "values": [
           0.08086120337247849,
           0.08086120337247849,

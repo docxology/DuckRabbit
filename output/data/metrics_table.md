@@ -2,7 +2,7 @@
 
 | Metric | Unit | Definition | Tolerance | Claim level |
 | --- | --- | --- | --- | --- |
-| mean_luminance | normalized_luminance | mean Rec. 709 relative luminance (grayscale is identity) | exact canonical | physical_metric |
+| mean_luminance | normalized_luminance | mean grayscale value or Rec.709-weighted RGB code-value proxy; no transfer conversion or display calibration | exact canonical | physical_metric |
 | unique_values | levels | count of distinct canonical image values | exact integer | physical_metric |
 | rms | normalized_amplitude | root-mean-square audio amplitude | finite scalar | physical_metric |
 | peak | normalized_amplitude | maximum absolute audio amplitude | finite scalar | physical_metric |

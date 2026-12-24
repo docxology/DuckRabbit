@@ -1,5 +1,5 @@
 {
-  "body": "| sifi flash count contrast | event count; poisson or ordinal | sifi one beep; two-beep minus one-beep event-count response | 95% confidence interval |\n| temporal binding offset contrast | continuous magnitude; linear mixed | temporal sync; reported timing shift per declared sync offset | 95% confidence interval |",
+  "body": "| sifi\\_flash\\_count\\_contrast | forced\\_choice; logistic\\_mixed | sifi\\_one\\_beep; log odds of choosing 'two': sifi_two_beep minus sifi_one_beep | 95% confidence interval |\n| temporal\\_binding\\_offset\\_contrast | forced\\_choice; logistic\\_mixed | temporal\\_sync; log odds of choosing 'late': temporal_early and temporal_late versus temporal_sync (categorical offsets -120/0/+120 ms) | 95% confidence interval |",
   "caption": "This is a data-free analysis design; no participant result is included.",
   "headers": [
     "Estimand",
@@ -10,19 +10,19 @@
   "label": "tbl:observer_estimands",
   "records": [
     {
-      "contrast": "two-beep minus one-beep event-count response",
+      "contrast": "log odds of choosing 'two': sifi_two_beep minus sifi_one_beep",
       "estimand": "sifi_flash_count_contrast",
-      "model": "poisson_or_ordinal",
+      "model": "logistic_mixed",
       "reference": "sifi_one_beep",
-      "response": "event_count",
+      "response": "forced_choice",
       "uncertainty": "95% confidence interval"
     },
     {
-      "contrast": "reported timing shift per declared sync offset",
+      "contrast": "log odds of choosing 'late': temporal_early and temporal_late versus temporal_sync (categorical offsets -120/0/+120 ms)",
       "estimand": "temporal_binding_offset_contrast",
-      "model": "linear_mixed",
+      "model": "logistic_mixed",
       "reference": "temporal_sync",
-      "response": "continuous_magnitude",
+      "response": "forced_choice",
       "uncertainty": "95% confidence interval"
     }
   ],

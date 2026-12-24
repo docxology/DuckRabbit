@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import hashlib
 import json
 import re
 import shutil
@@ -23,10 +22,13 @@ from .errors import (
     MediaInspectionError,
     VerificationError,
 )
+from .io import sha256_file
 from .manifest import (
     DecodedInspection,
+    Manifest,
     VerificationStatus,
     _read_manifest_document,
+    manifest_parameters,
     upconvert_v1_manifest,
     validate_manifest_payload,
 )
@@ -219,7 +221,7 @@ def verify_manifest(path: Path) -> dict[str, object]:
     if not isinstance(expected_hash, str) or not re.fullmatch(r"[0-9a-f]{64}", expected_hash):
         errors.append("manifest encoded SHA-256 is missing or malformed")
     else:
-        observed_hash = hashlib.sha256(output_path.read_bytes()).hexdigest()
+        observed_hash = sha256_file(output_path)
         if observed_hash != expected_hash:
             errors.append("encoded SHA-256 does not match manifest")
         else:
@@ -243,10 +245,13 @@ def verify_manifest(path: Path) -> dict[str, object]:
             errors.append(f"manifest artifact facts cannot be compared: {exc}")
     if actual_format is MediaFormat.NPZ:
         _compare_npz_canonical(output_path, payload, errors, checks, unavailable, legacy=legacy)
+    validated: Manifest | None = None
     try:
-        validate_manifest_payload(payload)
+        validated = validate_manifest_payload(payload)
     except ManifestValidationError as exc:
         errors.append(f"manifest validation failed: {exc}")
+    if validated is not None and not legacy:
+        _verify_canonical_regeneration(validated, payload, errors, checks)
     status = VerificationStatus.FAILED if errors else VerificationStatus.UNVERIFIED if unavailable else VerificationStatus.VERIFIED
     return {
         "status": status.value,
@@ -257,6 +262,28 @@ def verify_manifest(path: Path) -> dict[str, object]:
         "output": str(output_path),
         "inspection": inspection.to_dict(),
     }
+
+
+def _verify_canonical_regeneration(
+    manifest: Manifest,
+    payload: Mapping[str, object],
+    errors: list[str],
+    checks: list[str],
+) -> None:
+    """Bind declared parameters and seed to a trusted regeneration."""
+    from .generators import default_registry
+
+    try:
+        parameters = manifest_parameters(payload)
+        artifact = default_registry.generate(manifest.illusion_id, parameters, seed=manifest.seed)
+        digest, _ = canonical_digest_and_size(artifact)
+    except (DuckRabbitError, KeyError, TypeError, ValueError, OverflowError) as exc:
+        errors.append(f"canonical artifact could not be regenerated: {exc}")
+        return
+    if digest == manifest.canonical.digest:
+        checks.append("regenerated_canonical_digest")
+    else:
+        errors.append("canonical digest does not match trusted regeneration")
 
 
 def _compare_npz_canonical(path: Path, payload: Mapping[str, object], errors: list[str], checks: list[str], unavailable: list[str], *, legacy: bool = False) -> None:
@@ -386,7 +413,15 @@ def _compare_image_facts(expected: Mapping[str, object], inspection: InspectionR
         _compare_value("channels", expected["channels"], observed_channels, errors, checks)
 
 
-def _compare_audio_facts(expected: Mapping[str, object], inspection: InspectionResult, errors: list[str], checks: list[str]) -> None:
+def _compare_audio_facts(
+    expected: Mapping[str, object],
+    inspection: InspectionResult,
+    errors: list[str],
+    checks: list[str],
+    *,
+    samples_tolerance: float = 0.0,
+    duration_tolerance: float | None = None,
+) -> None:
     facts = inspection.facts
     if not _require_fields(expected, errors, "channels", "sample_rate", "samples", "duration_seconds"):
         return
@@ -398,7 +433,7 @@ def _compare_audio_facts(expected: Mapping[str, object], inspection: InspectionR
     if "frames" not in facts:
         errors.append("decoded samples are unavailable")
     else:
-        _compare_value("samples", expected["samples"], facts["frames"], errors, checks)
+        _compare_value("samples", expected["samples"], facts["frames"], errors, checks, tolerance=samples_tolerance)
     shape = _npz_shape(facts, "samples")
     if shape is not None and len(shape) in (1, 2):
         _compare_value("samples", expected["samples"], shape[0], errors, checks)
@@ -406,7 +441,7 @@ def _compare_audio_facts(expected: Mapping[str, object], inspection: InspectionR
     if "duration_seconds" not in facts:
         errors.append("decoded duration_seconds is unavailable")
     else:
-        tolerance = 1.0 / max(float(expected.get("sample_rate", 1)), 1.0)
+        tolerance = duration_tolerance if duration_tolerance is not None else 1.0 / max(float(expected.get("sample_rate", 1)), 1.0)
         _compare_value("duration_seconds", expected["duration_seconds"], facts["duration_seconds"], errors, checks, tolerance=tolerance)
 
 
@@ -477,6 +512,8 @@ def _compare_encoded_audiovisual(expected: Mapping[str, object], inspection: Ins
     so the observed presentation end-time must account for the delayed
     stream's start.  The observed sync offset is derived from the
     difference in stream start times, allowing for retained AAC priming.
+    AAC frames are 1024 samples; after subtracting priming, the encoder's
+    final frame padding can add up to one frame beyond the stimulus samples.
     """
     facts = inspection.facts
     audio_inspection = _audio_inspection(facts)
@@ -501,7 +538,15 @@ def _compare_encoded_audiovisual(expected: Mapping[str, object], inspection: Ins
     padding = audio_onset - audio_start
     audio_facts["duration_seconds"] = audio_duration - padding
     audio_facts["frames"] = round((audio_duration - padding) * sample_rate)
-    _compare_audio_facts(expected["audio"], InspectionResult(audio_inspection.format, audio_inspection.backend, "audio", audio_facts), errors, checks)
+    is_aac = audio.get("codec_name") == "aac"
+    _compare_audio_facts(
+        expected["audio"],
+        InspectionResult(audio_inspection.format, audio_inspection.backend, "audio", audio_facts),
+        errors,
+        checks,
+        samples_tolerance=1024.0 if is_aac else 0.0,
+        duration_tolerance=1024.0 / sample_rate if is_aac and sample_rate > 0 else None,
+    )
     _compare_video_facts(expected["video"], video_inspection, errors, checks)
     observed_end = max(audio_start + audio_duration, video_start + video_duration)
     expected_end = float(expected.get("presentation_duration_seconds", expected.get("duration_seconds", 0.0)))
