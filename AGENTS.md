@@ -8,7 +8,7 @@ checkout is not required for ordinary package development.
 ## Orientation ladder (cold start)
 
 1. **What is this?** Read `README.md` (first 30 lines suffice).
-2. **Current state:** `docs/roadmap.md` (backlog and release gate) and `docs/releases/CHANGELOG.md`
+2. **Current state:** `docs/roadmap.md` (backlog and release gate) and `CHANGELOG.md`
    (version history) are the canonical status surfaces. Current source is 0.6.0
    with DOI forthcoming; v0.5.0 remains archived at concept DOI
    `10.5281/zenodo.21419693`. Verify current metadata before publication.

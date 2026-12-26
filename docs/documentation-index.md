@@ -1,8 +1,10 @@
-# Documentation index — compliance-DuckRabbit
+# Documentation index — DuckRabbit
 
 | Document | Purpose |
 | --- | --- |
 | [README.md](README.md) | Documentation front door |
+| [CHANGELOG.md](../CHANGELOG.md) | Canonical changelog and release history |
+| [releases/README.md](releases/README.md) | Release records, DOIs and publication gate |
 | [repository-standard.md](repository-standard.md) | Public-repository standard |
 | [documentation-index.md](documentation-index.md) | This index |
 | [verification.md](verification.md) | Verification commands and evidence |

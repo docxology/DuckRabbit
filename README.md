@@ -13,6 +13,7 @@ result against its manifest.
 
 Version 0.6.0 is unreleased. The v0.5.0 publication remains available on Zenodo.
 [Published release](https://doi.org/10.5281/zenodo.21419694) · [Citation](CITATION.cff) · [License](LICENSE)
+- [Changelog](CHANGELOG.md): release history from 0.5.0 through the unreleased 0.6.0 candidate.
 
 ## Repository compliance pointers
 
