@@ -3,7 +3,7 @@
 from importlib import import_module
 from typing import TYPE_CHECKING
 
-from .version import __version__
+__version__ = "0.6.0"
 
 from .artifacts import (
     ArtifactKind,
