@@ -31,11 +31,11 @@ typed metadata, deterministic hashes, source-data sidecars, explicit licenses,
 and release gates rather than by implying that a generated media file is a
 complete scientific replication.
 
-The package reports {{STATUS_LABELS}} as its catalog status vocabulary and
-currently covers {{MODALITIES}}. The evidence layer contains {{EVIDENCE_RECORDS}}
-entry records backed by {{SCHOLARLY_SOURCES}} source records, covering
-{{SCHOLARSHIP_AUDIT_COVERAGE}}. The publication
-workflow produces {{PUBLICATION_FIGURES}} figures and {{PUBLICATION_TABLES}}
+The package reports implemented, planned, input_required as its catalog status vocabulary and
+currently covers audio-visual, auditory, visual. The evidence layer contains 18
+entry records backed by 36 source records, covering
+18/18 catalog entries. The publication
+workflow produces 16 figures and 10
 tables from the live registry.
 
 ## Current source and historical archives have distinct identities
@@ -46,7 +46,7 @@ with Daniel Ari Friedman of the Active Inference Institute as author. The
 historical v0.5.0 archive uses concept DOI
 [10.5281/zenodo.21419693](https://doi.org/10.5281/zenodo.21419693) and version DOI
 [10.5281/zenodo.21419694](https://doi.org/10.5281/zenodo.21419694).
-Current {{PACKAGE_VERSION}} source is unreleased; DOI metadata is `forthcoming`
+Current 0.6.0 source is unreleased; DOI metadata is `forthcoming`
 and no new DOI is claimed.
 
 The canonical buffer is the primary identity of a stimulus. Encoded files are
@@ -57,7 +57,7 @@ not calibrated device presentation or what an observer experienced.
 ## Retain the complete synthetic model specification with its outputs
 
 Synthetic psychophysics is a third, deliberately bounded object: the model is
-a {{SYNTHETIC_PSYCHOPHYSICS_STATUS}}, registered as `{{SYNTHETIC_MODEL_ID}}`.
+a hand-specified deterministic feature observer; no training data; human_data=false, registered as `duckrabbit.synthetic.feature_observer`.
 The model version, feature schema, weights, temperature, seed, calibration
 statement, canonical reference/comparison digests, and `human_data=false` flag
 are retained in `output/data/synthetic_psychophysics.json`. Re-running this

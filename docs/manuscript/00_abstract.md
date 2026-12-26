@@ -4,7 +4,7 @@ DuckRabbit is typed, deterministic research software for constructing
 reproducible visual, auditory, temporal, and audiovisual stimulus families. It
 is publicly available at
 [the DuckRabbit public GitHub repository](https://github.com/docxology/DuckRabbit)
-under the MIT License; current {{PACKAGE_VERSION}} source is unreleased, with DOI forthcoming.
+under the MIT License; current 0.6.0 source is unreleased, with DOI forthcoming.
 
 Its basic unit is an immutable request containing an illusion identifier,
 validated parameters, a seed, and an optional encoding specification. Generation
@@ -21,15 +21,15 @@ questions about construction, observation, and evidence; they are contextual
 precedents, not evidence that a generated file reproduces an ancient,
 early-modern, or clinical observation.
 
-Version {{PACKAGE_VERSION}} contains {{IMPLEMENTED_GENERATORS}} implemented
-generators and {{CATALOG_ENTRIES}} catalog entries, supported by
-{{SCHOLARLY_SOURCES}} source records and {{EVIDENCE_RECORDS}} evidence records
+Version 0.6.0 contains 17 implemented
+generators and 18 catalog entries, supported by
+36 source records and 18 evidence records
 in a checked-in audit snapshot. The package generates
-{{PUBLICATION_FIGURES}} publication figures and {{PUBLICATION_TABLES}}
+16 publication figures and 10
 machine-derived tables from the live registry. It also provides a typed
 observer-study harness and a transparent synthetic diagnostic: a
 hand-specified feature observer with serialized weights, temperature, analytic
-calibration, and `human_data=false`. {{OBSERVER_DATA_STATUS}}
+calibration, and `human_data=false`. No participant data are bundled; synthetic model output is explicitly nonhuman.
 
 DuckRabbit verifies physical stimulus properties, media round trips, hashes,
 timing, and declared provenance. It does not infer a universal percept, effect

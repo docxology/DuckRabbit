@@ -78,8 +78,8 @@ files reproduce ancient, early-modern, or clinical observations.
 
 ## A bounded catalog makes implementation gaps visible
 
-The present catalog contains {{CATALOG_ENTRIES}} entries, of which
-{{IMPLEMENTED_COUNT}} are implemented, {{PLANNED_COUNT}} are planned, and
-{{INPUT_REQUIRED_COUNT}} require external fixtures. This status vocabulary
+The present catalog contains 18 entries, of which
+17 are implemented, 0 are planned, and
+1 require external fixtures. This status vocabulary
 makes breadth visible without claiming that a finite package covers all known
 phenomena.

@@ -28,9 +28,9 @@ evidence.
 
 ## Publication regeneration checks current-code consistency
 
-The publication workflow writes {{PUBLICATION_FIGURES}} scientific PNG figures
+The publication workflow writes 16 scientific PNG figures
 plus a separately provenance-recorded editorial cover, machine-readable
-source-data sidecars, a typed figure registry, {{PUBLICATION_TABLES}} markdown
+source-data sidecars, a typed figure registry, 10 markdown
 tables, and a publication report.
 Each generated figure records its source function, seed, caption, alt text,
 claim level, and SHA-256 digest. Generated files are disposable; the tracked
