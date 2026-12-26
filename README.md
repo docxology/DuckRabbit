@@ -13,3 +13,7 @@ result against its manifest.
 
 Version 0.6.0 is unreleased. The v0.5.0 publication remains available on Zenodo.
 [Published release](https://doi.org/10.5281/zenodo.21419694) · [Citation](CITATION.cff) · [License](LICENSE)
+
+## Repository compliance pointers
+
+- Tests: see the `tests/` directory and `docs/verification.md` for the reproducible test commands.

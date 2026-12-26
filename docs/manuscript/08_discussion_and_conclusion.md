@@ -28,14 +28,14 @@ part of the research record [@smith2016software; @wilkinson2016fair;
 The package is authored by Daniel Ari Friedman of the Active Inference
 Institute; its source is publicly available at
 [the DuckRabbit public GitHub repository](https://github.com/docxology/DuckRabbit).
-The v0.5.0 archive is a published versioned record. Current {{PACKAGE_VERSION}} source and
+The v0.5.0 archive is a published versioned record. Current 0.6.0 source and
 manuscript corrections are unreleased, with DOI forthcoming, until a new version
 is explicitly tagged and deposited. A local package audit does not certify
 that an archived PDF was rebuilt from the current development manuscript.
 
 ## Reusable stimulus contracts leave observer validation as a separate study {#sec:conclusion}
 
-DuckRabbit v{{PACKAGE_VERSION}} turns multimodal illusion generation into an auditable typed
+DuckRabbit v0.6.0 turns multimodal illusion generation into an auditable typed
 pipeline. A request produces a canonical artifact, objective metrics, optional
 delivery files, decoded inspection, and a versioned evidence-bounded manifest.
 The catalog now records not only what is implemented, but also what the
