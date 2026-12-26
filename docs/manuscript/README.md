@@ -7,6 +7,8 @@ figure captions, and alt text are hydrated from the live package registry by
 `scripts/generate_manuscript_variables.py`; they are not hand-maintained prose.
 The current source contract is 16 scientific figures and 10 tables. The 36
 evidence-source records are a narrower set than the 47-entry bibliography.
+[Manuscript status](MANUSCRIPT_STATUS.md) records the current 0.6.0 source
+contract and separates it from historical editions and dated receipts.
 
 ## Module map and reading order
 
