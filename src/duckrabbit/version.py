@@ -1,6 +1,8 @@
-"""Package version kept independent of the public package initializer."""
+"""Package version re-exported from the public package initializer."""
 
 from __future__ import annotations
 
+from . import __version__
 
-__version__ = "0.6.0"
+
+__all__ = ["__version__"]
