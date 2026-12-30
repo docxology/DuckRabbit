@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from decimal import Decimal
 import json
 import re
 from pathlib import Path
@@ -11,7 +12,8 @@ from .version import __version__
 from .evidence import load_evidence_matrix
 from .generators import default_parameters, default_registry
 from .io import atomic_write_text
-from .metrics import measure_artifact
+from .metrics import SPECTRAL_WEIGHT_FLOOR, measure_artifact
+from .observer_analysis import default_study_design
 from .publication import publication_table_payloads
 from .publication import publication_caption_specs
 from .publication_specs import caption_variable_name
@@ -30,7 +32,39 @@ def _audit_record_blocks(headers: list[str], body: str) -> str:
     return "\n\n".join(records)
 
 
-def generate_variables() -> dict[str, object]:
+def _reader_parameters(question: str, pin: Path | None) -> dict[str, object]:
+    """Separate design choices, implementation details and dates from observed results."""
+    levels = set()
+    for estimand in default_study_design().estimands:
+        level = re.fullmatch(r"(\d+(?:\.\d+)?)% confidence interval", estimand.uncertainty)
+        if not level or not 0 < float(level[1]) < 100:
+            raise ValueError(f"unsupported planned interval for {estimand.name}")
+        levels.add(float(level[1]))
+    if len(levels) != 1:
+        raise ValueError("the observer design needs one common planned interval")
+    dates = re.findall(r"\b(\d{4}) question\b", question)
+    if len(dates) != 1:
+        raise ValueError("expected one original question year in molyneux2020problem")
+    exponent = Decimal(str(SPECTRAL_WEIGHT_FLOOR)).adjusted()
+    if SPECTRAL_WEIGHT_FLOOR != 10.0 ** exponent:
+        raise ValueError("the spectral equation requires a power-of-ten denominator floor")
+    values: dict[str, object] = {
+        "PLANNED_OBSERVER_CONFIDENCE_PERCENT": levels.pop(),
+        "SPECTRAL_CENTROID_DENOMINATOR_FLOOR": SPECTRAL_WEIGHT_FLOOR,
+        "SPECTRAL_CENTROID_FLOOR_EXPONENT": exponent,
+        "MOLYNEUX_ORIGINAL_QUESTION_YEAR": int(dates[0]),
+    }
+    if pin is not None:
+        # Store the literal as well. A version like 3.10 loses a digit as a number.
+        selected = pin.read_text(encoding="utf-8").strip()
+        if not re.fullmatch(r"\d+\.\d+", selected):
+            raise ValueError("expected major.minor in .python-version")
+        values["PROFILING_PYTHON_VERSION"] = selected
+        values["PROFILING_PYTHON_NUMERIC_TOKEN"] = float(selected)
+    return values
+
+
+def generate_variables(*, project_root: Path | None = None) -> dict[str, object]:
     """Build manuscript values from the live registry, not prose constants."""
     entries = taxonomy_entries()
     implemented = [spec.illusion_id for spec in default_registry.list()]
@@ -75,6 +109,12 @@ def generate_variables() -> dict[str, object]:
         "FORMALISM_TABLE_ROWS": table_payloads["formalism_traceability_table"]["body"],
         "CLAIM_LEDGER_TABLE_ROWS": table_payloads["claim_ledger_table"]["body"],
     }
+    # An installed wheel has no checkout pin. Native production and audit
+    # supply the selected checkout and require a valid pin there.
+    if project_root is None and Path(__file__).resolve().parent.parent.name == "src":
+        project_root = Path(__file__).resolve().parents[2]
+    pin = project_root / ".python-version" if project_root is not None else None
+    variables.update(_reader_parameters(sources["molyneux2020problem"].supports, pin))
     for stem, prefix in (
         ("caption_audit_table", "CAPTION_AUDIT"),
         ("evidence_source_audit_table", "EVIDENCE_AUDIT"),
@@ -146,7 +186,7 @@ def _hydrated_manuscript(variables: Mapping[str, object], project_root: Path) ->
 
 def validate_manuscript_delivery(project_root: Path, output_root: Path) -> None:
     """Compare delivered Markdown and auxiliaries with current source/variables."""
-    variables = generate_variables()
+    variables = generate_variables(project_root=project_root)
     try:
         saved = json.loads((output_root / "data" / "manuscript_variables.json").read_text())
         agrees = json.dumps(saved, sort_keys=True, allow_nan=False) == json.dumps(variables, sort_keys=True, allow_nan=False)

@@ -113,3 +113,55 @@ def test_unresolved_delivery_token_fails_before_overwriting_existing_manuscript(
     with pytest.raises(ValueError, match="unresolved manuscript"):
         hydrate_manuscript_files({}, tmp_path)
     assert (destination / "chapter.md").read_text() == "preserved previous output\n"
+
+
+def test_manuscript_parameter_sources():
+    from duckrabbit.metrics import SPECTRAL_WEIGHT_FLOOR
+
+    values = generate_variables(project_root=ROOT)
+    plan = json.loads((ROOT / "data/observer_analysis_plan.json").read_text(encoding="utf-8"))
+    assert plan["observer_data_status"] == "none_bundled"
+    percent = values["PLANNED_OBSERVER_CONFIDENCE_PERCENT"]
+    assert {row["uncertainty"] for row in plan["estimands"]} == {f"{percent:g}% confidence interval"}
+    sources = json.loads((ROOT / "data/evidence_matrix.json").read_text(encoding="utf-8"))["sources"]
+    record, = [row for row in sources if row["key"] == "molyneux2020problem"]
+    year = values["MOLYNEUX_ORIGINAL_QUESTION_YEAR"]
+    assert f"{year} question" in record["supports"] and year != record["year"]
+    assert values["SPECTRAL_CENTROID_DENOMINATOR_FLOOR"] == SPECTRAL_WEIGHT_FLOOR
+    assert 10.0 ** values["SPECTRAL_CENTROID_FLOOR_EXPONENT"] == SPECTRAL_WEIGHT_FLOOR
+    pin = (ROOT / ".python-version").read_text(encoding="utf-8").strip()
+    assert values["PROFILING_PYTHON_VERSION"] == pin
+    assert values["PROFILING_PYTHON_NUMERIC_TOKEN"] == float(pin)
+
+
+def test_project_version_pin_preserves_trailing_zero_and_rejects_bad_format(tmp_path: Path):
+    pin = tmp_path / ".python-version"
+    pin.write_text("3.10\n", encoding="utf-8")
+    assert generate_variables(project_root=tmp_path)["PROFILING_PYTHON_VERSION"] == "3.10"
+    pin.write_text("python3\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="major.minor"):
+        generate_variables(project_root=tmp_path)
+
+
+def test_manuscript_rejects_an_ambiguous_historical_date():
+    from duckrabbit.manuscript_variables import _reader_parameters
+
+    with pytest.raises(ValueError, match="original question year"):
+        _reader_parameters("Two dates, 1688 question and 1690 question", None)
+
+
+@pytest.mark.parametrize("field", [
+    "PLANNED_OBSERVER_CONFIDENCE_PERCENT", "SPECTRAL_CENTROID_FLOOR_EXPONENT",
+    "MOLYNEUX_ORIGINAL_QUESTION_YEAR", "PROFILING_PYTHON_NUMERIC_TOKEN",
+])
+def test_manuscript_delivery_rejects_altered_parameters(tmp_path: Path, field: str):
+    from duckrabbit.manuscript_variables import validate_manuscript_delivery
+
+    values = generate_variables(project_root=ROOT)
+    path = tmp_path / "data/manuscript_variables.json"
+    save_variables(values, path)
+    hydrate_manuscript_files(values, ROOT, output_dir=tmp_path / "manuscript")
+    validate_manuscript_delivery(ROOT, tmp_path)
+    save_variables({**values, field: values[field] + 1}, path)
+    with pytest.raises(ValueError, match="variables disagree"):
+        validate_manuscript_delivery(ROOT, tmp_path)

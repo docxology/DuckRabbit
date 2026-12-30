@@ -552,6 +552,25 @@ def _temporal(path: Path) -> tuple[str, dict[str, object]]:
     return digest, {"canonical_digest": canonical_digest(artifact), "frame_rate": artifact.frame_rate.value, "frame_rate_rational": {"numerator": rate_fraction.numerator, "denominator": rate_fraction.denominator}, "frame_count": artifact.frame_count, "timestamps_seconds": [index / artifact.frame_rate.value for index in range(artifact.frame_count)], "temporal_deltas": artifact.temporal_deltas, "transition_definition": "delta[k] = mean(abs(frame[k+1] - frame[k])); canonical pixels, zero-based frames", "plotted_delta_range": [0.0, delta_high]}
 
 
+def _published_metrics(metrics: dict) -> dict:
+    """Round spectral reductions in a new publication record, after computation."""
+    for record in metrics["records"]:
+        if record["name"] in {"spectral_centroid_hz", "spectral_bandwidth_hz"}:
+            value = round(record["value"], 10)
+            record["value"] = metrics["values"][record["name"]] = value
+    return metrics
+
+
+def _published_spectrum(spectrum: dict) -> dict:
+    """Keep weak bands and suppress platform-dependent FFT tail digits."""
+    return {
+        **spectrum,
+        "normalization_scale": round(spectrum["normalization_scale"], 14),
+        **{name: [round(float(x), 14) for x in spectrum[name]]
+           for name in ("band_values", "plotted_values")},
+    }
+
+
 def _audio(path: Path) -> tuple[str, dict[str, object]]:
     ids = ("audio.shepard_tone", "audio.missing_fundamental", "audio.tritone_paradox", "audio.octave_illusion", "audio.auditory_continuity")
     image = Image.new("RGB", (1900, 1650), CANVAS)
@@ -591,7 +610,11 @@ def _audio(path: Path) -> tuple[str, dict[str, object]]:
         nyquist = artifact.sample_rate.value / 2
         _axes(draw, spectrum_box, x_label="frequency (Hz)", y_label="", x_ticks=tuple((frequency, f"{frequency:g}") for frequency in (0.0, nyquist / 2, nyquist)), y_ticks=((0.0, "0"), (1.0, "1")), x_range=(0.0, nyquist), y_range=(0.0, 1.0))
         _draw_spectrum(draw, spectrum, spectrum_box)
-        records.append({"illusion_id": illusion_id, "metrics": metrics, "canonical_digest": canonical_digest(artifact), "waveform": waveform, "spectrum": spectrum})
+        records.append({
+            "illusion_id": illusion_id, "metrics": _published_metrics(metrics),
+            "canonical_digest": canonical_digest(artifact), "waveform": waveform,
+            "spectrum": _published_spectrum(spectrum),
+        })
     _footer(draw, "Norm. = normalized amplitude; stereo channels occupy separate labeled lanes. Each vertical bin retains all sample extrema, not within-bin timing. Spectra are relative to the largest band. No listener data.", y=1580)
     digest = _save(image, path)
     return digest, {"signals": records, "spectral_definition": "48 peak-aggregated mean-channel magnitude bands covering DC through Nyquist; relative to the largest band", "seed": 0}
@@ -638,6 +661,25 @@ def _encoding(path: Path) -> tuple[str, dict[str, object]]:
     _text_block(draw, (50, 800), "Provenance retains the canonical digest; only NPZ preserves exact canonical arrays. PNG quantizes float32 to uint8. These are adapter contracts, not a delivery run.", 1800, 20, MUTED)
     digest = _save(image, path)
     return digest, {"profiles": [dict(zip(headers, row)) for row in rows], "canonical_identity": "Canonical digest retained in provenance; exact canonical arrays only in NPZ; PNG stores uint8-quantized raster pixels."}
+
+
+_OBSERVER_OUTPUTS = frozenset({
+    "score_reference", "score_comparison", "score_delta", "probability_comparison",
+    "probability_min", "probability_max", "probability_spread", "probability_mean",
+})
+
+
+def _publish_observer_values(node: object) -> None:
+    """Set precision on derived values in the fresh diagnostic export only."""
+    if isinstance(node, list):
+        for item in node:
+            _publish_observer_values(item)
+    elif isinstance(node, dict):
+        for key, item in node.items():
+            if key in _OBSERVER_OUTPUTS and isinstance(item, float):
+                node[key] = round(item, 12)
+            else:
+                _publish_observer_values(item)
 
 
 def _observer(path: Path) -> tuple[str, dict[str, object]]:
@@ -694,6 +736,7 @@ def _observer(path: Path) -> tuple[str, dict[str, object]]:
     _footer(draw, "This curve diagnoses sensitivity of a specified feature observer. It does not estimate a psychometric function or establish a perceptual effect.", y=940)
     digest = _save(image, path)
     payload["plot"] = {"probability_axis": [model_low, model_high], "range_kind": "model_sensitivity_not_confidence_interval", "null_probability": 0.5, "null_style": "dashed", "default_model_style": "solid"}
+    _publish_observer_values(payload)
     return digest, payload
 
 
@@ -892,7 +935,7 @@ def _graphical_abstract(path: Path) -> tuple[str, dict[str, object]]:
     if not isinstance(audio, AudioBuffer) or not isinstance(temporal, VideoSequence) or not isinstance(audiovisual, AudiovisualTimeline):
         raise TypeError("graphical abstract requires canonical audio, video, and audiovisual defaults")
     artifacts = (visual, audio, temporal, audiovisual)
-    records = [{"illusion_id": illusion_id, "parameters": jsonable(default_parameters(illusion_id)), "seed": 0, "canonical_digest": canonical_digest(artifact), "metrics": measure_artifact(artifact).to_dict()} for illusion_id, artifact in zip(ids, artifacts)]
+    records = [{"illusion_id": illusion_id, "parameters": jsonable(default_parameters(illusion_id)), "seed": 0, "canonical_digest": canonical_digest(artifact), "metrics": _published_metrics(measure_artifact(artifact).to_dict())} for illusion_id, artifact in zip(ids, artifacts)]
     image = Image.new("RGB", (1900, 1460), CANVAS)
     draw = ImageDraw.Draw(image)
     _text(draw, (50, 30), "Deterministic multimodal stimulus construction", 38)

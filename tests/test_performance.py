@@ -38,7 +38,7 @@ def _subprocess(arguments: list[str], *, root: Path = ROOT) -> subprocess.Comple
 def _checkout(destination: Path) -> Path:
     for name in ("src", "scripts", "tests", "data", "docs/manuscript", "assets/cover", "output"):
         shutil.copytree(ROOT / name, destination / name, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
-    for name in ("pyproject.toml", "codemeta.json", "CITATION.cff", ".zenodo.json"):
+    for name in (".python-version", "pyproject.toml", "codemeta.json", "CITATION.cff", ".zenodo.json"):
         shutil.copy2(ROOT / name, destination / name)
     return destination
 

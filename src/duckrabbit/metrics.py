@@ -18,6 +18,7 @@ from .taxonomy import ClaimLevel
 
 MetricValue = float | int | tuple[float, ...]
 
+SPECTRAL_WEIGHT_FLOOR = 1e-12
 COMPUTATION_VERSION = "duckrabbit/metrics/v3"
 _SOURCE_SHA256 = hashlib.sha256(Path(__file__).read_bytes() + b"\0" + Path(__file__).with_name("artifacts.py").read_bytes()).hexdigest()
 
@@ -184,7 +185,7 @@ def measure_artifact(artifact: CanonicalArtifact) -> MetricSuite:
         # silently report only the left channel.
         spectrum = np.mean(np.abs(np.fft.rfft(samples, axis=0)), axis=1)
         frequencies = np.fft.rfftfreq(samples.shape[0], 1.0 / artifact.sample_rate.value)
-        denominator = max(float(np.sum(spectrum)), 1e-12)
+        denominator = max(float(np.sum(spectrum)), SPECTRAL_WEIGHT_FLOOR)
         spectral_centroid = float(np.sum(frequencies * spectrum) / denominator)
         dominant_frequency = float(frequencies[int(np.argmax(spectrum))]) if spectrum.size else 0.0
         spectral_variance = float(np.sum(((frequencies - spectral_centroid) ** 2) * spectrum) / denominator)

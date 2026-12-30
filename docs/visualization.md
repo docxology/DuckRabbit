@@ -59,6 +59,15 @@ claim level, limitations, evidence lineage, and structural visual-QA facts.
 Logical `output/figures/...` and `output/data/...` paths rebase to that bundle.
 Treat JSON as the authority for exact machine-copy values, not wrapped PDF text.
 
+Figure JSON uses fixed decimal precision for reductions that vary across
+FFT and math libraries. Spectral centroids and bandwidths use 10 decimal
+places in Hz. Band magnitudes, their normalization scale and plotted
+ratios use 14 places. Synthetic observer scores and probabilities use 12.
+This applies after plotting, only to the figure data. The measurement and
+diagnostic APIs retain their full precision. Recompute from the canonical
+samples for further analysis. Both publication replays compare the resulting
+records exactly, including the original parameter values and digests.
+
 Keep captions and alt text beside the registered builders. Captions must name
 source data/digest lineage, controls, objective units or explicit
 non-applicability, `Limitations:`, and `Boundary:`. A title should tell the

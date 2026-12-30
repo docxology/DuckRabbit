@@ -2514,7 +2514,7 @@
       "label": "fig:audio_signals",
       "panels": [
         {
-          "alt_text": "Canonical audio summaries \u2014 audio.shepard_tone\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.3480047881603241 normalized_amplitude\nrms: 0.11280280351638794 normalized_amplitude\nspectral_centroid_hz: 1699.5395381631536 Hz\ndominant_frequency_hz: 614.0 Hz\nspectral_bandwidth_hz: 870.3279683301824 Hz\ncrest_factor: 3.0850721552303098 ratio\nCanonical SHA-256: 947a119b486bb50da8a12b5a866681b3c3a9a53130db9279d93a24ca2d4a66c5\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
+          "alt_text": "Canonical audio summaries \u2014 audio.shepard_tone\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.3480047881603241 normalized_amplitude\nrms: 0.11280280351638794 normalized_amplitude\nspectral_centroid_hz: 1699.5395381632 Hz\ndominant_frequency_hz: 614.0 Hz\nspectral_bandwidth_hz: 870.3279683302 Hz\ncrest_factor: 3.0850721552303098 ratio\nCanonical SHA-256: 947a119b486bb50da8a12b5a866681b3c3a9a53130db9279d93a24ca2d4a66c5\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
           "display": {
             "fit_height_px": 605,
             "fit_width_px": 807,
@@ -2619,7 +2619,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_centroid_hz: 1699.5395381631536 Hz",
+                "text": "spectral_centroid_hz: 1699.5395381632 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 394
@@ -2635,7 +2635,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_bandwidth_hz: 870.3279683301824 Hz",
+                "text": "spectral_bandwidth_hz: 870.3279683302 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 466
@@ -2688,12 +2688,12 @@
           "record_ids": [
             "audio.shepard_tone"
           ],
-          "sha256": "f9cabebdb6183a99da65e994040aabf635a22a8e986da8566acf49ec1c69d6f4",
+          "sha256": "952839f2ba3a7409dfe8d7baf4a8d8c2c50fad6f9911e8d18c455e3e09a56bd4",
           "title": "Canonical audio summaries \u2014 audio.shepard_tone",
           "width_px": 1200
         },
         {
-          "alt_text": "Canonical audio summaries \u2014 audio.missing_fundamental\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.5573328137397766 normalized_amplitude\nrms: 0.14741699397563934 normalized_amplitude\nspectral_centroid_hz: 685.7146494705655 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 240.41372156967662 Hz\ncrest_factor: 3.7806551246858002 ratio\nCanonical SHA-256: 6d37ffc494b304c7cab5840eb9d69dcb302861a7a739e9c9baa0ff1d3756b6e8\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
+          "alt_text": "Canonical audio summaries \u2014 audio.missing_fundamental\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.5573328137397766 normalized_amplitude\nrms: 0.14741699397563934 normalized_amplitude\nspectral_centroid_hz: 685.7146494706 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 240.4137215697 Hz\ncrest_factor: 3.7806551246858002 ratio\nCanonical SHA-256: 6d37ffc494b304c7cab5840eb9d69dcb302861a7a739e9c9baa0ff1d3756b6e8\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
           "display": {
             "fit_height_px": 605,
             "fit_width_px": 807,
@@ -2798,7 +2798,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_centroid_hz: 685.7146494705655 Hz",
+                "text": "spectral_centroid_hz: 685.7146494706 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 394
@@ -2813,8 +2813,8 @@
               },
               {
                 "font_size": 24,
-                "height": 47,
-                "text": "spectral_bandwidth_hz: 240.41372156967662 Hz",
+                "height": 24,
+                "text": "spectral_bandwidth_hz: 240.4137215697 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 466
@@ -2825,7 +2825,7 @@
                 "text": "crest_factor: 3.7806551246858002 ratio",
                 "width": 552,
                 "x": 612,
-                "y": 525
+                "y": 502
               },
               {
                 "font_size": 24,
@@ -2833,7 +2833,7 @@
                 "text": "Canonical SHA-256: 6d37ffc494b304c7cab5840eb9d69dcb302861a7a739e9c9baa0ff1d3756b6e8",
                 "width": 552,
                 "x": 36,
-                "y": 569
+                "y": 546
               },
               {
                 "font_size": 24,
@@ -2841,7 +2841,7 @@
                 "text": "All samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.",
                 "width": 552,
                 "x": 36,
-                "y": 656
+                "y": 633
               },
               {
                 "font_size": 24,
@@ -2849,7 +2849,7 @@
                 "text": "Spectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.",
                 "width": 552,
                 "x": 612,
-                "y": 569
+                "y": 546
               },
               {
                 "font_size": 24,
@@ -2857,22 +2857,22 @@
                 "text": "Synthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
                 "width": 1128,
                 "x": 36,
-                "y": 759
+                "y": 736
               }
             ]
           },
-          "height_px": 842,
+          "height_px": 819,
           "index": 2,
           "path": "output/figures/audio_signals-detail-02.png",
           "record_ids": [
             "audio.missing_fundamental"
           ],
-          "sha256": "87248425d11882754ccd228e388f3ebc5d829e65466752cf293d71c1816386b4",
+          "sha256": "f960284ee2a2a8f0ee28652137164e6102bf04d17a52744949e99e53c2a48a3b",
           "title": "Canonical audio summaries \u2014 audio.missing_fundamental",
           "width_px": 1200
         },
         {
-          "alt_text": "Canonical audio summaries \u2014 audio.tritone_paradox\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.23871171474456787 normalized_amplitude\nrms: 0.08211836218833923 normalized_amplitude\nspectral_centroid_hz: 1019.1775769205626 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 715.2943882385533 Hz\ncrest_factor: 2.9069225004400394 ratio\nCanonical SHA-256: 5cf3a5eb621068c42a077ccf5715921a1120bff858d882d5a3606d14524f4409\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
+          "alt_text": "Canonical audio summaries \u2014 audio.tritone_paradox\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.23871171474456787 normalized_amplitude\nrms: 0.08211836218833923 normalized_amplitude\nspectral_centroid_hz: 1019.1775769206 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 715.2943882386 Hz\ncrest_factor: 2.9069225004400394 ratio\nCanonical SHA-256: 5cf3a5eb621068c42a077ccf5715921a1120bff858d882d5a3606d14524f4409\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
           "display": {
             "fit_height_px": 605,
             "fit_width_px": 807,
@@ -2977,7 +2977,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_centroid_hz: 1019.1775769205626 Hz",
+                "text": "spectral_centroid_hz: 1019.1775769206 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 394
@@ -2993,7 +2993,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_bandwidth_hz: 715.2943882385533 Hz",
+                "text": "spectral_bandwidth_hz: 715.2943882386 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 466
@@ -3046,12 +3046,12 @@
           "record_ids": [
             "audio.tritone_paradox"
           ],
-          "sha256": "c278ba399b14b8a2a770d0feee5977c74a64945cc171404b2cabb4d64a1e074c",
+          "sha256": "2dd801c0c4af5ddb42592485e17af49cbc0fe6baea0ad60fcc762e2b6f99a645",
           "title": "Canonical audio summaries \u2014 audio.tritone_paradox",
           "width_px": 1200
         },
         {
-          "alt_text": "Canonical audio summaries \u2014 audio.octave_illusion\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nch1\nsamples: 4000 samples\nchannels: 2 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.4999133348464966 normalized_amplitude\nrms: 0.21639807522296906 normalized_amplitude\nspectral_centroid_hz: 510.8201769350808 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 623.4489969207474 Hz\ncrest_factor: 2.310156106201052 ratio\nCanonical SHA-256: 93f07cc7c225157256d33300380d91707602c04275556a366f7ffeb9c92c1a7b\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
+          "alt_text": "Canonical audio summaries \u2014 audio.octave_illusion\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nch1\nsamples: 4000 samples\nchannels: 2 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.4999133348464966 normalized_amplitude\nrms: 0.21639807522296906 normalized_amplitude\nspectral_centroid_hz: 510.8201769351 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 623.4489969207 Hz\ncrest_factor: 2.310156106201052 ratio\nCanonical SHA-256: 93f07cc7c225157256d33300380d91707602c04275556a366f7ffeb9c92c1a7b\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
           "display": {
             "fit_height_px": 605,
             "fit_width_px": 807,
@@ -3164,7 +3164,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_centroid_hz: 510.8201769350808 Hz",
+                "text": "spectral_centroid_hz: 510.8201769351 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 394
@@ -3180,7 +3180,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_bandwidth_hz: 623.4489969207474 Hz",
+                "text": "spectral_bandwidth_hz: 623.4489969207 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 466
@@ -3233,12 +3233,12 @@
           "record_ids": [
             "audio.octave_illusion"
           ],
-          "sha256": "b6c9d4fd19c6813e9e5d0ce7908959bd03fd44ad66f9a6aa305912600ff1016b",
+          "sha256": "257fb53a3320e05a30b485fffdb8b81d397024d2fd1eff8f18f291a2b70c3370",
           "title": "Canonical audio summaries \u2014 audio.octave_illusion",
           "width_px": 1200
         },
         {
-          "alt_text": "Canonical audio summaries \u2014 audio.auditory_continuity\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.4201456904411316 normalized_amplitude\nrms: 0.13809026777744293 normalized_amplitude\nspectral_centroid_hz: 1333.0540812520157 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 1179.3628124876848 Hz\ncrest_factor: 3.042543817195512 ratio\nCanonical SHA-256: b6f6b8e22ac3a0b53bea0680a30547126c4e5d8c721a54c72862bb5316eedb4b\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
+          "alt_text": "Canonical audio summaries \u2014 audio.auditory_continuity\nPer-channel extrema; normalized amplitude\nRelative spectral band peak (0\u20131)\nTime: 0\u20130.5 s; range \u22121 to +1\nFrequency: 0\u20134000.0 Hz\nch0\nsamples: 4000 samples\nchannels: 1 channels\nsample_rate: 8000 Hz\nduration_seconds: 0.5 seconds\npeak: 0.4201456904411316 normalized_amplitude\nrms: 0.13809026777744293 normalized_amplitude\nspectral_centroid_hz: 1333.054081252 Hz\ndominant_frequency_hz: 440.0 Hz\nspectral_bandwidth_hz: 1179.3628124877 Hz\ncrest_factor: 3.042543817195512 ratio\nCanonical SHA-256: b6f6b8e22ac3a0b53bea0680a30547126c4e5d8c721a54c72862bb5316eedb4b\nAll samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.\nSpectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.\nSynthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
           "display": {
             "fit_height_px": 605,
             "fit_width_px": 807,
@@ -3343,7 +3343,7 @@
               {
                 "font_size": 24,
                 "height": 24,
-                "text": "spectral_centroid_hz: 1333.0540812520157 Hz",
+                "text": "spectral_centroid_hz: 1333.054081252 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 394
@@ -3358,8 +3358,8 @@
               },
               {
                 "font_size": 24,
-                "height": 47,
-                "text": "spectral_bandwidth_hz: 1179.3628124876848 Hz",
+                "height": 24,
+                "text": "spectral_bandwidth_hz: 1179.3628124877 Hz",
                 "width": 552,
                 "x": 612,
                 "y": 466
@@ -3370,7 +3370,7 @@
                 "text": "crest_factor: 3.042543817195512 ratio",
                 "width": 552,
                 "x": 612,
-                "y": 525
+                "y": 502
               },
               {
                 "font_size": 24,
@@ -3378,7 +3378,7 @@
                 "text": "Canonical SHA-256: b6f6b8e22ac3a0b53bea0680a30547126c4e5d8c721a54c72862bb5316eedb4b",
                 "width": 552,
                 "x": 36,
-                "y": 569
+                "y": 546
               },
               {
                 "font_size": 24,
@@ -3386,7 +3386,7 @@
                 "text": "All samples contribute to half-open extrema bins; vertical ranges are not an exact waveform or event time. No listener data.",
                 "width": 552,
                 "x": 36,
-                "y": 656
+                "y": 633
               },
               {
                 "font_size": 24,
@@ -3394,7 +3394,7 @@
                 "text": "Spectrum: 48 band maxima of mean-channel |rFFT|/N, unwindowed, no doubling; DC\u2013Nyquist, relative to largest band. Full definitions: source JSON.",
                 "width": 552,
                 "x": 612,
-                "y": 569
+                "y": 546
               },
               {
                 "font_size": 24,
@@ -3402,23 +3402,23 @@
                 "text": "Synthetic signal summaries; complete extrema/spectral arrays and definitions: source JSON. No listener data.",
                 "width": 1128,
                 "x": 36,
-                "y": 759
+                "y": 736
               }
             ]
           },
-          "height_px": 842,
+          "height_px": 819,
           "index": 5,
           "path": "output/figures/audio_signals-detail-05.png",
           "record_ids": [
             "audio.auditory_continuity"
           ],
-          "sha256": "9a3392e6188039004e3f075e2c4672ecc5cfdeaac1e6b666d6710239f1aae32e",
+          "sha256": "fb500c0c051779b594a9c8c959d0ce1f04abcdfc426f88b5362caf85f9d71bb3",
           "title": "Canonical audio summaries \u2014 audio.auditory_continuity",
           "width_px": 1200
         }
       ],
       "source_data": "output/data/audio_signals.json",
-      "source_data_sha256": "d4d1bae9b427833df2b45f56f69e16857b88831e01b152cb8323cfb6a46b3fa9",
+      "source_data_sha256": "b1ff855baf3768358741629604527be33443f1978937ed7b48413a27b9b17a9a",
       "stem": "audio_signals"
     },
     {
@@ -5979,7 +5979,7 @@
     "pillow": "13.0.0",
     "platform": "macOS-27.3.1-arm64-arm-64bit-Mach-O",
     "python": "3.15.2 (main, Dec  1 2026, 15:47:13) [Clang 23.1.3 ]",
-    "renderer_sha256": "e343c63fbec45494df8d5569331d17fbf280c4be7dbd3a78b662a4f80813cff2",
+    "renderer_sha256": "bf281ae8ea3d0e1cf5d55d92d8342580f41b1d55615c50a205632b437dce5da4",
     "zlib": "1.3.1.zlib-ng"
   },
   "role": "readability_detail_not_new_scientific_figure",

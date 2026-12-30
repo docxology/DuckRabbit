@@ -65,7 +65,7 @@
   },
   "figure_count": 16,
   "registry": "output/figures/figure_registry.json",
-  "sha256": "155e07a8434f2ad6456dca73d8b6b87822c2e52109a28309c49834e3d7fede77",
+  "sha256": "25befc21cbb66886590c4efd22dee711cc1b8f61fc67e9f3661a4b68a3cda59b",
   "table_count": 10,
   "table_files": [
     "output/data/catalog_table.md",

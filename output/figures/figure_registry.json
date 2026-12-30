@@ -139,7 +139,7 @@
       "seed": 0,
       "sha256": "437a1ac992cb71973d13fca9ea43669a62ca81db987ee9d59e77feced0eac328",
       "source_data": "output/data/visual_panel.json",
-      "source_data_sha256": "09aec1a31e988f99ed5d198972543c597fe335f7845432b4b124e38963790304",
+      "source_data_sha256": "639286d6e6996df354a730262c9baef46a6650605acaf13ab2bd1f8ff18fdf59",
       "title": "Complete panel of implemented visual constructions",
       "visual_qa": {
         "height_px": 1840,
@@ -285,7 +285,7 @@
       "seed": 0,
       "sha256": "375df35ca1712263209b289887ad83ff52d005ad2a6eae52dbdd47c8a3b3ea21",
       "source_data": "output/data/audio_signals.json",
-      "source_data_sha256": "d4d1bae9b427833df2b45f56f69e16857b88831e01b152cb8323cfb6a46b3fa9",
+      "source_data_sha256": "b1ff855baf3768358741629604527be33443f1978937ed7b48413a27b9b17a9a",
       "title": "Auditory canonical extrema and spectral summaries",
       "visual_qa": {
         "height_px": 1650,
@@ -427,7 +427,7 @@
       "seed": 0,
       "sha256": "9c34e20bfa614149a6691fb1a834a208f9001f58ee3da3e623ae788e535f3f9f",
       "source_data": "output/data/synthetic_psychophysics.json",
-      "source_data_sha256": "87bd055f5195009504a50e90778e239264e43cb4e37cf637820d9b0c5ea97de1",
+      "source_data_sha256": "27f776a59b5a0f5a4485316c101247fad27ece1302c0e065acdf2abedfd50983",
       "title": "Synthetic observer diagnostic\u2014model output, not human psychophysics",
       "visual_qa": {
         "height_px": 1050,
@@ -619,7 +619,7 @@
       "seed": 0,
       "sha256": "9ed43bd84d3390be3db69c682d888b3d4b874b096642b3ef22d8bfc83d00d8cd",
       "source_data": "output/data/metrics_dashboard.json",
-      "source_data_sha256": "b70b4e6153fcd773b9c0a5dc67ac4a5a12ebcba3de44d2a777e80e4e5d0a03ae",
+      "source_data_sha256": "f168e4c713adb909a2ed718331f3a28302b875f97dd3714c85e0726f06e5e24e",
       "title": "Objective metrics dashboard with units and provenance",
       "visual_qa": {
         "height_px": 1250,
@@ -765,7 +765,7 @@
       "seed": 0,
       "sha256": "b8aca1e4b7f4b0e9a3dd34c794ae18585dea1e9fc064e802060cd4bf868058d1",
       "source_data": "output/data/graphical_abstract.json",
-      "source_data_sha256": "983ce08f3f2f7716908f4870e254682a6284f6fc29840fcefe4dec7a667122d7",
+      "source_data_sha256": "8aba7f6d10afd6c5ebee2829cc19ac04673f79f8bde2101205dcab1b35368ba7",
       "title": "Deterministic multimodal stimulus construction and verification",
       "visual_qa": {
         "height_px": 1460,
@@ -786,7 +786,7 @@
     "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
     "numpy": "2.4.2",
     "pillow": "13.0.0",
-    "renderer_sha256": "e343c63fbec45494df8d5569331d17fbf280c4be7dbd3a78b662a4f80813cff2"
+    "renderer_sha256": "bf281ae8ea3d0e1cf5d55d92d8342580f41b1d55615c50a205632b437dce5da4"
   },
   "schema_version": "duckrabbit/figures/v1"
 }

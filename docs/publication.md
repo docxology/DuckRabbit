@@ -165,6 +165,21 @@ uv run --no-sync python scripts/pipeline/stage_03_render.py --project working/Du
 uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/DuckRabbit
 ```
 
+The native hydrator records the planned confidence level from the observer
+design, the denominator floor and exponent used in the spectral equation,
+the profiling interpreter from `.python-version`, and the year of the
+original question in the `molyneux2020problem` source record. These values
+belong to `output/data/manuscript_variables.json`. The release audit recomputes
+them before rendering. The interval is a plan with no bundled observations.
+The interpreter pin describes development, independently of the Python 3.14
+renderer. The historical date identifies the question, not the source edition.
+
+Long catalog identifiers may break at underscores, dots and transitions
+between letters and digits. The manuscript preamble scopes those breaks to
+XeLaTeX long tables. The results and catalog sections enable the same macros
+in their slide decks. Use the standard font configuration and check the
+combined PDF and both decks for overlapping cells after any font change.
+
 The native producer hydrates the canonical sections before the Template stages.
 The rendered PDF, HTML, slides and validation receipts are in the registered
 worktree's `output/` directory. Use this temporary checkout for the render
