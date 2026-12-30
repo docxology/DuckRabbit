@@ -8,7 +8,7 @@ import shutil
 import pytest
 import yaml
 
-from duckrabbit.metadata import validate_project_metadata
+from duckrabbit.metadata import EXPECTED_TITLE, validate_project_metadata
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -82,6 +82,8 @@ def forthcoming_root(tmp_path: Path) -> Path:
 def test_owned_published_and_forthcoming_fixtures_are_consistent(metadata_root: Path) -> None:
     report = validate_project_metadata(metadata_root)
     assert report.status == "passed", report.errors
+    assert report.metadata.title == EXPECTED_TITLE
+    assert report.to_dict()["metadata"]["title"] == EXPECTED_TITLE
     assert report.files == ("pyproject.toml", "CITATION.cff", "codemeta.json", ".zenodo.json", "docs/manuscript/config.yaml")
 
 
@@ -141,6 +143,8 @@ def test_metadata_audit_catches_each_identity_field(metadata_root: Path, section
     report = validate_project_metadata(metadata_root)
     assert report.status == "failed"
     assert any(expected in error for error in report.errors)
+    if field == "title":
+        assert report.to_dict()["metadata"]["title"] == value
 
 
 def test_published_doi_requires_published_status(published_root: Path) -> None:

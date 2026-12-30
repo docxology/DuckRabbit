@@ -1,12 +1,14 @@
 """Real source/raster counterexamples for the readable-delivery trust boundary."""
 import hashlib
 import json
+from pathlib import Path
 import shutil
 
 import numpy as np
 from PIL import Image
 import pytest
 
+from duckrabbit.audit import run_audit
 from duckrabbit.artifacts import AudioBuffer
 from duckrabbit.canonical import canonical_digest
 from duckrabbit.metrics import measure_artifact
@@ -38,6 +40,15 @@ def panel_bundle(tmp_path, publication_bundle):
     root = tmp_path / "output"
     shutil.copytree(publication_bundle, root)
     return root
+
+
+def test_retained_panel_report_identifies_checkout_producer():
+    # Check the committed report before any regeneration, independent of the
+    # current platform and font. A freshly built fixture cannot detect drift.
+    root = Path(__file__).resolve().parents[1]
+    report = _read(root / "output" / REPORT_PATH)
+    producer = root / "src" / "duckrabbit" / "publication_panels.py"
+    assert report["render_environment"]["panel_producer_sha256"] == _sha(producer)
 
 
 def test_live_replay_accepts_source_bound_delivery(publication_bundle):
@@ -107,8 +118,75 @@ def test_coordinated_pixel_and_report_hash_tamper_is_rejected(panel_bundle):
         validate_readable_figure_panels(panel_bundle)
 
 
-@pytest.mark.parametrize("field", ["font_sha256", "renderer_sha256", "panel_producer_sha256"])
-def test_stale_font_or_code_identity_fails_closed(panel_bundle, field):
+def test_host_drift_warns_only_after_exact_panel_replay(panel_bundle):
+    path = panel_bundle / REPORT_PATH
+    report = _read(path)
+    for key in ("platform", "python"):
+        report["render_environment"][key] += " (original build)"
+    _write(path, report)
+    original = path.read_bytes()
+
+    audit = run_audit(output_root=panel_bundle)
+    assert audit.status == "passed", audit.errors
+    warning, = [issue for issue in audit.issues if issue.code == "readable_figure_panels.host_drift"]
+    assert warning.severity == "warning"
+    assert "platform" in warning.message and "python" in warning.message
+    assert path.read_bytes() == original
+
+    report["figures"][0]["panels"][0]["title"] += " changed"
+    _write(path, report)
+    failed = run_audit(output_root=panel_bundle)
+    assert failed.status == "failed"
+    assert any(issue.code == "readable_figure_panels.failed" and "exact source/raster replay" in issue.message
+               for issue in failed.errors)
+    assert all(issue.code != "readable_figure_panels.host_drift" for issue in failed.issues)
+
+
+def test_release_replays_panels_despite_platform_drift_and_rejects_altered_raster(panel_bundle):
+    path = panel_bundle / REPORT_PATH
+    report = _read(path)
+    report["render_environment"]["platform"] += " (earlier kernel)"
+    _write(path, report)
+    original = path.read_bytes()
+
+    audit = run_audit(output_root=panel_bundle, release=True)
+    assert audit.status == "passed", audit.errors
+    assert "publication_derivation" in audit.checks
+    assert path.read_bytes() == original
+
+    panel = report["figures"][0]["panels"][0]
+    raster = panel_bundle / panel["path"].removeprefix("output/")
+    with Image.open(raster) as image:
+        changed = image.convert("RGB")
+    changed.putpixel((0, 0), tuple(255 - channel for channel in changed.getpixel((0, 0))))
+    changed.save(raster)
+    failed = run_audit(output_root=panel_bundle, release=True)
+    assert failed.status == "failed"
+    assert any(issue.code == "publication_derivation.failed" and "readable-panel raster" in issue.message
+               for issue in failed.errors)
+    assert path.read_bytes() == original
+
+
+@pytest.mark.parametrize("key", ["platform", "python"])
+@pytest.mark.parametrize("value", [None, False, " "])
+def test_render_host_fields_are_required_nonempty_strings(panel_bundle, key, value):
+    path = panel_bundle / REPORT_PATH
+    report = _read(path)
+    if value is None:
+        del report["render_environment"][key]
+    else:
+        report["render_environment"][key] = value
+    _write(path, report)
+    with pytest.raises(ValueError, match="host field"):
+        validate_readable_figure_panels(panel_bundle)
+
+
+@pytest.mark.parametrize(
+    "field",
+    ["font_sha256", "renderer_sha256", "panel_producer_sha256", "numpy", "pillow",
+     "freetype", "zlib", "unexpected"],
+)
+def test_stale_font_code_or_dependency_identity_fails_closed(panel_bundle, field):
     path = panel_bundle / REPORT_PATH
     report = _read(path)
     report["render_environment"][field] = "0" * 64

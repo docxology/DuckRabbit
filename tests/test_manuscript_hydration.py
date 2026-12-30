@@ -5,6 +5,8 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
+
 import pytest
 
 from duckrabbit.manuscript_variables import generate_variables, hydrate_manuscript_files, save_variables
@@ -37,6 +39,31 @@ def test_hydrate_manuscript_files_substitutes_copies_and_cleans(tmp_path: Path):
     assert (output_dir / "references.bib").is_file()
     assert not (output_dir / "stale.md").exists()
     assert not (output_dir / "stale.bib").exists()
+
+
+def test_retained_preamble_matches_authored_preamble():
+    # This preamble has no variables. Inspect the tracked copy directly, before
+    # any test that hydrates a separate bundle can conceal a stale link.
+    source = ROOT / "docs" / "manuscript" / "preamble.md"
+    retained = ROOT / "output" / "manuscript" / "preamble.md"
+    assert retained.read_bytes() == source.read_bytes()
+
+
+def test_publication_guide_link_survives_hydration_to_a_nested_bundle(tmp_path: Path):
+    source = ROOT / "docs" / "manuscript" / "preamble.md"
+    delivery = hydrate_manuscript_files(
+        generate_variables(), ROOT, output_dir=tmp_path / "output" / "review" / "manuscript"
+    )
+    guide = (ROOT / "docs" / "publication.md").read_text(encoding="utf-8")
+    headings = {heading.lower().replace(" ", "-") for heading in re.findall(r"^## (.+)$", guide, re.M)}
+    for preamble in (source, delivery / source.name):
+        link = re.search(r"\[publication guide\]\(([^)]+)\)", preamble.read_text(encoding="utf-8"))
+        assert link is not None
+        target = urlsplit(link[1])
+        assert (target.scheme, target.netloc) == ("https", "github.com")
+        assert target.path == "/docxology/DuckRabbit/blob/main/docs/publication.md"
+        assert target.fragment == "render-with-the-pinned-template"
+        assert target.fragment in headings
 
 
 def test_hydrate_manuscript_files_falls_back_to_legacy_manuscript_dir(tmp_path: Path):
