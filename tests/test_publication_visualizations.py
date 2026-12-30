@@ -181,3 +181,47 @@ def test_centroid_definition_matches_unchanged_mean_channel_magnitude_metric() -
     assert measure_artifact(artifact).to_dict()["values"]["spectral_centroid_hz"] == pytest.approx(expected)
     energy_weighted = np.sum(frequencies * magnitudes ** 2) / np.sum(magnitudes ** 2)
     assert abs(expected - energy_weighted) > 100
+
+
+def test_publication_spectral_precision_preserves_input_and_small_bands() -> None:
+    from duckrabbit.publication import _published_metrics, _published_spectrum
+
+    artifact = _generate("audio.shepard_tone")
+    original = measure_artifact(artifact)
+    published = _published_metrics(original.to_dict())
+    for record in published["records"]:
+        key = record["name"]
+        raw = original.record(key).value
+        if key in {"spectral_centroid_hz", "spectral_bandwidth_hz"}:
+            assert record["value"] == published["values"][key] == round(raw, 10)
+        else:
+            assert record["value"] == raw
+    spectrum = _audio_spectrum(artifact)
+    result = _published_spectrum(spectrum)
+    for key in ("band_values", "plotted_values"):
+        assert result[key] == [round(float(x), 14) for x in spectrum[key]]
+        assert all(y > 0 for x, y in zip(spectrum[key], result[key], strict=True) if x > 1e-11)
+    assert result["normalization_scale"] == round(spectrum["normalization_scale"], 14)
+    assert canonical_digest(artifact) == canonical_digest(_generate("audio.shepard_tone"))
+
+
+def test_observer_publication_precision_is_limited_to_derived_values() -> None:
+    from duckrabbit.publication import _publish_observer_values
+    from duckrabbit.synthetic_psychophysics import default_duck_rabbit_diagnostic
+
+    diagnostic = default_duck_rabbit_diagnostic()
+    raw = diagnostic.to_dict()
+    exported = diagnostic.to_dict()
+    _publish_observer_values(exported)
+    assert exported != raw
+    assert exported["model"] == raw["model"]
+    assert exported["extracted_features"] == raw["extracted_features"]
+    assert exported["summary"]["human_data"] is False
+    for group in (exported, *exported["variants"]):
+        for point in group["points"]:
+            for key in ("score_reference", "score_comparison", "score_delta", "probability_comparison"):
+                value = point["prediction"][key]
+                assert value == round(value, 12)
+        for key in ("probability_min", "probability_max", "probability_mean"):
+            assert group["summary"][key] == round(group["summary"][key], 12)
+    assert raw == diagnostic.to_dict()

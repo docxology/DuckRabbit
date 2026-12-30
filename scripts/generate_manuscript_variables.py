@@ -13,7 +13,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=PROJECT_ROOT / "output")
     args = parser.parse_args()
-    variables = generate_variables()
+    variables = generate_variables(project_root=PROJECT_ROOT)
     path = save_variables(variables, args.output_dir / "data" / "manuscript_variables.json")
     hydrate_manuscript_files(variables, PROJECT_ROOT, output_dir=args.output_dir / "manuscript")
     print(f"{path}\nhydrator: DuckRabbit source-owned Markdown")

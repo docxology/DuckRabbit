@@ -1,18 +1,18 @@
 # Manuscript status — DuckRabbit
 
-Status date: 2026-12-25. **Current authoring source: 0.6.0 unreleased candidate
+Status date: 2026-12-30. **Current authoring source: 2026.12.30 unreleased candidate
 (DOI forthcoming).**
 
 This file separates the current source contract from historical editions and
 dated receipts. It states source/render custody only; it is not peer review,
 observer evidence, accessibility certification, or a new release.
 
-## Current 0.6.0 source contract
+## Current 2026.12.30 source contract
 
-- **Identity:** version `0.6.0` is **unreleased** with empty DOI fields and
+- **Identity:** version `2026.12.30` is **unreleased** with empty DOI fields and
   `doi_status: forthcoming`. The immutable published archive is v0.5.0
   (concept DOI `10.5281/zenodo.21419693`, version DOI
-  `10.5281/zenodo.21419694`); 0.6.0 does not revise it.
+  `10.5281/zenodo.21419694`); 2026.12.30 does not revise it.
 - **Canonical source:** `docs/manuscript/` — 11 numbered section modules plus
   `config.yaml`, `preamble.md`, `references.bib`, `SYNTAX.md`, `web.css`, and
   `legal_claim_ledger.yaml`; see the [source map](README.md). Hydrated delivery
@@ -55,8 +55,8 @@ observer evidence, accessibility certification, or a new release.
 
 | Scope | Where | Status |
 |---|---|---|
-| Current 0.6.0 source and hydrated delivery | `docs/manuscript/`, root `output/data/`, root `output/manuscript/` | Current source-owned text/figure inputs; unreleased, DOI forthcoming. |
-| Published v0.5.0 paper/software archive | `v0.5.0` tag, [release records](../releases/README.md) | Published and immutable; concept/version DOIs above; not revised by 0.6.0 source. |
+| Current 2026.12.30 source and hydrated delivery | `docs/manuscript/`, root `output/data/`, root `output/manuscript/` | Current source-owned text/figure inputs; unreleased, DOI forthcoming. |
+| Published v0.5.0 paper/software archive | `v0.5.0` tag, [release records](../releases/README.md) | Published and immutable; concept/version DOIs above; not revised by 2026.12.30 source. |
 | 2026-11-08 retained candidate snapshot | [`output/review-2026-11-08/`](../../output/review-2026-11-08/README.md) | **Historical** frozen 15-scientific-figure / 10-table baseline with its own receipts; not current 16-figure source proof. |
 | 2026-11-08 archived source status | [archive status](../archive/manuscript-status-2026-11-08.md) | **Historical** authored-source observation bound to that date; current status is this file. |
 | Dated audits/reviews | [2026-11-08 audit](../audit-2026-11-08.md), [2026-10-19 rendering](../rendering-2026-10-19.md), [2026-10-18 verification](../verification-2026-10-18.md), [2026-10-19 closeout](../closeout-2026-10-19.md), [2026-10-17 review](../review-2026-10-17.md), [performance review](../performance-review-2026-10-17.md) | **Historical** read-only receipts for their bound inputs; see [docs index](../README.md) and [archive index](../archive/README.md). |

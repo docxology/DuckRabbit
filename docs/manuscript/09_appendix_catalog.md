@@ -1,5 +1,9 @@
 # Appendix A. Catalog Construction, Source Tiers, and Implementation Boundaries {#sec:appendix_catalog}
 
+```{=latex}
+\DuckRabbitTables
+```
+
 When hydrated and rendered, this appendix records DuckRabbit's live catalog
 from the taxonomy registry and evidence matrix; the table is not hand-maintained.
 The snapshot records

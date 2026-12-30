@@ -9,7 +9,7 @@ produce canonical in-memory media that can be hashed, inspected, and exported
 as PNG, WAV, GIF, MP4, or exact canonical NPZ. A family name describes stimulus
 intent, not a guarantee of what an observer sees or hears.
 
-**0.6.0 is unreleased; its DOI is forthcoming.** The latest released version is
+**2026.12.30 is unreleased; its DOI is forthcoming.** The latest released version is
 v0.5.0. The MIT-licensed [public repository](https://github.com/docxology/DuckRabbit)
 owns the package, tests, manuscript, evidence matrix, and native publication
 workflow. No private workspace or sibling checkout is required for these tasks.

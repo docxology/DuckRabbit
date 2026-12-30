@@ -46,6 +46,6 @@ A stimulus file or synthetic diagnostic (`human_data=false`) is not an observed
 percept. Offline lineage/replay, live scholarship identity checks, and actual
 visual inspection are separate forms of evidence.
 
-**0.6.0 remains unreleased with DOI forthcoming.** The v0.5.0 archive and earlier
+**2026.12.30 remains unreleased with DOI forthcoming.** The v0.5.0 archive and earlier
 review outputs are immutable. Use the [documentation index](README.md) to
 find current guidance, the designated visual-review bundle, and dated receipts.

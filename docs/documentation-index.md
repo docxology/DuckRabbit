@@ -15,4 +15,4 @@
 | [manuscript/README.md](manuscript/README.md) | Manuscript build instructions |
 | [api/README.md](api/README.md) | API reference overview |
 | [api/index.md](api/index.md) | API index |
-| [releases/v0.6.0.md](releases/v0.6.0.md) | Release notes v0.6.0 |
+| [releases/v0.6.0.md](releases/v0.6.0.md) | Historical 0.6.0 development notes |

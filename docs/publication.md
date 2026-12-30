@@ -1,6 +1,6 @@
 # Generate a native publication bundle and isolate typesetting
 
-**Version 0.6.0 is unreleased, with empty DOI fields and `doi_status: forthcoming`.**
+**Version 2026.12.30 is unreleased, with empty DOI fields and `doi_status: forthcoming`.**
 Daniel Ari Friedman, Active Inference Institute,
 [ORCID 0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096), is the author.
 Version and identity must agree across package, manuscript configuration,
@@ -164,6 +164,21 @@ uv sync --locked --python 3.14 --no-dev
 uv run --no-sync python scripts/pipeline/stage_03_render.py --project working/DuckRabbit --skip-manuscript-hydration
 uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/DuckRabbit
 ```
+
+The native hydrator records the planned confidence level from the observer
+design, the denominator floor and exponent used in the spectral equation,
+the profiling interpreter from `.python-version`, and the year of the
+original question in the `molyneux2020problem` source record. These values
+belong to `output/data/manuscript_variables.json`. The release audit recomputes
+them before rendering. The interval is a plan with no bundled observations.
+The interpreter pin describes development, independently of the Python 3.14
+renderer. The historical date identifies the question, not the source edition.
+
+Long catalog identifiers may break at underscores, dots and transitions
+between letters and digits. The manuscript preamble scopes those breaks to
+XeLaTeX long tables. The results and catalog sections enable the same macros
+in their slide decks. Use the standard font configuration and check the
+combined PDF and both decks for overlapping cells after any font change.
 
 The native producer hydrates the canonical sections before the Template stages.
 The rendered PDF, HTML, slides and validation receipts are in the registered

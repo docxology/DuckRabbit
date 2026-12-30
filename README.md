@@ -1,6 +1,6 @@
 # DuckRabbit
 
-**Publication:** DuckRabbit — Daniel Ari Friedman. Archived on Zenodo: [10.5281/zenodo.21419694](https://doi.org/10.5281/zenodo.21419694) · [Cite this work](CITATION.cff)
+[Published v0.5.0 archive](https://doi.org/10.5281/zenodo.21419694) · [Development citation](CITATION.cff)
 
 DuckRabbit generates visual, auditory, temporal, and audiovisual stimuli from
 typed Python requests. Requests with the same seed and parameters produce
@@ -11,9 +11,9 @@ result against its manifest.
 - [Browse the documentation](docs/README.md) for the API, media, and evidence.
 - [Build the manuscript](docs/manuscript/README.md) from the current source.
 
-Version 0.6.0 is unreleased. The v0.5.0 publication remains available on Zenodo.
+Version 2026.12.30 is unreleased. The v0.5.0 publication remains available on Zenodo.
 [Published release](https://doi.org/10.5281/zenodo.21419694) · [Citation](CITATION.cff) · [License](LICENSE)
-- [Changelog](CHANGELOG.md): release history from 0.5.0 through the unreleased 0.6.0 candidate.
+- [Changelog](CHANGELOG.md): release history from 0.5.0 through the unreleased 2026.12.30 candidate.
 
 ## Repository compliance pointers
 

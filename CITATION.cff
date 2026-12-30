@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: 'DuckRabbit: Typed Multimodal Illusion Generator'
-version: 0.6.0
+version: "2026.12.30"
 type: software
 license: MIT
 repository-code: https://github.com/docxology/DuckRabbit
@@ -23,4 +23,3 @@ keywords:
 - research software
 - reproducible research
 - psychophysics
-date-released: '2026-12-26'

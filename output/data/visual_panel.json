@@ -10,7 +10,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -18,7 +18,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -32,7 +32,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -40,7 +40,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -54,7 +54,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -62,7 +62,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -76,7 +76,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -84,7 +84,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -98,7 +98,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -106,7 +106,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -120,7 +120,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -128,7 +128,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -142,7 +142,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -150,7 +150,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -164,7 +164,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -172,7 +172,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -186,7 +186,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -194,7 +194,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -254,7 +254,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -262,7 +262,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -276,7 +276,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -284,7 +284,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -298,7 +298,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -306,7 +306,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -320,7 +320,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -328,7 +328,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -342,7 +342,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -350,7 +350,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -364,7 +364,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -372,7 +372,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -386,7 +386,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -394,7 +394,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -408,7 +408,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -416,7 +416,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -430,7 +430,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -438,7 +438,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -507,7 +507,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "1a7265f0b00def8e08f37fcd51a506b428a7635ab0a592886eeab6a3bbf0bfab",
+              "computation_sha256": "e936709466906c0cfdb3f0737ba85f9701e57bc67b7d0ef41b727405fb75b273",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -515,7 +515,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "C_contiguous_float32_absolute_difference_mean",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -529,7 +529,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b0db994bfbb135c41fe4b6ce29e479fb1621bc6cc0f2b821eb512b12ecbe7394",
+              "computation_sha256": "4fe32b79cb385c9e5a89cad73874ae72c980ed33637654231d7e26ba7c74c5ae",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -537,7 +537,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "C_contiguous_float32_absolute_difference_mean",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -551,7 +551,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "33107d8a42e0215add2a800e3f2288a1faa79c37337e2c5e70d39e6cdb70c809",
+              "computation_sha256": "5b2c37c3d58812a38bba0f029d1633682042f1d96c215f2796566942326611e2",
               "name": "frames",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -559,7 +559,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "C_contiguous_float32_absolute_difference_mean",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -573,7 +573,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "c670cc8783aac07e51f4496aa96640f85150f7027a0ec7c266a389f3a64f75e3",
+              "computation_sha256": "751950c839ac34c23583c9d3c4cde3f84eb48f35c300065b2f68d762d2292d7d",
               "name": "frame_rate",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -581,7 +581,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "C_contiguous_float32_absolute_difference_mean",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -595,7 +595,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "a4b41ee3901f1cf86cad27d01f653000d8dd04ff6bebf6b051e7a807ae43a86e",
+              "computation_sha256": "65b34755784979e4d6f42aa8de1cc3ac14869d9366a4c6f48311367f7568fb67",
               "name": "duration_seconds",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -603,7 +603,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "C_contiguous_float32_absolute_difference_mean",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -617,7 +617,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "dc1c05d3b495d08cf9e03804150b3438313dc77000be19a660cb5264968c12bf",
+              "computation_sha256": "962d55f13e41600d09f074823972d80c9547941872f7992ecae69506bf8c298d",
               "name": "mean_temporal_delta",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -625,7 +625,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "C_contiguous_float32_absolute_difference_mean",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -639,7 +639,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "c015e71a3ecc8396eada586936e53882cc7168bc660cc98499ec36cc87384279",
+              "computation_sha256": "2ee254f712c722bd313a3ab0a25499c67215988d791ebd5fd07701da692c9131",
               "name": "temporal_deltas",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -647,7 +647,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "C_contiguous_float32_absolute_difference_mean",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -709,7 +709,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -717,7 +717,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -731,7 +731,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -739,7 +739,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -753,7 +753,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -761,7 +761,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -775,7 +775,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -783,7 +783,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -797,7 +797,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -805,7 +805,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -819,7 +819,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -827,7 +827,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -841,7 +841,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -849,7 +849,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -863,7 +863,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -871,7 +871,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -885,7 +885,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -893,7 +893,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -963,7 +963,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -971,7 +971,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -985,7 +985,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -993,7 +993,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1007,7 +1007,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1015,7 +1015,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1029,7 +1029,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1037,7 +1037,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1051,7 +1051,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1059,7 +1059,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1073,7 +1073,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1081,7 +1081,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1095,7 +1095,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1103,7 +1103,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1117,7 +1117,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1125,7 +1125,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1139,7 +1139,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1147,7 +1147,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1210,7 +1210,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1218,7 +1218,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1232,7 +1232,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1240,7 +1240,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1254,7 +1254,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1262,7 +1262,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1276,7 +1276,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1284,7 +1284,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1298,7 +1298,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1306,7 +1306,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1320,7 +1320,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1328,7 +1328,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1342,7 +1342,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1350,7 +1350,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1364,7 +1364,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1372,7 +1372,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1386,7 +1386,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1394,7 +1394,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1457,7 +1457,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1465,7 +1465,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1479,7 +1479,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1487,7 +1487,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1501,7 +1501,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1509,7 +1509,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1523,7 +1523,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1531,7 +1531,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1545,7 +1545,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1553,7 +1553,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1567,7 +1567,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1575,7 +1575,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1589,7 +1589,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1597,7 +1597,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1611,7 +1611,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1619,7 +1619,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1633,7 +1633,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1641,7 +1641,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1704,7 +1704,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1712,7 +1712,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1726,7 +1726,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1734,7 +1734,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1748,7 +1748,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1756,7 +1756,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1770,7 +1770,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1778,7 +1778,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1792,7 +1792,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1800,7 +1800,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1814,7 +1814,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1822,7 +1822,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1836,7 +1836,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1844,7 +1844,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1858,7 +1858,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1866,7 +1866,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1880,7 +1880,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1888,7 +1888,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1955,7 +1955,7 @@
           "records": [
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3f3ecee7880d7cbbf9dc54c2f8fe8a3270776e869e9f4135e4857852de0d1b7d",
+              "computation_sha256": "81b5dd5ef19dd197bd9b25add0f25e03dd1f81675409bdb08817fc3c2325c22d",
               "name": "width",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1963,7 +1963,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1977,7 +1977,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "b380947c73dc435f21213db0c3deb078d6af1be69e5de33da9bf3497e52d7632",
+              "computation_sha256": "91ff4e215bbaf6cb1a30c625f445332300cbbf68a749df3b7b1a7c8e648bc72a",
               "name": "height",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -1985,7 +1985,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -1999,7 +1999,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "ccb8afa64754e32c4718b4a700f5c45f7cde5ece44053b015dcb48eaa22cf419",
+              "computation_sha256": "c8e1e80476561dee091a1f2826841f42f5d8449c02a6218374bb1c08dbe431b0",
               "name": "channels",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -2007,7 +2007,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -2021,7 +2021,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "86267c993199fa50433c8e124b380529ae391ac3115ecbd2a6b0915af8e1ae3a",
+              "computation_sha256": "d40eef6616117b4dd56456cd7a2f1bafd1fd41ea69a678f65b36500beb819dc4",
               "name": "mean_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -2029,7 +2029,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -2043,7 +2043,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "3a3c05234d8f18ee70e971f12adedbfbb154389b3fc095a9e9182ec00883b8dd",
+              "computation_sha256": "69811d744bd25c3f12b1ec00d7c8ac08a7246a8b9180d240b88b4f2ae6a796eb",
               "name": "std_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -2051,7 +2051,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -2065,7 +2065,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "693741c305f0f96de270a5a0cd7c931a6da59bcec2d49a22d88979da8d6964d4",
+              "computation_sha256": "14b0f8bbd0f022f99aec80f16baac3f99709e624effdae57526ba1b8cd51c6d6",
               "name": "unique_values",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -2073,7 +2073,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -2087,7 +2087,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "819fbedb063c3d7239c8f0c0b5f1025609a6b0422024659ed63e4e5364f54e71",
+              "computation_sha256": "c64f7ec3f89cf3bae1980370b3fa462fe29409a5fe79cc4c13172818b4b9e097",
               "name": "min_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -2095,7 +2095,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -2109,7 +2109,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "45780ec82affd05c77ada3f5afeb9a7c76e877ad3189f6d950f7d7135bf2c041",
+              "computation_sha256": "6052fb732f042709c56f40228e2631f40b741d2eb2104095f3b362bd0551d85e",
               "name": "max_luminance",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -2117,7 +2117,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",
@@ -2131,7 +2131,7 @@
             },
             {
               "claim_level": "physical_metric",
-              "computation_sha256": "6e2bd39bf189177a25c07027475e0f95809291bec9257df485d8d40a3f770408",
+              "computation_sha256": "59d8575d8f1a423d15e47ca42c75be3dfb03949583d96ec78d9bdd11e16c8800",
               "name": "effective_dynamic_range",
               "provenance": {
                 "algorithm": "duckrabbit/metrics/v3",
@@ -2139,7 +2139,7 @@
                 "color_space": "uncalibrated_normalized_channel_values",
                 "implementation_sources": "metrics.py; artifacts.py",
                 "numpy_version": "2.4.2",
-                "source_sha256": "b9343630db49d242257d92b33bded8cd71ecb25c4434ff579cff9efcdce1181d",
+                "source_sha256": "677347e064b16def6fbedeafbb57d2e0a7d5d23fc13a3fa667609a97ac2bbd11",
                 "spectral_window": "not_applicable",
                 "temporal_reduction": "not_applicable",
                 "transfer_function": "none_applied; not_display_calibrated",

@@ -59,8 +59,8 @@ attribution; they do not increase the evidential level of any perceptual claim.
 The public software identity is explicit: DuckRabbit source is available
 at the [DuckRabbit public GitHub repository](https://github.com/docxology/DuckRabbit)
 under the authorship of Daniel Ari Friedman, Active Inference Institute. The
-current 0.6.0 source is unreleased and distinct from the already-published
-v0.5.0 archive; its DOI remains forthcoming. Source and manuscript corrections
+current development source is unreleased and has no assigned DOI.
+The version DOI identifies the published v0.5.0 archive. Source and manuscript corrections
 require a new versioned deposit. Native PDF/HTML/slides rendering and page-level
 validation are separate gates, not implied by a passing package audit.
 

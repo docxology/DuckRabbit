@@ -26,6 +26,16 @@ records the render command used with this preamble.
 \usepackage{longtable}
 \usepackage{array}
 
+% Give long machine identifiers break points without changing their characters.
+% Template also copies these single-line macros to the archive slide header.
+\newcommand{\DuckRange}[3]{\DuckChar=#1\relax\loop\XeTeXcharclass\DuckChar=#3\relax\ifnum\DuckChar<#2\relax\advance\DuckChar by 1\relax\repeat}
+\newcommand{\DuckClasses}{\DuckRange{65}{90}{\DuckLetter}\DuckRange{97}{122}{\DuckLetter}\DuckRange{48}{57}{\DuckDigit}\XeTeXcharclass46=\DuckDot}
+\newcommand{\DuckBetween}[2]{\XeTeXinterchartoks #1 #2={\allowbreak}}
+\newcommand{\DuckBoundaries}{\DuckBetween{\DuckDot}{\DuckLetter}\DuckBetween{\DuckDigit}{\DuckLetter}\DuckBetween{\DuckLetter}{\DuckDigit}\XeTeXinterchartokenstate=1\relax}
+\newcommand{\DuckTableText}{\DuckClasses\DuckBoundaries\let\DuckUnderscore\_\renewcommand{\_}{\DuckUnderscore\ifmmode\else\allowbreak\fi}}
+\newcommand{\DuckRabbitTables}{\ifdefined\XeTeXinterchartoks\ifdefined\DuckLetter\else\newXeTeXintercharclass\DuckLetter\newXeTeXintercharclass\DuckDigit\newXeTeXintercharclass\DuckDot\newcount\DuckChar\AddToHook{env/longtable/begin}{\DuckTableText}\fi\fi}
+\AtBeginDocument{\DuckRabbitTables\setlength{\emergencystretch}{12em}}
+
 % Code listings
 \usepackage{listings}
 

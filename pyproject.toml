@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "duckrabbit"
-version = "0.6.0"
+version = "2026.12.30"
 description = "Typed, deterministic multimodal illusion stimuli with scholarly evidence and publication outputs"
 readme = "README.md"
 requires-python = ">=3.11"
