@@ -5975,10 +5975,10 @@
     "helpers": "duckrabbit.publication: measured _text_height/_text_block/_font, _draw_waveform, _draw_spectrum, _save",
     "numpy": "2.4.2",
     "panel_producer": "duckrabbit.publication_panels.generate_readable_figure_panels",
-    "panel_producer_sha256": "d92798e37d2708d8a9979a0321ddbcd8165bf0fa1fdd4581d007bc36422d613a",
+    "panel_producer_sha256": "5d62abd1309f1d62d8bf25117caaca43e9fa77a5df04f5e7ea7d8e26bfb40431",
     "pillow": "13.0.0",
-    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
-    "python": "3.15.2 (main, Oct 26 2026, 13:59:33) [Clang 23.1.3 ]",
+    "platform": "macOS-27.3.1-arm64-arm-64bit-Mach-O",
+    "python": "3.15.2 (main, Dec  1 2026, 15:47:13) [Clang 23.1.3 ]",
     "renderer_sha256": "e343c63fbec45494df8d5569331d17fbf280c4be7dbd3a78b662a4f80813cff2",
     "zlib": "1.3.1.zlib-ng"
   },

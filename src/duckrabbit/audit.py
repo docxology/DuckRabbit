@@ -157,9 +157,22 @@ def run_audit(*, project_root: Path | None = None, output_root: Path | None = No
     if registry_path.is_file():
         _check(issues, checks, "figure_registry", lambda: validate_figure_registry(registry_path, output_dir=output, project_root=root))
         if not release:
-            from .publication_panels import validate_readable_figure_panels
+            from .publication_panels import _render_host, validate_readable_figure_panels
 
-            _check(issues, checks, "readable_figure_panels", lambda: validate_readable_figure_panels(output))
+            panels = _check(
+                issues, checks, "readable_figure_panels",
+                lambda: validate_readable_figure_panels(output),
+            )
+            if panels is not None:
+                drift = [
+                    key for key, value in _render_host().items()
+                    if panels["render_environment"][key] != value
+                ]
+                if drift:
+                    issues.append(AuditIssue(
+                        "readable_figure_panels.host_drift", "warning", "readable_figure_panels",
+                        "Exact panel replay passed with different host fields: " + ", ".join(drift),
+                    ))
     else:
         checks.append("figure_registry")
         severity = "error" if release else "warning"

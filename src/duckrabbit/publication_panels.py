@@ -71,13 +71,17 @@ def _safe_path(root: Path, relative: str, *, existing: bool = True) -> Path:
     return candidate
 
 
+def _render_host() -> dict[str, str]:
+    """Descriptive host labels, retained in reports across byte-exact replays."""
+    return {"python": sys.version, "platform": platform.platform()}
+
+
 def _environment() -> dict[str, object]:
     return {
         **pub._render_environment(),
         "panel_producer": "duckrabbit.publication_panels.generate_readable_figure_panels",
         "panel_producer_sha256": _digest(Path(__file__)),
-        "python": sys.version,
-        "platform": platform.platform(),
+        **_render_host(),
         "freetype": features.version("freetype2"),
         "zlib": features.version("zlib"),
         "helpers": "duckrabbit.publication: measured _text_height/_text_block/_font, _draw_waveform, _draw_spectrum, _save",
@@ -268,7 +272,19 @@ def validate_readable_figure_panels(output_dir: Path, *, replay_sources: bool = 
     """
     root = Path(output_dir)
     report = json.loads(_safe_path(root, REPORT_PATH).read_text(encoding="utf-8"))
-    if not isinstance(report, dict) or report.get("render_environment") != _environment():
+    recorded = report.get("render_environment") if isinstance(report, dict) else None
+    if not isinstance(recorded, dict):
+        raise ValueError("missing readable-panel render environment")
+    # Preserve the rendering host in the returned record. A kernel patch or
+    # interpreter build label need not change a single pixel. All other fields,
+    # including the exact set of dependency and implementation keys, must match.
+    host = {}
+    for key in _render_host():
+        value = recorded.get(key)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"invalid readable-panel host field: {key}")
+        host[key] = value
+    if _canonical(recorded) != _canonical({**_environment(), **host}):
         raise ValueError("readable-panel renderer/font/dependency provenance is stale")
     sources = _load_sources(root)
     with TemporaryDirectory(prefix=".duckrabbit-panels-replay-", dir=root.parent) as temporary:
@@ -285,6 +301,8 @@ def validate_readable_figure_panels(output_dir: Path, *, replay_sources: bool = 
                 if _canonical(sources[stem]["payload"]) != _canonical(expected):
                     raise ValueError(f"readable-panel source disagrees with live derivation: {stem}")
         expected = _build(destination, sources)
+        # Recheck the newly built environment as well as the complete report.
+        expected["render_environment"].update(host)
         if _canonical(report) != _canonical(expected):
             raise ValueError("readable-panel report disagrees with exact source/raster replay")
         expected_paths = set()

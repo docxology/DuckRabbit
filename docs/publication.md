@@ -63,6 +63,13 @@ Readable detail variants and their dedicated report are generated and replayed
 as part of the same native publication/audit sequence; there is no separate
 manual panel-editing step.
 
+The panel report retains the rendering platform and Python build. A
+development audit reports changed host labels as `readable_figure_panels.host_drift`
+after successful replay. Both labels must be present. NumPy, Pillow, FreeType,
+zlib, the font and renderer identities still have to match, as do the complete
+source and raster results. Use the locked environment and the original font
+for a retained bundle, or generate a separate bundle for a new environment.
+
 The executing checkout must match any selected project root. This is trusted-code
 consistency, not independent scientific replication, authenticated authorship,
 a fresh network audit, or an authorization to publish. `visual_qa` checks

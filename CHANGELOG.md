@@ -9,7 +9,12 @@ with DOI forthcoming ([roadmap](docs/roadmap.md), [release records](docs/release
 
 ## [Unreleased]
 
-No entries after the 0.6.0 candidate; the candidate itself is recorded below.
+### Fixed
+
+- Metadata audits report the manuscript title, and the preamble links to
+  the publication guide from both source and hydrated copies.
+- Readable-panel replay accepts differences in platform and Python build
+  labels while still verifying dependencies, code, fonts, data and rasters.
 
 ## [0.6.0] - unreleased candidate (2026-11-08)
 

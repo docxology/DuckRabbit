@@ -2,7 +2,7 @@
 
 This file contains LaTeX packages and commands that are automatically injected into the document compilation process.
 
-The [publication guide](../publication.md#render-with-the-pinned-template)
+The [publication guide](https://github.com/docxology/DuckRabbit/blob/main/docs/publication.md#render-with-the-pinned-template)
 records the render command used with this preamble.
 
 ```latex
