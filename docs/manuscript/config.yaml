@@ -1,9 +1,10 @@
+manuscript_dir: docs/manuscript
 paper:
   title: 'DuckRabbit: Typed Multimodal Illusion Generator'
   subtitle: Deterministic visual, auditory, temporal, and audio-visual stimulus construction
-  version: 0.6.0
+  version: '2026.12.30'
   status: unreleased
-  date: '2026-11-08'
+  date: '2026-12-30'
   cover:
     image: figures/cover_visualization.png
 authors:
@@ -14,6 +15,8 @@ authors:
 publication:
   doi: ''
   doi_status: forthcoming
+  release_status: unreleased
+  visibility: public
   repository: https://github.com/docxology/DuckRabbit
   github_repository: docxology/DuckRabbit
   repository_url: https://github.com/docxology/DuckRabbit

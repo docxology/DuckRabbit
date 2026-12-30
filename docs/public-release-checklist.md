@@ -1,6 +1,6 @@
 # Qualify a candidate before creating a release or DOI
 
-**Current candidate: 0.6.0, unreleased; DOI forthcoming.** Local gates,
+**Current candidate: 2026.12.30, unreleased; DOI forthcoming.** Local gates,
 source integration, or a green main branch do not publish it. The released
 v0.5.0 [concept DOI](https://doi.org/10.5281/zenodo.21419693) and
 [version DOI](https://doi.org/10.5281/zenodo.21419694), tags, assets, and

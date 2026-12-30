@@ -1,6 +1,6 @@
 # Generate a native publication bundle and isolate typesetting
 
-**Version 0.6.0 is unreleased, with empty DOI fields and `doi_status: forthcoming`.**
+**Version 2026.12.30 is unreleased, with empty DOI fields and `doi_status: forthcoming`.**
 Daniel Ari Friedman, Active Inference Institute,
 [ORCID 0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096), is the author.
 Version and identity must agree across package, manuscript configuration,

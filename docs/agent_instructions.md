@@ -51,6 +51,6 @@ synthetic sensitivity envelope establishes a participant result or confidence
 interval. Report unavailable capabilities and unresolved source identities
 without lowering their gates.
 
-0.6.0 remains unreleased with DOI forthcoming until the authorized
+2026.12.30 remains unreleased with DOI forthcoming until the authorized
 [release sequence](public-release-checklist.md) finishes. Do not relabel older
 PDFs or historical receipts as evidence for new source.

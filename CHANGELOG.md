@@ -2,12 +2,20 @@
 
 All notable changes to DuckRabbit are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+[calendar versioning](docs/guides/versioning-and-releases.md) for development.
 
-The published v0.5.0 archive is immutable; the 0.6.0 candidate remains unreleased
+The published v0.5.0 archive is immutable. The 2026.12.30 candidate is unreleased
 with DOI forthcoming ([roadmap](docs/roadmap.md), [release records](docs/releases/README.md)).
 
 ## [Unreleased]
+
+## [2026.12.30] (planned)
+
+### Changed
+
+- Use calendar versions for development. The earlier 0.6.0 candidate
+  was never released. Its dated review bundles retain their original identities.
+- Separate the development citation from the published v0.5.0 archive.
 
 ### Fixed
 

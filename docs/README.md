@@ -1,6 +1,6 @@
 # DuckRabbit documentation
 
-This is the entry point for **current, source-owned guidance**. Version 0.6.0
+This is the entry point for **current, source-owned guidance**. Version 2026.12.30
 is **unreleased**, DOI forthcoming. [Changelog](../CHANGELOG.md),
 [Roadmap](roadmap.md) and [Release records](releases/README.md) own
 release history and backlog/release status; dated reports below are observations

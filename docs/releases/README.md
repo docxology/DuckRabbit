@@ -1,7 +1,7 @@
 # DuckRabbit release records
 
 The [changelog](../../CHANGELOG.md) records versioned changes, including the
-unreleased 0.6.0 candidate.
+unreleased 2026.12.30 candidate.
 
 The published v0.5.0 edition has a GitHub release and a Zenodo version record.
 Use its version DOI when citing that exact edition. [GitHub v0.5.0 release](https://github.com/docxology/DuckRabbit/releases/tag/v0.5.0) · [Version DOI](https://doi.org/10.5281/zenodo.21419694) · [Concept DOI](https://doi.org/10.5281/zenodo.21419693)

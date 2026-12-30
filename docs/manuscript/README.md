@@ -1,13 +1,13 @@
 # DuckRabbit manuscript source and render boundaries
 
-This directory is the canonical modular manuscript for **0.6.0 (unreleased;
+This directory is the canonical modular manuscript for **2026.12.30 (unreleased;
 DOI forthcoming)**. It describes deterministic stimulus construction and
 verification, not empirical observer findings. Numeric values, table rows,
 figure captions, and alt text are hydrated from the live package registry by
 `scripts/generate_manuscript_variables.py`; they are not hand-maintained prose.
 The current source contract is 16 scientific figures and 10 tables. The 36
 evidence-source records are a narrower set than the 47-entry bibliography.
-[Manuscript status](MANUSCRIPT_STATUS.md) records the current 0.6.0 source
+[Manuscript status](MANUSCRIPT_STATUS.md) records the current 2026.12.30 source
 contract and separates it from historical editions and dated receipts.
 
 ## Module map and reading order
@@ -63,7 +63,7 @@ for a verified local build.
 ## Revision identity and immutable prior observations
 
 Version 0.5.0 is published under concept DOI `10.5281/zenodo.21419693` and version
-DOI `10.5281/zenodo.21419694`. The current version is 0.6.0, unreleased, with
+DOI `10.5281/zenodo.21419694`. The current version is 2026.12.30, unreleased, with
 empty DOI and `doi_status: forthcoming`; it does not revise that archive.
 The retained [November snapshot](../../output/review-2026-11-08/) records the
 earlier 15-figure build. Use `output/visual-review-2026-11-08/` as a local

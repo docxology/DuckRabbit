@@ -4,7 +4,7 @@ This backlog is intentionally narrower than the catalog. DuckRabbit is not an
 exhaustive ontology of all known illusions; it is a typed, evidence-bounded
 stimulus-construction platform.
 
-The current `0.6.0` metadata is an unreleased candidate with DOI forthcoming.
+The current `2026.12.30` metadata is an unreleased candidate with DOI forthcoming.
 The immutable public `v0.5.0` archive remains at
 https://github.com/docxology/DuckRabbit/releases/tag/v0.5.0 with concept DOI
 `10.5281/zenodo.21419693` and version DOI `10.5281/zenodo.21419694`.
@@ -44,7 +44,7 @@ publication sequence only after fresh gates and required admission succeed.
 
 Repeat this same sequence for the next version bump.
 
-## Current 0.6.0 graphical and documentation improvements
+## Graphical and documentation improvements introduced in the 0.6.0 candidate
 
 - A registered graphical abstract uses four actual canonical constructions; the
   live atlas contains 16 scientific figures, separate from the editorial cover.

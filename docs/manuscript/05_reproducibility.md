@@ -46,8 +46,8 @@ with Daniel Ari Friedman of the Active Inference Institute as author. The
 historical v0.5.0 archive uses concept DOI
 [10.5281/zenodo.21419693](https://doi.org/10.5281/zenodo.21419693) and version DOI
 [10.5281/zenodo.21419694](https://doi.org/10.5281/zenodo.21419694).
-Current 0.6.0 source is unreleased; DOI metadata is `forthcoming`
-and no new DOI is claimed.
+For the unreleased software, cite the version in the manuscript configuration
+and its exact source commit. The DOI status remains `forthcoming`.
 
 The canonical buffer is the primary identity of a stimulus. Encoded files are
 delivery artifacts with format-specific tolerances. The observer protocol is a
