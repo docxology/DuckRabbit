@@ -119,6 +119,19 @@ bindings and manifest membership, and ran no tests/build/render/lint/browser.
 bytes and source provenance. It rejects source symlinks and occupied targets.
 Generated maps identify their actual input evidence; no fabricated source hash,
 placeholder, token environment dump or claim of independent corroboration is used.
+
+`source/render-prerequisites/package-lock.json` was retired from Git tracking on
+2027-01-01 so this historical snapshot no longer supplies a hosted dependency
+graph manifest; `source/render-prerequisites/package.json` and the other retained
+renderer files remain shipped. [bundle-provenance.json](bundle-provenance.json)
+records both the original render-receipt-bound SHA-256
+(`2a69e6420d89903255f3b37437cf62665c2a859b592cb278cdac0842df558c32`, 93463
+bytes) and the last tracked snapshot bytes
+(`f4d71924e9b9e48dca03a6eee588267bf3556e202820c0a9a927f0286655de96`, 93461
+bytes), which had been altered by Dependabot commit
+`d31237e111cdbbc11db49bfe4eb5def7ba753334` bumping dompurify from 3.4.17 to
+3.5.1. Existing render receipts remain unchanged and bind the original bytes.
+
 Method: CogSecSkills Claim Provenance Verification, applied to artifact custody;
 multiple copies of one receipt are not independent proof. Weakest remaining link
 is unresolved external bibliographic identity, not the copy operation. The next

@@ -1,17 +1,17 @@
 {
   "schema": "duckrabbit-sha256-manifest-1",
   "scope": "Every shipped file except manifest.json; no symlinks",
-  "file_count": 2828,
-  "bytes_excluding_manifest": 98986611,
+  "file_count": 2827,
+  "bytes_excluding_manifest": 98895438,
   "files": {
     "README.md": {
-      "sha256": "df523a776997c4ff53ae1320200ee24fdefcf48ab0f0bd18748d7ee21817959a",
-      "bytes": 8708,
+      "sha256": "d12e49e2ad7f9c283b38d6a5b542bf98ad351a94ae4f0ed614b7cf7a4ad7114f",
+      "bytes": 9485,
       "source": "generated: final integration custody and package refresh"
     },
     "bundle-provenance.json": {
-      "sha256": "6f0e822aec06daed192279196720b7882f7488ed10e89701a832ef32dfa09de5",
-      "bytes": 1177,
+      "sha256": "37abc03cba54191da1a655c548652d3fc128e5c1fcd140e4154143a22be0f79b",
+      "bytes": 2690,
       "source": "generated: final integration custody and package refresh"
     },
     "data/architecture.json": {
@@ -12253,11 +12253,6 @@
       "sha256": "c7148c45f3fbd25b5c6b760f299ea3ea2bd97f9afed756480f9675f11d88094c",
       "bytes": 108,
       "source": "dist/wfz-release/render-review-citation-final/subscript-source-header.tex"
-    },
-    "source/render-prerequisites/package-lock.json": {
-      "sha256": "2a69e6420d89903255f3b37437cf62665c2a859b592cb278cdac0842df558c32",
-      "bytes": 93463,
-      "source": "dist/wfz-release/render-review-citation-final/project/package-lock.json"
     },
     "source/render-prerequisites/package.json": {
       "sha256": "fb25af91f7e5bef6dd97102a181b4e593f9152a0427700363023a2969599146d",
