@@ -22,5 +22,21 @@
     "not perception/accessibility/security certification"
   ],
   "final_documentation_package_refresh": "evidence/integration/package-refresh.json",
-  "final_guide_package_refresh": "evidence/integration/final-guide-package-refresh.json"
+  "final_guide_package_refresh": "evidence/integration/final-guide-package-refresh.json",
+  "retired_render_prerequisite_lock": {
+    "path": "source/render-prerequisites/package-lock.json",
+    "status": "retired_from_tracking_2027-01-01",
+    "reason": "Historical frozen bundle is not a current renderer installation target; removing the tracked npm lockfile removes its historical Dependabot alert path without dismissing findings or changing maintained root uv.lock.",
+    "last_tracked_bytes_sha256": "f4d71924e9b9e48dca03a6eee588267bf3556e202820c0a9a927f0286655de96",
+    "last_tracked_bytes": 93461,
+    "last_tracked_git_blob": "c1901b1e6f97b6dee918184de4b16292d379da10",
+    "original_render_receipt_sha256": "2a69e6420d89903255f3b37437cf62665c2a859b592cb278cdac0842df558c32",
+    "original_render_receipt_bytes": 93463,
+    "original_git_blob": "be0e67cc14827995c2a690ade1e2d2ac62f0154e",
+    "original_source": "dist/wfz-release/render-review-citation-final/project/package-lock.json",
+    "observed_history": "Commit d31237e111cdbbc11db49bfe4eb5def7ba753334 (Dependabot dompurify 3.4.17 to 3.5.1) modified the tracked snapshot lockfile after its original render receipt binding; the render receipt and curator manifest retain the original digest.",
+    "base_commit": "5cb143e4a155467f8d87704ab3d6821aa60bccc9",
+    "restore_example": "git show <base_commit>:output/review-2026-11-08/source/render-prerequisites/package-lock.json",
+    "not_claimed": "No historical renderer environment was re-resolved, reinstalled, patched or re-qualified; the original render receipt is unchanged."
+  }
 }
