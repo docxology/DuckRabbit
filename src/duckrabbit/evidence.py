@@ -252,7 +252,7 @@ def load_evidence_matrix(
     matrix_path = Path(path) if path is not None else _default_matrix_path()
     try:
         payload = json.loads(matrix_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
         raise ParameterValidationError(f"cannot read evidence matrix {matrix_path}: {exc}") from exc
     if not isinstance(payload, Mapping):
         raise ParameterValidationError("evidence matrix must be a JSON object")
@@ -539,7 +539,7 @@ class _CitationHTML(HTMLParser):
 def _validate_html_links(html_path: Path, resolvers: Mapping[str, str], *, context: str) -> None:
     try:
         html = Path(html_path).read_text(encoding="utf-8")
-    except OSError as exc:
+    except (OSError, UnicodeDecodeError) as exc:
         raise ParameterValidationError(f"cannot read rendered HTML {html_path}: {exc}") from exc
     document = _CitationHTML()
     document.feed(html)
