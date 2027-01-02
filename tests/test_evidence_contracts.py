@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import subprocess
+import sys
 from dataclasses import replace
 from pathlib import Path
 
@@ -232,3 +234,32 @@ def test_html_links_parse_real_anchors_and_entity_escaped_urls(tmp_path: Path) -
     html = tmp_path / "index.html"
     html.write_text("<a href='#ref-source'>cite</a><section id='ref-source'><p><a href='https://example.org/paper?a=1&amp;b=2'>source</a></p></section>", encoding="utf-8")
     validate_rendered_citation_links(html, {source.key: source})
+
+
+@pytest.mark.parametrize(
+    ("option", "filename", "diagnostic"),
+    (
+        ("--path", "invalid.json", "cannot read evidence matrix"),
+        ("--html", "invalid.html", "cannot read rendered HTML"),
+    ),
+)
+def test_scholarship_cli_reports_invalid_utf8(
+    tmp_path: Path, option: str, filename: str, diagnostic: str
+) -> None:
+    path = tmp_path / filename
+    path.write_bytes(b"\xff")
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "validate_scholarship.py"), option, str(path)],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+
+    assert result.returncode == 1
+    assert not result.stdout
+    payload = json.loads(result.stderr)
+    assert payload["status"] == "failed"
+    assert payload["error_type"] == "ParameterValidationError"
+    assert diagnostic in payload["errors"][0]
+    assert str(path) in payload["errors"][0]
